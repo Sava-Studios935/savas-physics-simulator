@@ -1,0 +1,19 @@
+Velocity vectors|Vektori brzine|Vectores de velocidad|Vecteurs vitesse|Geschwindigkeitsvektoren
+Gravity force vectors|Vektori gravitacione sile|Vectores de fuerza gravitatoria|Vecteurs force gravitationnelle|Gravitationskraft-Vektoren
+Kepler orbit of the selected body|Keplerova orbita izabranog tela|Órbita kepleriana del cuerpo seleccionado|Orbite képlérienne du corps sélectionné|Kepler-Bahn des gewählten Körpers
+Arrows start at the body. Velocity arrows are scaled to the fastest body; force arrows use a square-root scale so that weak forces remain visible. Labels give the real values.|Strelice počinju na telu. Strelice brzine su skalirane prema najbržem telu; strelice sile koriste skalu korena da bi slabe sile ostale vidljive. Oznake daju stvarne vrednosti.|Las flechas parten del cuerpo. Las de velocidad se escalan según el cuerpo más rápido; las de fuerza usan escala de raíz cuadrada para que las fuerzas débiles sigan visibles. Las etiquetas dan los valores reales.|Les flèches partent du corps. Les flèches de vitesse sont mises à l'échelle du corps le plus rapide ; celles de force utilisent une échelle en racine carrée pour que les faibles forces restent visibles. Les étiquettes donnent les valeurs réelles.|Die Pfeile beginnen am Körper. Geschwindigkeitspfeile sind auf den schnellsten Körper skaliert; Kraftpfeile nutzen eine Wurzelskala, damit schwache Kräfte sichtbar bleiben. Die Beschriftungen geben die echten Werte an.
+Semi-major axis (AU)|Velika poluosa (AU)|Semieje mayor (AU)|Demi-grand axe (UA)|Große Halbachse (AE)
+Eccentricity|Ekscentričnost|Excentricidad|Excentricité|Exzentrizität
+Orbital elements (Kepler)|Elementi orbite (Kepler)|Elementos orbitales (Kepler)|Éléments orbitaux (Kepler)|Bahnelemente (Kepler)
+Distance now|Trenutno rastojanje|Distancia actual|Distance actuelle|Aktueller Abstand
+Semi-major axis|Velika poluosa|Semieje mayor|Demi-grand axe|Große Halbachse
+Closest point (periapsis)|Najbliža tačka (periaps)|Punto más cercano (periapsis)|Point le plus proche (périapside)|Nächster Punkt (Periapsis)
+Farthest point (apoapsis)|Najdalja tačka (apoaps)|Punto más lejano (apoapsis)|Point le plus éloigné (apoapside)|Fernster Punkt (Apoapsis)
+Orbital period|Orbitalni period|Periodo orbital|Période orbitale|Umlaufzeit
+T^2 / a^3 (Kepler III)|T^2 / a^3 (Keplerov III zakon)|T^2 / a^3 (Kepler III)|T^2 / a^3 (Kepler III)|T^2 / a^3 (Kepler III)
+Orbit|Orbita|Órbita|Orbite|Bahn
+open (hyperbola or parabola): the body escapes|otvorena (hiperbola ili parabola): telo beži|abierta (hipérbola o parábola): el cuerpo escapa|ouverte (hyperbole ou parabole) : le corps s'échappe|offen (Hyperbel oder Parabel): der Körper entkommt
+Place on a circular orbit around the selected body (just click)|Postavi na kružnu orbitu oko izabranog tela (samo kliknite)|Colocar en órbita circular alrededor del cuerpo seleccionado (solo clic)|Placer sur une orbite circulaire autour du corps sélectionné (un simple clic)|Auf Kreisbahn um den gewählten Körper setzen (einfach klicken)
+Jupiter and the Galilean moons|Jupiter i Galilejevi meseci|Júpiter y las lunas galileanas|Jupiter et les lunes galiléennes|Jupiter und die galileischen Monde
+Pluto and Charon (binary)|Pluton i Haron (dvojni sistem)|Plutón y Caronte (sistema binario)|Pluton et Charon (système binaire)|Pluto und Charon (Doppelsystem)
+Halley's comet (eccentric orbit)|Halejeva kometa (ekscentrična orbita)|Cometa Halley (órbita excéntrica)|Comète de Halley (orbite excentrique)|Halleyscher Komet (exzentrische Bahn)

@@ -1,0 +1,96 @@
+Magnitude and direction of {0}|Intenzitet i pravac vektora {0}|Módulo y dirección de {0}|Norme et direction de {0}|Betrag und Richtung von {0}
+Sum and difference|Zbir i razlika|Suma y diferencia|Somme et différence|Summe und Differenz
+Scalar multiple (k = {0})|Množenje skalarom (k = {0})|Múltiplo escalar (k = {0})|Multiple scalaire (k = {0})|Skalares Vielfaches (k = {0})
+Dot product|Skalarni proizvod|Producto escalar|Produit scalaire|Skalarprodukt
+parallel, same direction|paralelni, isti smer|paralelos, mismo sentido|parallèles, même sens|parallel, gleiche Richtung
+parallel, opposite direction|paralelni, suprotan smer|paralelos, sentido opuesto|parallèles, sens opposé|parallel, entgegengesetzte Richtung
+perpendicular (orthogonal)|normalni (ortogonalni)|perpendiculares (ortogonales)|perpendiculaires (orthogonaux)|senkrecht (orthogonal)
+acute angle|oštar ugao|ángulo agudo|angle aigu|spitzer Winkel
+obtuse angle|tup ugao|ángulo obtuso|angle obtus|stumpfer Winkel
+They are %s.|Oni su: %s.|Son: %s.|Ils sont : %s.|Sie sind: %s.
+Cross product (z-component)|Vektorski proizvod (z-komponenta)|Producto vectorial (componente z)|Produit vectoriel (composante z)|Kreuzprodukt (z-Komponente)
+area of the parallelogram|površina paralelograma|área del paralelogramo|aire du parallélogramme|Fläche des Parallelogramms
+triangle area|površina trougla|área del triángulo|aire du triangle|Dreiecksfläche
+Projection of {0} onto {1}|Projekcija {0} na {1}|Proyección de {0} sobre {1}|Projection de {0} sur {1}|Projektion von {0} auf {1}
+scalar projection|skalarna projekcija|proyección escalar|projection scalaire|skalare Projektion
+rejection|ortogonalna komponenta|componente ortogonal|composante orthogonale|orthogonale Komponente
+Unit vector|Jedinični vektor|Vector unitario|Vecteur unitaire|Einheitsvektor
+Vectors|Vektori|Vectores|Vecteurs|Vektoren
+Drag the circle at the end of a vector on the canvas, or type numbers:|Prevucite krug na kraju vektora na platnu ili upišite brojeve:|Arrastre el círculo al final de un vector en el lienzo o escriba números:|Faites glisser le cercle au bout d'un vecteur sur le canevas ou saisissez des nombres :|Ziehen Sie den Kreis am Ende eines Vektors auf der Zeichenfläche oder geben Sie Zahlen ein:
++ Add vector|+ Dodaj vektor|+ Añadir vector|+ Ajouter un vecteur|+ Vektor hinzufügen
+Remove last|Ukloni poslednji|Quitar el último|Supprimer le dernier|Letzten entfernen
+Snap dragging to 0.5|Hvatanje na 0,5 pri prevlačenju|Ajustar el arrastre a 0,5|Aimanter le glissement à 0,5|Ziehen auf 0,5 einrasten
+Sum of the checked vectors (Σ)|Zbir označenih vektora (Σ)|Suma de los vectores marcados (Σ)|Somme des vecteurs cochés (Σ)|Summe der markierten Vektoren (Σ)
+The sum is zero: these vectors are in equilibrium.|Zbir je nula: vektori su u ravnoteži.|La suma es cero: los vectores están en equilibrio.|La somme est nulle : les vecteurs sont en équilibre.|Die Summe ist null: Die Vektoren sind im Gleichgewicht.
+Equilibrant (the vector that balances them): (%s, %s)|Ekvilibrant (vektor koji ih uravnotežuje): (%s, %s)|Equilibrante (el vector que los equilibra): (%s, %s)|Équilibrante (le vecteur qui les équilibre) : (%s, %s)|Gleichgewichtskraft (der ausgleichende Vektor): (%s, %s)
+Treat them as forces (newtons)|Tretiraj ih kao sile (njutni)|Tratarlos como fuerzas (newtons)|Les traiter comme des forces (newtons)|Als Kräfte behandeln (Newton)
+Show on canvas|Prikaži na platnu|Mostrar en el lienzo|Afficher sur le canevas|Auf der Zeichenfläche zeigen
+Tip-to-tail polygon Σ|Poligon vektora Σ (kraj na početak)|Polígono cola a punta Σ|Polygone bout à bout Σ|Vektorpolygon Σ (Spitze an Fuß)
+Parallelogram of P + Q|Paralelogram za P + Q|Paralelogramo de P + Q|Parallélogramme de P + Q|Parallelogramm von P + Q
+Projection of P onto Q|Projekcija P na Q|Proyección de P sobre Q|Projection de P sur Q|Projektion von P auf Q
+Angle between P and Q|Ugao između P i Q|Ángulo entre P y Q|Angle entre P et Q|Winkel zwischen P und Q
+Components of P|Komponente vektora P|Componentes de P|Composantes de P|Komponenten von P
+Operate on|Operacije nad|Operar sobre|Opérer sur|Rechnen mit
+and|i|y|et|und
+   scalar k =|   skalar k =|   escalar k =|   scalaire k =|   Skalar k =
+Topics|Teme|Temas|Thèmes|Themen
+All formulas|Sve formule|Todas las fórmulas|Toutes les formules|Alle Formeln
+Constants|Konstante|Constantes|Constantes|Konstanten
+No formula matches "%s".|Nijedna formula ne odgovara „%s“.|Ninguna fórmula coincide con «%s».|Aucune formule ne correspond à « %s ».|Keine Formel passt zu „%s“.
+Calculator|Kalkulator|Calculadora|Calculatrice|Rechner
+Choose the unknown with the round button — it is computed from all the other values. Edit any number.|Izaberite nepoznatu okruglim dugmetom — izračunava se iz svih ostalih vrednosti. Menjajte bilo koji broj.|Elija la incógnita con el botón redondo: se calcula a partir de los demás valores. Edite cualquier número.|Choisissez l'inconnue avec le bouton rond : elle est calculée à partir des autres valeurs. Modifiez n'importe quel nombre.|Wählen Sie die Unbekannte mit dem runden Knopf – sie wird aus allen anderen Werten berechnet. Ändern Sie beliebige Zahlen.
+Use values of the object selected in the Sandbox|Koristi vrednosti objekta izabranog u Sandbox-u|Usar valores del objeto seleccionado en el Sandbox|Utiliser les valeurs de l'objet sélectionné dans le Sandbox|Werte des im Sandbox gewählten Objekts verwenden
+Tip: select a moving object in the Physics Sandbox to copy its mass, speed, … here.|Savet: izaberite pokretni objekat u Sandbox-u da ovde kopirate njegovu masu, brzinu, …|Consejo: seleccione un objeto en movimiento en el Sandbox para copiar aquí su masa, rapidez, …|Astuce : sélectionnez un objet en mouvement dans le Sandbox pour copier ici sa masse, sa vitesse, …|Tipp: Wählen Sie im Sandbox ein bewegtes Objekt, um dessen Masse, Geschwindigkeit, … hierher zu kopieren.
+Solve for this variable|Reši po ovoj promenljivoj|Despejar esta variable|Résoudre pour cette variable|Nach dieser Variablen auflösen
+constant|konstanta|constante|constante|Konstante
+Reset to defaults|Vrati podrazumevano|Restablecer valores|Rétablir les valeurs par défaut|Auf Standard zurücksetzen
+Result|Rezultat|Resultado|Résultat|Ergebnis
+Copy|Kopiraj|Copiar|Copier|Kopieren
+How does the result depend on one variable?|Kako rezultat zavisi od jedne promenljive?|¿Cómo depende el resultado de una variable?|Comment le résultat dépend-il d'une variable ?|Wie hängt das Ergebnis von einer Variablen ab?
+Vary:|Menjaj:|Variar:|Faire varier :|Variieren:
+Reset view|Vrati pogled|Restablecer vista|Réinitialiser la vue|Ansicht zurücksetzen
+All other values stay fixed. Scroll to zoom, drag to pan.|Sve ostale vrednosti ostaju fiksne. Točkić za zumiranje, prevlačenje za pomeranje.|Los demás valores quedan fijos. Rueda para zoom, arrastre para desplazar.|Les autres valeurs restent fixes. Molette pour zoomer, glisser pour déplacer.|Alle anderen Werte bleiben fest. Mausrad zum Zoomen, Ziehen zum Verschieben.
+No graph for this problem.|Nema grafika za ovaj problem.|No hay gráfico para este problema.|Pas de graphique pour ce problème.|Kein Diagramm für dieses Problem.
+CHECK|PROVERA|COMPROBACIÓN|VÉRIFICATION|PRÜFUNG
+NOTE|NAPOMENA|NOTA|REMARQUE|HINWEIS
+Problem|Zadatak|Problema|Problème|Aufgabe
+Solve|Reši|Resolver|Résoudre|Lösen
+Examples  ▾|Primeri  ▾|Ejemplos  ▾|Exemples  ▾|Beispiele  ▾
+Clear|Obriši|Borrar|Effacer|Löschen
+Quadratic method:|Metoda za kvadratnu jednačinu:|Método cuadrático:|Méthode pour l'équation du second degré :|Methode für die quadratische Gleichung:
+This problem can't be solved here|Ovaj zadatak se ovde ne može rešiti|Este problema no se puede resolver aquí|Ce problème ne peut pas être résolu ici|Diese Aufgabe kann hier nicht gelöst werden
+What the solver understands:|Šta rešavač razume:|Lo que entiende el solucionador:|Ce que le solveur comprend :|Was der Löser versteht:
+original problem|originalni zadatak|problema original|problème d'origine|ursprüngliche Aufgabe
+Answer|Odgovor|Respuesta|Réponse|Antwort
+Number line|Brojna prava|Recta numérica|Droite numérique|Zahlengerade
+Filled dot: endpoint included.  Hollow dot: excluded.|Pun krug: kraj je uključen.  Prazan krug: isključen.|Punto lleno: extremo incluido.  Punto vacío: excluido.|Point plein : extrémité incluse.  Point vide : exclue.|Gefüllter Punkt: Randpunkt enthalten.  Leerer Punkt: ausgeschlossen.
+Graph|Grafik|Gráfico|Graphique|Diagramm
+Drag to pan, scroll to zoom. Green dots mark the solution(s).|Prevlačenjem pomerajte, točkićem zumirajte. Zelene tačke označavaju rešenja.|Arrastre para desplazar, rueda para zoom. Los puntos verdes marcan las soluciones.|Glissez pour déplacer, molette pour zoomer. Les points verts marquent les solutions.|Ziehen zum Verschieben, Mausrad zum Zoomen. Grüne Punkte markieren die Lösungen.
+Unknown variable '{0}'. Use x, y, t and the parameters a, b, c, d.|Nepoznata promenljiva '{0}'. Koristite x, y, t i parametre a, b, c, d.|Variable desconocida '{0}'. Use x, y, t y los parámetros a, b, c, d.|Variable inconnue '{0}'. Utilisez x, y, t et les paramètres a, b, c, d.|Unbekannte Variable '{0}'. Verwenden Sie x, y, t und die Parameter a, b, c, d.
+(empty)|(prazno)|(vacío)|(vide)|(leer)
+Write a relation such as y > x^2 or x^2 + y^2 = 4.|Napišite relaciju, npr. y > x^2 ili x^2 + y^2 = 4.|Escriba una relación como y > x^2 o x^2 + y^2 = 4.|Écrivez une relation comme y > x^2 ou x^2 + y^2 = 4.|Schreiben Sie eine Relation wie y > x^2 oder x^2 + y^2 = 4.
+Unknown variable '{0}'.|Nepoznata promenljiva '{0}'.|Variable desconocida '{0}'.|Variable inconnue '{0}'.|Unbekannte Variable '{0}'.
+y-intercept: (0, {0})|presek sa y-osom: (0, {0})|corte con el eje y: (0, {0})|ordonnée à l'origine : (0, {0})|y-Achsenabschnitt: (0, {0})
+root: x = {0}|nula: x = {0}|raíz: x = {0}|racine : x = {0}|Nullstelle: x = {0}
+discontinuity (pole / jump) near x = {0}|prekid (pol / skok) blizu x = {0}|discontinuidad (polo / salto) cerca de x = {0}|discontinuité (pôle / saut) près de x = {0}|Unstetigkeit (Pol / Sprung) nahe x = {0}
+intersection of f{0} and f{1}: ({2}, {3})|presek f{0} i f{1}: ({2}, {3})|intersección de f{0} y f{1}: ({2}, {3})|intersection de f{0} et f{1} : ({2}, {3})|Schnittpunkt von f{0} und f{1}: ({2}, {3})
+Curves|Krive|Curvas|Courbes|Kurven
++ Add  ▾|+ Dodaj  ▾|+ Añadir  ▾|+ Ajouter  ▾|+ Hinzufügen  ▾
+t from|t od|t desde|t de|t von
+Length ~ magnitude|Dužina ~ intenzitet|Longitud ~ módulo|Longueur ~ norme|Länge ~ Betrag
+Streamlines|Strujnice|Líneas de corriente|Lignes de courant|Stromlinien
+Nothing to draw. Add a curve or pick an example.|Nema šta da se crta. Dodajte krivu ili izaberite primer.|Nada que dibujar. Añada una curva o elija un ejemplo.|Rien à tracer. Ajoutez une courbe ou choisissez un exemple.|Nichts zu zeichnen. Fügen Sie eine Kurve hinzu oder wählen Sie ein Beispiel.
+Parameters (use a, b, c, d in any formula)|Parametri (koristite a, b, c, d u formulama)|Parámetros (use a, b, c, d en cualquier fórmula)|Paramètres (utilisez a, b, c, d dans les formules)|Parameter (a, b, c, d in beliebigen Formeln verwenden)
+Slider range|Opseg klizača|Rango del deslizador|Plage du curseur|Reglerbereich
+anim|anim.|anim.|anim.|Anim.
+Equal axis scale (1:1)|Jednake razmere osa (1:1)|Escala de ejes igual (1:1)|Échelle égale des axes (1:1)|Gleicher Achsenmaßstab (1:1)
+Mark roots, extrema, intersections, asymptotes|Označi nule, ekstreme, preseke, asimptote|Marcar raíces, extremos, intersecciones, asíntotas|Marquer racines, extrema, intersections, asymptotes|Nullstellen, Extrema, Schnittpunkte, Asymptoten markieren
+Only the visible part of the graph is analysed.|Analizira se samo vidljivi deo grafika.|Solo se analiza la parte visible del gráfico.|Seule la partie visible du graphique est analysée.|Nur der sichtbare Teil des Diagramms wird analysiert.
+Type formulas with ^ for powers, abs(), sqrt(), ln(), sin(), pi, e. Multiplication signs are optional: 2x, a sin(bx).|Formule pišite sa ^ za stepen, abs(), sqrt(), ln(), sin(), pi, e. Znak množenja je opcion: 2x, a sin(bx).|Escriba fórmulas con ^ para potencias, abs(), sqrt(), ln(), sin(), pi, e. El signo de multiplicar es opcional: 2x, a sin(bx).|Saisissez les formules avec ^ pour les puissances, abs(), sqrt(), ln(), sin(), pi, e. Le signe de multiplication est facultatif : 2x, a sin(bx).|Formeln mit ^ für Potenzen, abs(), sqrt(), ln(), sin(), pi, e. Das Malzeichen ist optional: 2x, a sin(bx).
+Drag = pan   ·   wheel = zoom (Shift: x only, Ctrl: y only)   ·   dashed vertical lines = asymptotes / discontinuities|Prevlačenje = pomeranje   ·   točkić = zum (Shift: samo x, Ctrl: samo y)   ·   isprekidane vertikale = asimptote / prekidi|Arrastrar = desplazar   ·   rueda = zoom (Mayús: solo x, Ctrl: solo y)   ·   líneas verticales discontinuas = asíntotas / discontinuidades|Glisser = déplacer   ·   molette = zoom (Maj : x seulement, Ctrl : y seulement)   ·   verticales pointillées = asymptotes / discontinuités|Ziehen = verschieben   ·   Mausrad = Zoom (Umschalt: nur x, Strg: nur y)   ·   gestrichelte Senkrechte = Asymptoten / Unstetigkeiten
+Formula error:|Greška u formuli:|Error en la fórmula:|Erreur de formule :|Formelfehler:
+No real solution for {0} with these values. Check that the inputs make physical sense (for example no division by zero or square root of a negative number).|Nema realnog rešenja za {0} sa ovim vrednostima. Proverite da li ulazi imaju fizičkog smisla (npr. nema deljenja nulom ni korena iz negativnog broja).|No hay solución real para {0} con estos valores. Compruebe que los datos tengan sentido físico (por ejemplo, sin división por cero ni raíz de un número negativo).|Pas de solution réelle pour {0} avec ces valeurs. Vérifiez que les données ont un sens physique (par exemple pas de division par zéro ni de racine d'un nombre négatif).|Keine reelle Lösung für {0} mit diesen Werten. Prüfen Sie, ob die Eingaben physikalisch sinnvoll sind (z. B. keine Division durch null oder Wurzel aus einer negativen Zahl).
+Formula:|Formula:|Fórmula:|Formule :|Formel:
+Insert the known values:|Uvrstimo poznate vrednosti:|Sustituimos los valores conocidos:|Remplaçons par les valeurs connues :|Bekannte Werte einsetzen:
+Calculate:|Izračunamo:|Calculamos:|Calculons :|Berechnen:
+Solve this equation for {0}:|Reši ovu jednačinu po {0}:|Resuelva esta ecuación para {0}:|Résolvez cette équation pour {0} :|Lösen Sie diese Gleichung nach {0}:

@@ -1,0 +1,96 @@
+add.title|Add|Dodaj|Añadir|Ajouter|Hinzufügen
+add.shapes|Shapes|Oblici|Formas|Formes|Formen
+add.surfaces|Surfaces|Podloge|Superficies|Surfaces|Flächen
+add.joints|Joints and levers|Veze i poluge|Uniones y palancas|Liaisons et leviers|Gelenke und Hebel
+add.circuit|Electric circuit|Električno kolo|Circuito eléctrico|Circuit électrique|Stromkreis
+add.boom|Explosives|Eksplozivi|Explosivos|Explosifs|Sprengstoffe
+add.ball|Ball|Lopta|Bola|Balle|Ball
+add.box|Box|Kutija|Caja|Boîte|Kiste
+add.triangle|Triangle|Trougao|Triángulo|Triangle|Dreieck
+add.wedge|Wedge|Klin|Cuña|Coin|Keil
+add.polygon|Polygon|Mnogougao|Polígono|Polygone|Vieleck
+add.sector|Sector|Isečak|Sector|Secteur|Sektor
+add.capsule|Capsule|Kapsula|Cápsula|Capsule|Kapsel
+add.ellipse|Ellipse|Elipsa|Elipse|Ellipse|Ellipse
+add.star|Star|Zvezda|Estrella|Étoile|Stern
+add.freehand|Draw shape|Nacrtaj oblik|Dibujar forma|Dessiner|Zeichnen
+add.floor|Floor|Pod|Suelo|Sol|Boden
+add.ramp|Ramp|Rampa|Rampa|Rampe|Rampe
+add.wall|Wall|Zid|Pared|Mur|Wand
+add.halfpipe|Half-pipe|Polucev|Media tubería|Demi-tube|Halfpipe
+add.hills|Hills|Brda|Colinas|Collines|Hügel
+add.drawsurface|Draw surface|Nacrtaj podlogu|Dibujar superficie|Dessiner surface|Fläche zeichnen
+add.bomb|Bomb|Bomba|Bomba|Bombe|Bombe
+add.tnt|TNT crate|TNT sanduk|Caja TNT|Caisse TNT|TNT-Kiste
+joint.pivot|Pivot|Šarka|Pivote|Pivot|Drehgelenk
+joint.rod|Rod|Štap|Varilla|Tige|Stab
+joint.rope|Rope|Uže|Cuerda|Corde|Seil
+joint.spring|Spring|Opruga|Resorte|Ressort|Feder
+joint.pulley|Pulley|Kotur|Polea|Poulie|Rolle
+joint.weld|Weld|Zavarivanje|Soldadura|Soudure|Verschweißen
+joint.slider|Slider|Klizač|Deslizador|Glissière|Schieber
+part.battery|Battery|Baterija|Batería|Pile|Batterie
+part.resistor|Resistor|Otpornik|Resistencia|Résistance|Widerstand
+part.bulb|Bulb|Sijalica|Bombilla|Ampoule|Glühbirne
+part.switch|Switch|Prekidač|Interruptor|Interrupteur|Schalter
+part.capacitor|Capacitor|Kondenzator|Condensador|Condensateur|Kondensator
+part.ammeter|Ammeter|Ampermetar|Amperímetro|Ampèremètre|Amperemeter
+part.voltmeter|Voltmeter|Voltmetar|Voltímetro|Voltmètre|Voltmeter
+part.wire|Wire|Žica|Cable|Fil|Draht
+circ.burned|burned out|pregorela|quemada|grillée|durchgebrannt
+circ.closed|closed|zatvoren|cerrado|fermé|geschlossen
+circ.open|open|otvoren|abierto|ouvert|offen
+hint.place|Click on the canvas to place it (Shift keeps the tool). Right-click cancels.|Klikni na platno da ga postaviš (Shift zadržava alat). Desni klik poništava.|Haz clic en el lienzo para colocarlo (Mayús mantiene la herramienta). Clic derecho cancela.|Cliquez sur la zone pour le placer (Maj garde l'outil). Clic droit annule.|Auf die Fläche klicken zum Platzieren (Umschalt behält das Werkzeug). Rechtsklick bricht ab.
+hint.surface|Click points for your own surface, right-click or Enter to finish.|Klikći tačke svoje podloge, desni klik ili Enter za kraj.|Haz clic en puntos para tu superficie; clic derecho o Intro para terminar.|Cliquez des points pour votre surface ; clic droit ou Entrée pour finir.|Punkte für die eigene Fläche anklicken, Rechtsklick oder Enter beendet.
+hint.free|Hold the mouse button and draw the outline of any shape. Let go to finish (no self-crossing).|Drži taster miša i nacrtaj obris bilo kog oblika. Pusti da završiš (bez samopresecanja).|Mantén pulsado el ratón y dibuja el contorno de cualquier forma. Suelta para terminar (sin cruzarse).|Maintenez le bouton et dessinez le contour d'une forme. Relâchez pour finir (sans croisement).|Maustaste halten und beliebige Umrisse zeichnen. Loslassen beendet (ohne Selbstüberschneidung).
+hint.joint1|Click on a body to pin it at that point. Click another body afterwards to join the two; click empty space to pin to the world.|Klikni na telo da ga zakačiš u toj tački. Zatim klikni drugo telo da ih spojiš; klik na prazno zakači za svet.|Haz clic en un cuerpo para fijarlo en ese punto. Luego otro cuerpo para unirlos; clic en vacío fija al mundo.|Cliquez un corps pour le fixer en ce point, puis un autre pour les relier ; clic dans le vide = fixer au monde.|Auf einen Körper klicken, um ihn dort festzumachen. Dann einen zweiten anklicken, um beide zu verbinden; leerer Raum = an die Welt.
+hint.joint2|Click the first end (a body or empty space = the world), then click the second end.|Klikni prvi kraj (telo ili prazno = svet), zatim drugi kraj.|Haz clic en el primer extremo (un cuerpo o el vacío = el mundo) y luego en el segundo.|Cliquez la première extrémité (un corps ou le vide = le monde), puis la seconde.|Erstes Ende anklicken (Körper oder leerer Raum = Welt), dann das zweite Ende.
+hint.part|Click to place the part. Right-click or Esc stops. Click a part later to select or move it.|Klikni da postaviš deo. Desni klik ili Esc prekida. Kasnije klikni na deo da ga izabereš ili pomeriš.|Haz clic para colocar la pieza. Clic derecho o Esc termina. Luego haz clic en una pieza para seleccionarla o moverla.|Cliquez pour placer la pièce. Clic droit ou Échap arrête. Cliquez ensuite pour la sélectionner ou la déplacer.|Zum Platzieren klicken. Rechtsklick oder Esc beendet. Später ein Teil anklicken, um es zu wählen oder zu verschieben.
+hint.wire|Click one terminal (the dot at the end of a part), then another terminal to connect them.|Klikni jedan priključak (tačka na kraju dela), zatim drugi da ih spojiš.|Haz clic en un terminal (el punto en el extremo de la pieza) y luego en otro para conectarlos.|Cliquez une borne (le point au bout de la pièce), puis une autre pour les relier.|Einen Anschluss (Punkt am Teilende) anklicken, dann einen zweiten zum Verbinden.
+sb.scene|Scene|Scena|Escena|Scène|Szene
+sb.clear|Clear all|Obriši sve|Borrar todo|Tout effacer|Alles löschen
+sb.objects|Objects|Objekti|Objetos|Objets|Objekte
+sb.delete|Delete|Obriši|Eliminar|Supprimer|Löschen
+sb.duplicate|Duplicate|Dupliraj|Duplicar|Dupliquer|Duplizieren
+sb.cmax|Speed must stay below the speed of light (c = 299 792 458 m/s). Value limited.|Brzina mora ostati ispod brzine svetlosti (c = 299 792 458 m/s). Vrednost je ograničena.|La velocidad debe quedar por debajo de la de la luz (c = 299 792 458 m/s). Valor limitado.|La vitesse doit rester inférieure à celle de la lumière (c = 299 792 458 m/s). Valeur limitée.|Die Geschwindigkeit muss unter der Lichtgeschwindigkeit bleiben (c = 299 792 458 m/s). Wert begrenzt.
+sb.vel.t0|Velocity can only be set at t = 0. Press Reset (R) first.|Brzina se može zadati samo u t = 0. Prvo pritisni Reset (R).|La velocidad solo se puede fijar en t = 0. Pulsa antes Reiniciar (R).|La vitesse ne se règle qu'à t = 0. Appuyez d'abord sur Réinitialiser (R).|Die Geschwindigkeit lässt sich nur bei t = 0 setzen. Zuerst Zurücksetzen (R) drücken.
+sb.paused|Paused mid-run: press Play to push objects with the mouse, or Reset (R) to edit the starting positions.|Pauzirano usred simulacije: pritisni Play da guraš objekte mišem ili Reset (R) da menjaš početne položaje.|En pausa: pulsa Reproducir para empujar objetos con el ratón, o Reiniciar (R) para editar posiciones iniciales.|En pause : appuyez sur Lecture pour pousser les objets à la souris, ou Réinitialiser (R) pour modifier les positions de départ.|Pausiert: Abspielen drücken, um Objekte mit der Maus zu schieben, oder Zurücksetzen (R) für die Startpositionen.
+sb.static.t0|Static objects can be moved at t = 0 (press Reset).|Statični objekti se pomeraju u t = 0 (pritisni Reset).|Los objetos estáticos se mueven en t = 0 (pulsa Reiniciar).|Les objets fixes se déplacent à t = 0 (appuyez sur Réinitialiser).|Statische Objekte lassen sich bei t = 0 verschieben (Zurücksetzen drücken).
+sb.free.small|That shape is too small or too thin. Draw a bigger outline.|Oblik je premali ili pretanak. Nacrtaj veći obris.|La forma es demasiado pequeña o fina. Dibuja un contorno mayor.|La forme est trop petite ou trop fine. Dessinez un contour plus grand.|Die Form ist zu klein oder zu dünn. Größeren Umriss zeichnen.
+sb.free.cross|The outline crosses itself. Draw it again without crossing lines.|Obris se preseca sam sa sobom. Nacrtaj ponovo bez presecanja linija.|El contorno se cruza consigo mismo. Dibújalo de nuevo sin cruces.|Le contour se croise. Redessinez-le sans croisement.|Der Umriss überschneidet sich. Neu zeichnen, ohne dass sich Linien kreuzen.
+sb.joint.same|A joint needs two different bodies (or one body and the world).|Veza traži dva različita tela (ili telo i svet).|Una unión necesita dos cuerpos distintos (o un cuerpo y el mundo).|Une liaison nécessite deux corps différents (ou un corps et le monde).|Ein Gelenk braucht zwei verschiedene Körper (oder einen Körper und die Welt).
+sb.joint.none|Click on at least one body.|Klikni na bar jedno telo.|Haz clic en al menos un cuerpo.|Cliquez sur au moins un corps.|Mindestens einen Körper anklicken.
+sb.helpline|Drag: move  ·  Shift+drag: set velocity  ·  Ctrl+drag: set force  ·  wheel: zoom  ·  empty space: pan  ·  WASD / arrows: camera  ·  Space: play/pause|Prevuci: pomeri  ·  Shift+prevuci: brzina  ·  Ctrl+prevuci: sila  ·  točkić: zum  ·  prazno: pomeraj pogled  ·  WASD / strelice: kamera  ·  Space: play/pauza|Arrastrar: mover  ·  Mayús+arrastrar: velocidad  ·  Ctrl+arrastrar: fuerza  ·  rueda: zoom  ·  vacío: desplazar  ·  WASD / flechas: cámara  ·  Espacio: reproducir/pausa|Glisser : déplacer  ·  Maj+glisser : vitesse  ·  Ctrl+glisser : force  ·  molette : zoom  ·  vide : panoramique  ·  WASD / flèches : caméra  ·  Espace : lecture/pause|Ziehen: bewegen  ·  Umschalt+Ziehen: Geschwindigkeit  ·  Strg+Ziehen: Kraft  ·  Rad: Zoom  ·  leerer Raum: schwenken  ·  WASD / Pfeile: Kamera  ·  Leertaste: Abspielen/Pause
+shape.freehand|Freehand shape|Slobodan oblik|Forma libre|Forme libre|Freie Form
+shape.surface|Surface|Podloga|Superficie|Surface|Fläche
+tb.play|Play|Pokreni|Reproducir|Lecture|Abspielen
+tb.pause|Pause|Pauza|Pausa|Pause|Pause
+tb.step|Step|Korak|Paso|Pas|Schritt
+tb.reset|Reset|Reset|Reiniciar|Réinitialiser|Zurücksetzen
+tb.fit|Fit view|Prilagodi pogled|Ajustar vista|Ajuster la vue|Ansicht anpassen
+tb.speed|Speed|Brzina|Velocidad|Vitesse|Tempo
+tb.time|Time|Vreme|Tiempo|Temps|Zeit
+tb.edit|t = 0: drag objects to edit|t = 0: prevuci objekte za izmenu|t = 0: arrastra objetos para editar|t = 0 : glissez les objets pour modifier|t = 0: Objekte zum Bearbeiten ziehen
+tb.running|running|u toku|en marcha|en cours|läuft
+graph.hint|Press Play to record graphs for the selected object.|Pritisni Pokreni da se snime grafici za izabrani objekat.|Pulsa Reproducir para registrar gráficas del objeto seleccionado.|Appuyez sur Lecture pour enregistrer les graphiques de l'objet sélectionné.|Abspielen drücken, um Diagramme für das gewählte Objekt aufzuzeichnen.
+graph.show|Graphs|Grafici|Gráficas|Graphiques|Diagramme
+graph.vel|Velocity|Brzina|Velocidad|Vitesse|Geschwindigkeit
+graph.pos|Position|Položaj|Posición|Position|Position
+graph.acc|Acceleration|Ubrzanje|Aceleración|Accélération|Beschleunigung
+graph.energy|Energy|Energija|Energía|Énergie|Energie
+graph.forces|Forces|Sile|Fuerzas|Forces|Kräfte
+torque.sum|Σ torque about the pivot|Σ momenata oko oslonca|Σ momentos respecto al pivote|Σ moments autour du pivot|Σ Drehmomente um den Drehpunkt
+disp.grid|Grid|Mreža|Cuadrícula|Grille|Raster
+disp.trails|Trails|Tragovi|Estelas|Traînées|Spuren
+disp.labels|Labels|Oznake|Etiquetas|Étiquettes|Beschriftungen
+disp.contacts|Contact points|Tačke dodira|Puntos de contacto|Points de contact|Kontaktpunkte
+disp.names|Names|Imena|Nombres|Noms|Namen
+disp.follow|Follow selected|Prati izabrano|Seguir selección|Suivre la sélection|Auswahl folgen
+disp.allvec|Vectors on all objects|Vektori na svim objektima|Vectores en todos los objetos|Vecteurs sur tous les objets|Vektoren an allen Objekten
+disp.torque|Torque about pivot|Moment sile oko oslonca|Momento respecto al pivote|Moment autour du pivot|Drehmoment um Drehpunkt
+disp.veclen|Vector length|Dužina vektora|Longitud de vectores|Longueur des vecteurs|Vektorlänge
+disp.comp|Components along|Komponente duž|Componentes según|Composantes selon|Komponenten entlang
+disp.frame.world|World x / y|Svet x / y|Mundo x / y|Monde x / y|Welt x / y
+disp.frame.surface|Surface (∥ and ⊥)|Podloga (∥ i ⊥)|Superficie (∥ y ⊥)|Surface (∥ et ⊥)|Fläche (∥ und ⊥)
+disp.efield|Electric field arrows|Strelice električnog polja|Flechas del campo eléctrico|Flèches du champ électrique|Pfeile des elektrischen Felds
+disp.epot|Electric potential map|Mapa električnog potencijala|Mapa del potencial eléctrico|Carte du potentiel électrique|Karte des elektrischen Potenzials

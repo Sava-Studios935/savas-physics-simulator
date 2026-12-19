@@ -1,0 +1,24 @@
+Diode|Dioda|Diodo|Diode|Diode
+LED|LED dioda|LED|LED|LED
+Inductor|Kalem (induktor)|Inductor|Inductance (bobine)|Spule
+AC source|Izvor naizmenične struje|Fuente de CA|Source alternative|Wechselspannungsquelle
+Rheostat|Reostat|Reóstato|Rhéostat|Rheostat
+Fuse|Osigurač|Fusible|Fusible|Sicherung
+Current source|Strujni izvor|Fuente de corriente|Source de courant|Stromquelle
+Forward voltage (V)|Napon provođenja (V)|Tensión directa (V)|Tension directe (V)|Durchlassspannung (V)
+Voltage across the diode at 10 mA. Silicon about 0.7 V.|Napon na diodi pri 10 mA. Silicijum oko 0,7 V.|Tensión en el diodo a 10 mA. Silicio, unos 0,7 V.|Tension aux bornes de la diode à 10 mA. Silicium : environ 0,7 V.|Spannung an der Diode bei 10 mA. Silizium etwa 0,7 V.
+Red about 1.8 V, green about 2.2 V, blue about 3.0 V. The colour of the glow follows it.|Crvena oko 1,8 V, zelena oko 2,2 V, plava oko 3,0 V. Boja sjaja prati ovu vrednost.|Rojo unos 1,8 V, verde 2,2 V, azul 3,0 V. El color del brillo lo sigue.|Rouge environ 1,8 V, vert 2,2 V, bleu 3,0 V. La couleur de la lueur en dépend.|Rot etwa 1,8 V, grün 2,2 V, blau 3,0 V. Die Leuchtfarbe folgt diesem Wert.
+Maximum current (A)|Najveća struja (A)|Corriente máxima (A)|Courant maximal (A)|Maximaler Strom (A)
+An LED without a series resistor draws far more than this and burns out.|LED bez otpornika na red povlači mnogo više od ovoga i pregori.|Un LED sin resistencia en serie consume mucho más y se quema.|Une LED sans résistance en série consomme bien plus et grille.|Eine LED ohne Vorwiderstand zieht viel mehr und brennt durch.
+Inductance (mH)|Induktivnost (mH)|Inductancia (mH)|Inductance (mH)|Induktivität (mH)
+Initial current (A)|Početna struja (A)|Corriente inicial (A)|Courant initial (A)|Anfangsstrom (A)
+Current in the coil when the simulation is reset.|Struja u kalemu kada se simulacija resetuje.|Corriente en la bobina al reiniciar la simulación.|Courant dans la bobine à la réinitialisation de la simulation.|Strom in der Spule beim Zurücksetzen der Simulation.
+Amplitude (V)|Amplituda (V)|Amplitud (V)|Amplitude (V)|Amplitude (V)
+Frequency (Hz)|Frekvencija (Hz)|Frecuencia (Hz)|Fréquence (Hz)|Frequenz (Hz)
+Above about 50 Hz the 1/240 s time step is too coarse to show the waveform.|Iznad oko 50 Hz vremenski korak od 1/240 s je previše grub da prikaže talasni oblik.|Por encima de unos 50 Hz el paso de 1/240 s es demasiado grueso para mostrar la forma de onda.|Au-delà d'environ 50 Hz, le pas de 1/240 s est trop grossier pour montrer la forme d'onde.|Oberhalb von etwa 50 Hz ist der Zeitschritt von 1/240 s zu grob für die Kurvenform.
+RMS value|Efektivna vrednost|Valor eficaz|Valeur efficace|Effektivwert
+Maximum resistance (Ω)|Najveća otpornost (Ω)|Resistencia máxima (Ω)|Résistance maximale (Ω)|Maximaler Widerstand (Ω)
+Wiper position (0-1)|Položaj klizača (0-1)|Posición del cursor (0-1)|Position du curseur (0-1)|Position des Schleifers (0-1)
+Fuse rating (A)|Nazivna struja osigurača (A)|Corriente nominal del fusible (A)|Courant nominal du fusible (A)|Nennstrom der Sicherung (A)
+The fuse blows for good when the current exceeds this. Reset the simulation to replace it.|Osigurač trajno pregori kada struja pređe ovu vrednost. Resetuj simulaciju da ga zameniš.|El fusible se funde para siempre si la corriente lo supera. Reinicia la simulación para cambiarlo.|Le fusible fond définitivement si le courant dépasse cette valeur. Réinitialisez la simulation pour le remplacer.|Die Sicherung brennt endgültig durch, wenn der Strom diesen Wert überschreitet. Simulation zurücksetzen, um sie zu ersetzen.
+Current (A)|Struja (A)|Corriente (A)|Courant (A)|Strom (A)

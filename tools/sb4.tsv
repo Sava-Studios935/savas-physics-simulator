@@ -1,0 +1,222 @@
+2D Schroedinger equation on a 128 x 128 grid (units hbar = m = 1). Draw walls, add wave packets, measure.|2D Šredingerova jednačina na mreži 128 x 128 (jedinice hbar = m = 1). Crtajte zidove, dodajte talasne pakete, merite.|Ecuación de Schrödinger 2D en una malla de 128 x 128 (unidades hbar = m = 1). Dibuje paredes, añada paquetes de ondas, mida.|Équation de Schrödinger 2D sur une grille de 128 x 128 (unités hbar = m = 1). Dessinez des murs, ajoutez des paquets d'ondes, mesurez.|2D-Schrödinger-Gleichung auf einem 128 x 128 Gitter (Einheiten hbar = m = 1). Zeichnen Sie Wände, fügen Sie Wellenpakete hinzu, messen Sie.
+Tool|Alat|Herramienta|Outil|Werkzeug
+Add packet (drag = momentum)|Dodaj paket (prevlačenje = impuls)|Añadir paquete (arrastrar = momento)|Ajouter un paquet (glisser = impulsion)|Paket hinzufügen (Ziehen = Impuls)
+Draw wall|Crtaj zid|Dibujar pared|Dessiner un mur|Wand zeichnen
+Erase|Briši|Borrar|Effacer|Löschen
+Straight wall (drag)|Prav zid (prevlačenje)|Pared recta (arrastrar)|Mur droit (glisser)|Gerade Wand (Ziehen)
+Detector (click = measure)|Detektor (klik = merenje)|Detector (clic = medir)|Détecteur (clic = mesure)|Detektor (Klick = Messung)
+Packet width sigma|Širina paketa sigma|Anchura del paquete sigma|Largeur du paquet sigma|Paketbreite Sigma
+Momentum per unit of drag|Impuls po jedinici prevlačenja|Momento por unidad de arrastre|Impulsion par unité de glissement|Impuls pro Ziehlänge
+Detector radius|Poluprečnik detektora|Radio del detector|Rayon du détecteur|Detektorradius
+Wall height V (hbar^2/mL^2); negative = well|Visina zida V (hbar^2/mL^2); negativno = jama|Altura de la pared V (hbar^2/mL^2); negativo = pozo|Hauteur du mur V (hbar^2/mL^2) ; négatif = puits|Wandhöhe V (hbar^2/mL^2); negativ = Mulde
+Scenes|Scene|Escenas|Scènes|Szenen
+Single slit|Jedan prorez|Rendija simple|Fente simple|Einzelspalt
+Closed box|Zatvorena kutija|Caja cerrada|Boîte fermée|Geschlossene Box
+Tunnelling barrier|Barijera za tunelovanje|Barrera de efecto túnel|Barrière tunnel|Tunnelbarriere
+Lens (potential well)|Sočivo (potencijalna jama)|Lente (pozo de potencial)|Lentille (puits de potentiel)|Linse (Potentialmulde)
+Circular billiard|Kružni bilijar|Billar circular|Billard circulaire|Kreisbillard
+Clear wave|Obriši talas|Borrar la onda|Effacer l'onde|Welle löschen
+Clear walls|Obriši zidove|Borrar paredes|Effacer les murs|Wände löschen
+Simulation speed|Brzina simulacije|Velocidad de simulación|Vitesse de simulation|Simulationsgeschwindigkeit
+Absorbing edges|Apsorbujuće ivice|Bordes absorbentes|Bords absorbants|Absorbierende Ränder
+Colour = phase|Boja = faza|Color = fase|Couleur = phase|Farbe = Phase
+Readouts|Očitavanja|Lecturas|Mesures|Messwerte
+Energy <E>|Energija <E>|Energía <E>|Énergie <E>|Energie <E>
+Probability left / right of x = 0|Verovatnoća levo / desno od x = 0|Probabilidad a la izquierda / derecha de x = 0|Probabilité à gauche / à droite de x = 0|Wahrscheinlichkeit links / rechts von x = 0
+Time|Vreme|Tiempo|Temps|Zeit
+Detector clicks|Klikovi detektora|Clics del detector|Clics du détecteur|Detektorklicks
+Click at (%.1f, %.1f): the particle was found here.|Klik na (%.1f, %.1f): čestica je pronađena ovde.|Clic en (%.1f, %.1f): la partícula se encontró aquí.|Clic en (%.1f, %.1f) : la particule a été trouvée ici.|Klick bei (%.1f, %.1f): Das Teilchen wurde hier gefunden.
+No click at (%.1f, %.1f): the particle is not here, the wave function was reshaped.|Nema klika na (%.1f, %.1f): čestice nema ovde, talasna funkcija je preoblikovana.|Sin clic en (%.1f, %.1f): la partícula no está aquí, la función de onda se remodeló.|Pas de clic en (%.1f, %.1f) : la particule n'est pas ici, la fonction d'onde a été remodelée.|Kein Klick bei (%.1f, %.1f): Das Teilchen ist nicht hier, die Wellenfunktion wurde umgeformt.
+2D Sandbox|2D Sandbox|Sandbox 2D|Bac à sable 2D|2D-Sandbox
+Flat mirror|Ravno ogledalo|Espejo plano|Miroir plan|Planspiegel
+Curved mirror|Zakrivljeno ogledalo|Espejo curvo|Miroir courbe|Hohlspiegel
+Thin lens|Tanko sočivo|Lente delgada|Lentille mince|Dünne Linse
+Screen|Zaklon|Pantalla|Écran|Schirm
+Beam splitter|Razdvajač snopa|Divisor de haz|Séparateur de faisceau|Strahlteiler
+Glass prism / block|Staklena prizma / blok|Prisma / bloque de vidrio|Prisme / bloc de verre|Glasprisma / Block
+Glass ball|Staklena kugla|Bola de vidrio|Bille de verre|Glaskugel
+Single ray|Jedan zrak|Rayo único|Rayon unique|Einzelner Strahl
+Parallel beam|Paralelan snop|Haz paralelo|Faisceau parallèle|Paralleles Bündel
+Fan of rays|Lepeza zraka|Abanico de rayos|Éventail de rayons|Strahlenfächer
+Point source|Tačkasti izvor|Fuente puntual|Source ponctuelle|Punktquelle
+Free-form optics: add anything, drag it, rotate it (round handle), change its properties. Rays are traced exactly with Snell's law, not the paraxial approximation.|Slobodna optika: dodajte šta god želite, prevlačite, rotirajte (okruglom ručkom), menjajte svojstva. Zraci se prate tačno po Snelovom zakonu, ne u paraksijalnoj aproksimaciji.|Óptica libre: añada lo que quiera, arrástrelo, gírelo (tirador redondo), cambie sus propiedades. Los rayos se trazan exactamente con la ley de Snell, no en la aproximación paraxial.|Optique libre : ajoutez ce que vous voulez, déplacez-le, tournez-le (poignée ronde), modifiez ses propriétés. Les rayons sont tracés exactement avec la loi de Snell, sans approximation paraxiale.|Freie Optik: Fügen Sie alles hinzu, ziehen und drehen Sie es (runder Griff), ändern Sie die Eigenschaften. Strahlen werden exakt nach dem Snelliusschen Gesetz verfolgt, nicht paraxial genähert.
+Add light|Dodaj svetlost|Añadir luz|Ajouter de la lumière|Licht hinzufügen
+Add object|Dodaj objekat|Añadir objeto|Ajouter un objet|Objekt hinzufügen
+Examples|Primeri|Ejemplos|Exemples|Beispiele
+Prism + white light|Prizma + bela svetlost|Prisma + luz blanca|Prisme + lumière blanche|Prisma + weißes Licht
+Telescope (2 lenses)|Teleskop (2 sočiva)|Telescopio (2 lentes)|Télescope (2 lentilles)|Teleskop (2 Linsen)
+Periscope|Periskop|Periscopio|Périscope|Periskop
+Total internal reflection|Totalna unutrašnja refleksija|Reflexión total interna|Réflexion totale interne|Totalreflexion
+Rainbow in a drop|Duga u kapi|Arcoíris en una gota|Arc-en-ciel dans une goutte|Regenbogen im Tropfen
+Clear all|Obriši sve|Borrar todo|Tout effacer|Alles löschen
+Selected|Izabrano|Seleccionado|Sélection|Ausgewählt
+x (cm)|x (cm)|x (cm)|x (cm)|x (cm)
+y (cm)|y (cm)|y (cm)|y (cm)|y (cm)
+Direction (degrees)|Pravac (stepeni)|Dirección (grados)|Direction (degrés)|Richtung (Grad)
+Number of rays|Broj zraka|Número de rayos|Nombre de rayons|Anzahl der Strahlen
+Beam width (cm)|Širina snopa (cm)|Anchura del haz (cm)|Largeur du faisceau (cm)|Bündelbreite (cm)
+Opening angle (degrees)|Ugao otvaranja (stepeni)|Ángulo de apertura (grados)|Angle d'ouverture (degrés)|Öffnungswinkel (Grad)
+White light (7 colours)|Bela svetlost (7 boja)|Luz blanca (7 colores)|Lumière blanche (7 couleurs)|Weißes Licht (7 Farben)
+Wavelength (nm)|Talasna dužina (nm)|Longitud de onda (nm)|Longueur d'onde (nm)|Wellenlänge (nm)
+Brightness|Osvetljenost|Brillo|Luminosité|Helligkeit
+Delete|Obriši|Eliminar|Supprimer|Löschen
+Rotation (degrees)|Rotacija (stepeni)|Rotación (grados)|Rotation (degrés)|Drehung (Grad)
+Length (cm)|Dužina (cm)|Longitud (cm)|Longueur (cm)|Länge (cm)
+Aperture (cm)|Otvor (cm)|Apertura (cm)|Ouverture (cm)|Öffnung (cm)
+Focal length (cm); negative = diverging|Žižna daljina (cm); negativna = rasipno|Distancia focal (cm); negativa = divergente|Distance focale (cm) ; négative = divergente|Brennweite (cm); negativ = zerstreuend
+Radius of curvature R (cm); focus = R/2|Poluprečnik krivine R (cm); žiža = R/2|Radio de curvatura R (cm); foco = R/2|Rayon de courbure R (cm) ; foyer = R/2|Krümmungsradius R (cm); Brennpunkt = R/2
+Flip (concave <-> convex)|Okreni (udubljeno <-> ispupčeno)|Invertir (cóncavo <-> convexo)|Inverser (concave <-> convexe)|Umkehren (konkav <-> konvex)
+Size (cm)|Veličina (cm)|Tamaño (cm)|Taille (cm)|Größe (cm)
+Sides|Stranice|Lados|Côtés|Seiten
+Width / height|Širina / visina|Anchura / altura|Largeur / hauteur|Breite / Höhe
+Radius (cm)|Poluprečnik (cm)|Radio (cm)|Rayon (cm)|Radius (cm)
+Refractive index n|Indeks prelamanja n|Índice de refracción n|Indice de réfraction n|Brechungsindex n
+Plastic|Plastika|Plástico|Plastique|Kunststoff
+Dispersion strength|Jačina disperzije|Intensidad de la dispersión|Intensité de la dispersion|Stärke der Dispersion
+Duplicate|Dupliraj|Duplicar|Dupliquer|Duplizieren
+Click an object or light source on the canvas to edit it.|Kliknite na objekat ili izvor svetlosti na platnu da ga menjate.|Haga clic en un objeto o fuente de luz del lienzo para editarlo.|Cliquez sur un objet ou une source de lumière sur le canevas pour le modifier.|Klicken Sie auf ein Objekt oder eine Lichtquelle auf der Zeichenfläche, um es zu bearbeiten.
+Physics|Fizika|Física|Physique|Physik
+Partial reflection (Fresnel)|Delimična refleksija (Frenel)|Reflexión parcial (Fresnel)|Réflexion partielle (Fresnel)|Teilreflexion (Fresnel)
+Colour dispersion|Disperzija boja|Dispersión del color|Dispersion des couleurs|Farbdispersion
+Show grid|Prikaži mrežu|Mostrar cuadrícula|Afficher la grille|Gitter anzeigen
+Show surface normals|Prikaži normale|Mostrar normales|Afficher les normales|Normalen anzeigen
+Maximum surfaces per ray|Najviše površina po zraku|Máximo de superficies por rayo|Nombre maximal de surfaces par rayon|Maximale Flächen pro Strahl
+Path of the middle ray of light 1|Putanja srednjeg zraka svetlosti 1|Trayectoria del rayo central de la luz 1|Trajet du rayon central de la lumière 1|Weg des mittleren Strahls von Licht 1
+The middle ray of the first light does not hit anything.|Srednji zrak prvog izvora ništa ne pogađa.|El rayo central de la primera luz no choca con nada.|Le rayon central de la première lumière ne rencontre rien.|Der mittlere Strahl der ersten Lichtquelle trifft nichts.
+Show table|Prikaži tabelu|Mostrar tabla|Afficher le tableau|Tabelle anzeigen
+...|...|...|...|...
+refraction|prelamanje|refracción|réfraction|Brechung
+total internal reflection|totalna unutrašnja refleksija|reflexión total interna|réflexion totale interne|Totalreflexion
+reflection|refleksija|reflexión|réflexion|Reflexion
+thin lens|tanko sočivo|lente delgada|lentille mince|dünne Linse
+split|razdvajanje|división|séparation|Teilung
+beam splitter|razdvajač snopa|divisor de haz|séparateur de faisceau|Strahlteiler
+absorbed by a screen|apsorbovan na zaklonu|absorbido por una pantalla|absorbé par un écran|von einem Schirm absorbiert
+Light on screen|Svetlost na zaklonu|Luz en la pantalla|Lumière sur l'écran|Licht auf dem Schirm
+Too many rays: the picture was cut off. Reduce the number of rays or surfaces.|Previše zraka: slika je odsečena. Smanjite broj zraka ili površina.|Demasiados rayos: la imagen se cortó. Reduzca el número de rayos o superficies.|Trop de rayons : l'image a été coupée. Réduisez le nombre de rayons ou de surfaces.|Zu viele Strahlen: Das Bild wurde abgeschnitten. Verringern Sie die Zahl der Strahlen oder Flächen.
+Drag objects to move them, the round handle rotates (Shift = 15 degree steps). Wheel = zoom, right/middle drag = pan.|Prevlačite objekte da ih pomerate, okrugla ručka ih rotira (Shift = koraci od 15 stepeni). Točkić = zum, desno/srednje prevlačenje = pomeranje pogleda.|Arrastre los objetos para moverlos, el tirador redondo los gira (Mayús = pasos de 15 grados). Rueda = zoom, arrastre derecho/central = desplazar.|Faites glisser les objets pour les déplacer, la poignée ronde les fait tourner (Maj = pas de 15 degrés). Molette = zoom, glisser droit/milieu = déplacer la vue.|Objekte ziehen zum Verschieben, der runde Griff dreht sie (Umschalt = 15-Grad-Schritte). Mausrad = Zoom, Rechts-/Mittelklick-Ziehen = Ansicht verschieben.
+Air 20 C|Vazduh 20 C|Aire 20 C|Air 20 C|Luft 20 C
+Carbon dioxide|Ugljen-dioksid|Dióxido de carbono|Dioxyde de carbone|Kohlendioxid
+Hot air 200 C|Vruć vazduh 200 C|Aire caliente 200 C|Air chaud 200 C|Heiße Luft 200 C
+Helium|Helijum|Helio|Hélium|Helium
+Argon|Argon|Argón|Argon|Argon
+A real 2D wave simulation (12 m x 8 m room, shown in slow motion). Add sources and microphones, draw walls and foam, change the gas.|Prava 2D simulacija talasa (soba 12 m x 8 m, prikazana usporeno). Dodajte izvore i mikrofone, crtajte zidove i penu, menjajte gas.|Una simulación real de ondas 2D (sala de 12 m x 8 m, en cámara lenta). Añada fuentes y micrófonos, dibuje paredes y espuma, cambie el gas.|Une vraie simulation d'ondes 2D (salle de 12 m x 8 m, au ralenti). Ajoutez des sources et des microphones, dessinez des murs et de la mousse, changez le gaz.|Eine echte 2D-Wellensimulation (Raum 12 m x 8 m, in Zeitlupe). Fügen Sie Quellen und Mikrofone hinzu, zeichnen Sie Wände und Schaumstoff, ändern Sie das Gas.
+Select / move|Izaberi / pomeri|Seleccionar / mover|Sélectionner / déplacer|Auswählen / verschieben
+Add sound source|Dodaj izvor zvuka|Añadir fuente de sonido|Ajouter une source sonore|Schallquelle hinzufügen
+Add microphone|Dodaj mikrofon|Añadir micrófono|Ajouter un microphone|Mikrofon hinzufügen
+Draw rigid wall|Crtaj čvrst zid|Dibujar pared rígida|Dessiner un mur rigide|Starre Wand zeichnen
+Draw absorbing foam|Crtaj apsorbujuću penu|Dibujar espuma absorbente|Dessiner de la mousse absorbante|Absorbierenden Schaumstoff zeichnen
+Paint a gas (speed of sound)|Oboji gas (brzina zvuka)|Pintar un gas (velocidad del sonido)|Peindre un gaz (vitesse du son)|Gas malen (Schallgeschwindigkeit)
+Erase walls / foam / gas|Briši zidove / penu / gas|Borrar paredes / espuma / gas|Effacer murs / mousse / gaz|Wände / Schaumstoff / Gas löschen
+Brush radius (m)|Poluprečnik četke (m)|Radio del pincel (m)|Rayon du pinceau (m)|Pinselradius (m)
+Speed of sound:|Brzina zvuka:|Velocidad del sonido:|Vitesse du son :|Schallgeschwindigkeit:
+New source frequency (Hz)|Frekvencija novog izvora (Hz)|Frecuencia de la nueva fuente (Hz)|Fréquence de la nouvelle source (Hz)|Frequenz der neuen Quelle (Hz)
+Continuous tone|Neprekidan ton|Tono continuo|Son continu|Dauerton
+Single pulse (clap)|Jedan impuls (pljesak)|Pulso único (palmada)|Impulsion unique (claquement)|Einzelimpuls (Klatschen)
+Two sources|Dva izvora|Dos fuentes|Deux sources|Zwei Quellen
+Room with echoes|Soba sa odjecima|Sala con ecos|Salle avec échos|Raum mit Echos
+Gas lens (CO2)|Gasno sočivo (CO2)|Lente de gas (CO2)|Lentille de gaz (CO2)|Gaslinse (CO2)
+Barrier and diffraction|Prepreka i difrakcija|Barrera y difracción|Barrière et diffraction|Hindernis und Beugung
+Fire pulses|Ispali impulse|Disparar pulsos|Tirer les impulsions|Impulse auslösen
+Clear waves|Obriši talase|Borrar las ondas|Effacer les ondes|Wellen löschen
+Clear everything|Obriši sve|Borrar todo|Tout effacer|Alles löschen
+Display gain|Pojačanje prikaza|Ganancia de visualización|Gain d'affichage|Anzeigeverstärkung
+Absorbing room edges|Apsorbujuće ivice sobe|Bordes de la sala absorbentes|Bords de la salle absorbants|Absorbierende Raumränder
+Show average intensity instead of pressure|Prikaži srednji intenzitet umesto pritiska|Mostrar la intensidad media en lugar de la presión|Afficher l'intensité moyenne au lieu de la pression|Mittlere Intensität statt Druck anzeigen
+Sound source|Izvor zvuka|Fuente de sonido|Source sonore|Schallquelle
+Amplitude|Amplituda|Amplitud|Amplitude|Amplitude
+Phase (degrees)|Faza (stepeni)|Fase (grados)|Phase (degrés)|Phase (Grad)
+Switched on|Uključeno|Encendido|Allumé|Eingeschaltet
+Microphone|Mikrofon|Micrófono|Microphone|Mikrofon
+Use the Select tool and click a source or a microphone on the canvas.|Koristite alat Izaberi i kliknite izvor ili mikrofon na platnu.|Use la herramienta Seleccionar y haga clic en una fuente o un micrófono del lienzo.|Utilisez l'outil Sélectionner et cliquez sur une source ou un microphone sur le canevas.|Verwenden Sie das Auswahlwerkzeug und klicken Sie auf der Zeichenfläche auf eine Quelle oder ein Mikrofon.
+Cell size|Veličina ćelije|Tamaño de celda|Taille de cellule|Zellengröße
+Sources above about 1200 Hz are poorly resolved on this grid (fewer than 7 cells per wavelength). Slow motion: one second on screen is a few milliseconds of sound.|Izvori iznad oko 1200 Hz su slabo razrešeni na ovoj mreži (manje od 7 ćelija po talasnoj dužini). Usporeno: jedna sekunda na ekranu je nekoliko milisekundi zvuka.|Las fuentes por encima de unos 1200 Hz se resuelven mal en esta malla (menos de 7 celdas por longitud de onda). Cámara lenta: un segundo en pantalla son unos milisegundos de sonido.|Les sources au-dessus d'environ 1200 Hz sont mal résolues sur cette grille (moins de 7 cellules par longueur d'onde). Ralenti : une seconde à l'écran correspond à quelques millisecondes de son.|Quellen über etwa 1200 Hz werden auf diesem Gitter schlecht aufgelöst (weniger als 7 Zellen pro Wellenlänge). Zeitlupe: Eine Sekunde auf dem Bildschirm sind einige Millisekunden Schall.
+1 m|1 m|1 m|1 m|1 m
+Microphone signals (last ~40 ms)|Signali mikrofona (poslednjih ~40 ms)|Señales de los micrófonos (últimos ~40 ms)|Signaux des microphones (derniers ~40 ms)|Mikrofonsignale (letzte ~40 ms)
+Reactor and criticality|Reaktor i kritičnost|Reactor y criticidad|Réacteur et criticité|Reaktor und Kritikalität
+Decay chains|Lanci raspada|Cadenas de desintegración|Chaînes de désintégration|Zerfallsreihen
+Paint a reactor: fuel, moderator, absorber. A Monte Carlo simulation follows thousands of neutrons (fast and thermal) and estimates the multiplication factor k: k > 1 chain reaction grows, k = 1 steady, k < 1 dies out.|Naslikajte reaktor: gorivo, moderator, apsorber. Monte Karlo simulacija prati hiljade neutrona (brzih i termalnih) i procenjuje faktor umnožavanja k: k > 1 lančana reakcija raste, k = 1 stalna je, k < 1 se gasi.|Pinte un reactor: combustible, moderador, absorbente. Una simulación Monte Carlo sigue miles de neutrones (rápidos y térmicos) y estima el factor de multiplicación k: k > 1 la reacción en cadena crece, k = 1 es estable, k < 1 se apaga.|Peignez un réacteur : combustible, modérateur, absorbant. Une simulation Monte-Carlo suit des milliers de neutrons (rapides et thermiques) et estime le facteur de multiplication k : k > 1 la réaction en chaîne croît, k = 1 stable, k < 1 elle s'éteint.|Malen Sie einen Reaktor: Brennstoff, Moderator, Absorber. Eine Monte-Carlo-Simulation verfolgt Tausende Neutronen (schnell und thermisch) und schätzt den Multiplikationsfaktor k: k > 1 Kettenreaktion wächst, k = 1 stabil, k < 1 erlischt.
+Paint with|Boji sa|Pintar con|Peindre avec|Malen mit
+Eraser|Gumica|Borrador|Gomme|Radierer
+Neutron source (source-driven mode)|Izvor neutrona (režim sa spoljnim izvorom)|Fuente de neutrones (modo con fuente externa)|Source de neutrons (mode source externe)|Neutronenquelle (Quellmodus)
+Brush radius (cm)|Poluprečnik četke (cm)|Radio del pincel (cm)|Rayon du pinceau (cm)|Pinselradius (cm)
+Drag a rectangle instead of a brush|Prevuci pravougaonik umesto četke|Arrastrar un rectángulo en vez de un pincel|Glisser un rectangle au lieu d'un pinceau|Rechteck ziehen statt Pinsel
+Enrichment of 'enriched uranium' (% U-235)|Obogaćenje 'obogaćenog urana' (% U-235)|Enriquecimiento del 'uranio enriquecido' (% U-235)|Enrichissement de l'« uranium enrichi » (% U-235)|Anreicherung des 'angereicherten Urans' (% U-235)
+Reflective edges (infinite lattice)|Reflektujuće ivice (beskonačna rešetka)|Bordes reflectantes (red infinita)|Bords réfléchissants (réseau infini)|Reflektierende Ränder (unendliches Gitter)
+Source-driven (fixed neutron sources)|Sa spoljnim izvorom (stalni izvori neutrona)|Con fuente externa (fuentes fijas de neutrones)|Avec source externe (sources de neutrons fixes)|Quellgetrieben (feste Neutronenquellen)
+Bare uranium-235 sphere|Gola kugla urana-235|Esfera desnuda de uranio-235|Sphère nue d'uranium 235|Nackte Uran-235-Kugel
+Water reactor (4 % fuel)|Vodeni reaktor (gorivo 4 %)|Reactor de agua (combustible al 4 %)|Réacteur à eau (combustible à 4 %)|Wasserreaktor (4 % Brennstoff)
+Graphite pile (natural uranium)|Grafitna gomila (prirodni uran)|Pila de grafito (uranio natural)|Pile de graphite (uranium naturel)|Graphitmeiler (Natururan)
+Heavy-water reactor|Reaktor sa teškom vodom|Reactor de agua pesada|Réacteur à eau lourde|Schwerwasserreaktor
+Water reactor with control rods|Vodeni reaktor sa kontrolnim šipkama|Reactor de agua con barras de control|Réacteur à eau avec barres de contrôle|Wasserreaktor mit Steuerstäben
+Subcritical assembly with a source|Potkritični sklop sa izvorom|Conjunto subcrítico con una fuente|Assemblage sous-critique avec une source|Unterkritische Anordnung mit Quelle
+Natural uranium in light water|Prirodni uran u običnoj vodi|Uranio natural en agua ligera|Uranium naturel dans l'eau légère|Natururan in leichtem Wasser
+Reset statistics|Resetuj statistiku|Reiniciar estadísticas|Réinitialiser les statistiques|Statistik zurücksetzen
+Neutrons per batch|Neutrona po seriji|Neutrones por lote|Neutrons par lot|Neutronen pro Charge
+Show|Prikaži|Mostrar|Afficher|Anzeigen
+Materials|Materijali|Materiales|Matériaux|Materialien
+Fission density|Gustina fisija|Densidad de fisiones|Densité de fissions|Spaltungsdichte
+Thermal neutron flux|Fluks termalnih neutrona|Flujo de neutrones térmicos|Flux de neutrons thermiques|Fluss thermischer Neutronen
+Fast neutron flux|Fluks brzih neutrona|Flujo de neutrones rápidos|Flux de neutrons rapides|Fluss schneller Neutronen
+Accumulated heat|Nakupljena toplota|Calor acumulado|Chaleur accumulée|Angesammelte Wärme
+Show neutron paths|Prikaži putanje neutrona|Mostrar trayectorias de neutrones|Afficher les trajectoires des neutrons|Neutronenbahnen anzeigen
+Multiplication M|Umnožavanje M|Multiplicación M|Multiplication M|Multiplikation M
+diverges|divergira|diverge|diverge|divergiert
+k estimated from M|k procenjeno iz M|k estimado a partir de M|k estimé à partir de M|k aus M geschätzt
+> 1|> 1|> 1|> 1|> 1
+Multiplication factor k|Faktor umnožavanja k|Factor de multiplicación k|Facteur de multiplication k|Multiplikationsfaktor k
+Supercritical: the chain reaction runs away|Nadkritično: lančana reakcija izmiče kontroli|Supercrítico: la reacción en cadena se desboca|Surcritique : la réaction en chaîne s'emballe|Überkritisch: Die Kettenreaktion läuft davon
+Supercritical: the chain reaction grows|Nadkritično: lančana reakcija raste|Supercrítico: la reacción en cadena crece|Surcritique : la réaction en chaîne croît|Überkritisch: Die Kettenreaktion wächst
+Subcritical: the chain reaction dies out|Potkritično: lančana reakcija se gasi|Subcrítico: la reacción en cadena se extingue|Sous-critique : la réaction en chaîne s'éteint|Unterkritisch: Die Kettenreaktion erlischt
+Critical: a steady chain reaction|Kritično: stalna lančana reakcija|Crítico: una reacción en cadena estable|Critique : une réaction en chaîne stable|Kritisch: eine stabile Kettenreaktion
+Batches|Serije|Lotes|Lots|Chargen
+Last batch: fission|Poslednja serija: fisija|Último lote: fisión|Dernier lot : fission|Letzte Charge: Spaltung
+Last batch: absorbed without fission|Poslednja serija: apsorbovano bez fisije|Último lote: absorbido sin fisión|Dernier lot : absorbé sans fission|Letzte Charge: ohne Spaltung absorbiert
+Last batch: leaked out|Poslednja serija: pobeglo napolje|Último lote: escapó|Dernier lot : sorti|Letzte Charge: entwichen
+Plutonium-239 bred from U-238|Plutonijum-239 nastao iz U-238|Plutonio-239 generado a partir de U-238|Plutonium 239 produit à partir d'U-238|Aus U-238 erbrütetes Plutonium-239
+One fission releases about 200 MeV = 3.2e-11 J. Fissioning 1 kg of uranium-235 completely would give 8.2e13 J, about 20 000 tonnes of TNT.|Jedna fisija oslobađa oko 200 MeV = 3,2e-11 J. Potpuna fisija 1 kg urana-235 dala bi 8,2e13 J, oko 20 000 tona TNT-a.|Una fisión libera unos 200 MeV = 3,2e-11 J. La fisión completa de 1 kg de uranio-235 daría 8,2e13 J, unas 20 000 toneladas de TNT.|Une fission libère environ 200 MeV = 3,2e-11 J. La fission complète de 1 kg d'uranium 235 donnerait 8,2e13 J, soit environ 20 000 tonnes de TNT.|Eine Spaltung setzt etwa 200 MeV = 3,2e-11 J frei. Die vollständige Spaltung von 1 kg Uran-235 ergäbe 8,2e13 J, etwa 20 000 Tonnen TNT.
+Teaching model: two energy groups (fast and thermal), effective cross sections, 2D geometry, no temperature feedback, no delayed neutrons, no time evolution. It reproduces k_inf of real reactor types qualitatively (natural uranium works in graphite or heavy water, never in light water).|Model za učenje: dve energetske grupe (brzi i termalni), efektivni preseci, 2D geometrija, bez temperaturne povratne sprege, bez zakasnelih neutrona, bez vremenskog razvoja. Kvalitativno reprodukuje k_inf pravih tipova reaktora (prirodni uran radi u grafitu ili teškoj vodi, nikad u običnoj vodi).|Modelo didáctico: dos grupos de energía (rápido y térmico), secciones eficaces efectivas, geometría 2D, sin realimentación de temperatura, sin neutrones retardados, sin evolución temporal. Reproduce cualitativamente el k_inf de reactores reales (el uranio natural funciona con grafito o agua pesada, nunca con agua ligera).|Modèle pédagogique : deux groupes d'énergie (rapide et thermique), sections efficaces effectives, géométrie 2D, pas de rétroaction thermique, pas de neutrons retardés, pas d'évolution temporelle. Il reproduit qualitativement le k_inf de vrais réacteurs (l'uranium naturel fonctionne avec le graphite ou l'eau lourde, jamais avec l'eau légère).|Lehrmodell: zwei Energiegruppen (schnell und thermisch), effektive Wirkungsquerschnitte, 2D-Geometrie, keine Temperaturrückkopplung, keine verzögerten Neutronen, keine zeitliche Entwicklung. Es gibt k_inf echter Reaktortypen qualitativ wieder (Natururan funktioniert mit Graphit oder schwerem Wasser, nie mit leichtem Wasser).
+Every atom decays at a random moment, but half of them go every half-life. Use the time-warp slider to watch a decay chain unfold, from microseconds to billions of years.|Svaki atom se raspada u slučajnom trenutku, ali polovina ih nestane svakog vremena poluraspada. Klizačem ubrzanja vremena gledajte kako se lanac raspada odvija, od mikrosekundi do milijardi godina.|Cada átomo se desintegra en un instante aleatorio, pero la mitad lo hace en cada periodo de semidesintegración. Use el control de aceleración del tiempo para ver cómo se desarrolla una cadena, de microsegundos a miles de millones de años.|Chaque atome se désintègre à un instant aléatoire, mais la moitié disparaît à chaque demi-vie. Utilisez le curseur d'accélération du temps pour voir une chaîne se dérouler, de la microseconde aux milliards d'années.|Jedes Atom zerfällt zu einem zufälligen Zeitpunkt, aber die Hälfte zerfällt in jeder Halbwertszeit. Mit dem Zeitraffer-Regler sehen Sie eine Zerfallsreihe ablaufen, von Mikrosekunden bis zu Milliarden Jahren.
+Number of atoms|Broj atoma|Número de átomos|Nombre d'atomes|Anzahl der Atome
+Jump one half-life of the first isotope|Preskoči jedno vreme poluraspada prvog izotopa|Saltar un periodo de semidesintegración del primer isótopo|Sauter une demi-vie du premier isotope|Eine Halbwertszeit des ersten Isotops überspringen
+Time warp (log10 of simulated seconds per second)|Ubrzanje vremena (log10 simuliranih sekundi u sekundi)|Aceleración del tiempo (log10 de segundos simulados por segundo)|Accélération du temps (log10 de secondes simulées par seconde)|Zeitraffer (log10 simulierter Sekunden pro Sekunde)
+1 s of screen time =|1 s na ekranu =|1 s en pantalla =|1 s à l'écran =|1 s Bildschirmzeit =
+Alpha decays|Alfa raspadi|Desintegraciones alfa|Désintégrations alpha|Alpha-Zerfälle
+Beta decays|Beta raspadi|Desintegraciones beta|Désintégrations bêta|Beta-Zerfälle
+Other decays|Ostali raspadi|Otras desintegraciones|Autres désintégrations|Andere Zerfälle
+Energy released so far|Dosad oslobođena energija|Energía liberada hasta ahora|Énergie libérée jusqu'ici|Bisher freigesetzte Energie
+k of each batch (statistical scatter is normal)|k svake serije (statističko rasipanje je normalno)|k de cada lote (la dispersión estadística es normal)|k de chaque lot (la dispersion statistique est normale)|k jeder Charge (statistische Streuung ist normal)
+Left drag = paint, right click on a source = delete it. The window is 1.2 m x 0.8 m.|Levo prevlačenje = bojenje, desni klik na izvor = brisanje. Prozor je 1,2 m x 0,8 m.|Arrastrar con el botón izquierdo = pintar, clic derecho en una fuente = borrarla. La ventana mide 1,2 m x 0,8 m.|Glisser avec le bouton gauche = peindre, clic droit sur une source = la supprimer. La fenêtre mesure 1,2 m x 0,8 m.|Ziehen mit links = malen, Rechtsklick auf eine Quelle = löschen. Das Fenster ist 1,2 m x 0,8 m groß.
+share of atoms|udeo atoma|proporción de átomos|part des atomes|Anteil der Atome
+logarithmic time axis|logaritamska vremenska osa|eje de tiempo logarítmico|axe de temps logarithmique|logarithmische Zeitachse
+Raise the time warp to see the decay.|Povećajte ubrzanje vremena da vidite raspad.|Aumente la aceleración del tiempo para ver la desintegración.|Augmentez l'accélération du temps pour voir la désintégration.|Erhöhen Sie den Zeitraffer, um den Zerfall zu sehen.
+Free sandbox|Slobodni sandbox|Sandbox libre|Bac à sable libre|Freie Sandbox
+stable|stabilan|estable|stable|stabil
+Empty (vacuum)|Prazno (vakuum)|Vacío|Vide|Leer (Vakuum)
+Enriched uranium fuel|Obogaćeno uranijumsko gorivo|Combustible de uranio enriquecido|Combustible d'uranium enrichi|Angereicherter Uranbrennstoff
+Natural uranium metal|Prirodni metalni uran|Uranio metálico natural|Uranium métallique naturel|Natürliches Uranmetall
+Plutonium-239|Plutonijum-239|Plutonio-239|Plutonium 239|Plutonium-239
+Light water|Obična voda|Agua ligera|Eau légère|Leichtes Wasser
+Heavy water|Teška voda|Agua pesada|Eau lourde|Schweres Wasser
+Graphite|Grafit|Grafito|Graphite|Graphit
+Boron carbide absorber|Apsorber od borkarbida|Absorbente de carburo de boro|Absorbant en carbure de bore|Borcarbid-Absorber
+Uranium-238 series (radium, radon, polonium)|Niz urana-238 (radijum, radon, polonijum)|Serie del uranio-238 (radio, radón, polonio)|Série de l'uranium 238 (radium, radon, polonium)|Uran-238-Reihe (Radium, Radon, Polonium)
+The longest natural chain: 14 decays from uranium to stable lead-206. Radon-222 is the radioactive gas that seeps out of the ground.|Najduži prirodni niz: 14 raspada od urana do stabilnog olova-206. Radon-222 je radioaktivni gas koji izlazi iz zemlje.|La cadena natural más larga: 14 desintegraciones del uranio al plomo-206 estable. El radón-222 es el gas radiactivo que sale del suelo.|La plus longue chaîne naturelle : 14 désintégrations de l'uranium au plomb 206 stable. Le radon 222 est le gaz radioactif qui s'échappe du sol.|Die längste natürliche Reihe: 14 Zerfälle von Uran bis zum stabilen Blei-206. Radon-222 ist das radioaktive Gas, das aus dem Boden dringt.
+Thorium-232 series (with a branch at bismuth-212)|Niz torijuma-232 (sa grananjem kod bizmuta-212)|Serie del torio-232 (con una ramificación en el bismuto-212)|Série du thorium 232 (avec une branche au bismuth 212)|Thorium-232-Reihe (mit Verzweigung bei Bismut-212)
+Bismuth-212 decays by alpha (36 %) or beta (64 %); both paths end at stable lead-208.|Bizmut-212 se raspada alfa (36 %) ili beta (64 %) raspadom; oba puta se završavaju stabilnim olovom-208.|El bismuto-212 se desintegra por alfa (36 %) o beta (64 %); ambos caminos terminan en plomo-208 estable.|Le bismuth 212 se désintègre par alpha (36 %) ou bêta (64 %) ; les deux voies mènent au plomb 208 stable.|Bismut-212 zerfällt durch Alpha (36 %) oder Beta (64 %); beide Wege enden bei stabilem Blei-208.
+Carbon-14 (radiocarbon dating)|Ugljenik-14 (radiokarbonsko datiranje)|Carbono-14 (datación por radiocarbono)|Carbone 14 (datation au radiocarbone)|Kohlenstoff-14 (Radiokarbonmethode)
+Half-life 5730 years: after about 50 000 years too little is left to measure.|Vreme poluraspada 5730 godina: posle oko 50 000 godina ostaje premalo da bi se izmerilo.|Periodo de semidesintegración de 5730 años: tras unos 50 000 años queda demasiado poco para medir.|Demi-vie de 5730 ans : après environ 50 000 ans il en reste trop peu pour mesurer.|Halbwertszeit 5730 Jahre: nach etwa 50 000 Jahren ist zu wenig übrig, um es zu messen.
+Potassium-40 (in bananas and in you)|Kalijum-40 (u bananama i u vama)|Potasio-40 (en los plátanos y en usted)|Potassium 40 (dans les bananes et en vous)|Kalium-40 (in Bananen und in Ihnen)
+Decays two ways: beta to calcium-40 (89 %) or electron capture to argon-40 (11 %), the basis of K-Ar rock dating.|Raspada se na dva načina: beta u kalcijum-40 (89 %) ili zahvat elektrona u argon-40 (11 %), osnova K-Ar datiranja stena.|Se desintegra de dos formas: beta a calcio-40 (89 %) o captura electrónica a argón-40 (11 %), base de la datación K-Ar de rocas.|Se désintègre de deux façons : bêta vers le calcium 40 (89 %) ou capture électronique vers l'argon 40 (11 %), base de la datation K-Ar des roches.|Zerfällt auf zwei Arten: Beta zu Calcium-40 (89 %) oder Elektroneneinfang zu Argon-40 (11 %), Grundlage der K-Ar-Datierung von Gesteinen.
+Caesium-137 (fission product)|Cezijum-137 (proizvod fisije)|Cesio-137 (producto de fisión)|Césium 137 (produit de fission)|Cäsium-137 (Spaltprodukt)
+Most decays go through barium-137m, whose 2.55-minute gamma emission is what detectors see.|Većina raspada ide preko bariјuma-137m čije gama zračenje (2,55 min) detektori i vide.|La mayoría de las desintegraciones pasan por el bario-137m, cuya emisión gamma de 2,55 minutos es lo que ven los detectores.|La plupart des désintégrations passent par le baryum 137m, dont l'émission gamma de 2,55 minutes est ce que voient les détecteurs.|Die meisten Zerfälle laufen über Barium-137m, dessen Gammastrahlung (2,55 Minuten) die Detektoren sehen.
+Iodine-131 (medicine, reactor accidents)|Jod-131 (medicina, reaktorske nesreće)|Yodo-131 (medicina, accidentes de reactor)|Iode 131 (médecine, accidents de réacteur)|Iod-131 (Medizin, Reaktorunfälle)
+Half-life of 8 days: it is taken up by the thyroid, which is why potassium iodide tablets are given after reactor accidents.|Vreme poluraspada 8 dana: štitna žlezda ga upija, zato se posle reaktorskih nesreća daju tablete kalijum-jodida.|Periodo de 8 días: la tiroides lo absorbe, por eso se dan pastillas de yoduro de potasio tras accidentes de reactor.|Demi-vie de 8 jours : la thyroïde l'absorbe, c'est pourquoi on distribue des comprimés d'iodure de potassium après les accidents de réacteur.|Halbwertszeit 8 Tage: Die Schilddrüse nimmt es auf, weshalb nach Reaktorunfällen Kaliumiodid-Tabletten verteilt werden.
+Cobalt-60 (radiotherapy, sterilisation)|Kobalt-60 (radioterapija, sterilizacija)|Cobalto-60 (radioterapia, esterilización)|Cobalt 60 (radiothérapie, stérilisation)|Kobalt-60 (Strahlentherapie, Sterilisation)
+A strong gamma source (1.17 and 1.33 MeV) with a 5.27-year half-life.|Jak izvor gama zraka (1,17 i 1,33 MeV) sa vremenom poluraspada od 5,27 godina.|Una fuente gamma intensa (1,17 y 1,33 MeV) con periodo de 5,27 años.|Une forte source gamma (1,17 et 1,33 MeV) de demi-vie 5,27 ans.|Eine starke Gammaquelle (1,17 und 1,33 MeV) mit 5,27 Jahren Halbwertszeit.
+Technetium-99m (medical imaging)|Tehnecijum-99m (medicinsko snimanje)|Tecnecio-99m (imagen médica)|Technétium 99m (imagerie médicale)|Technetium-99m (medizinische Bildgebung)
+The most used medical isotope: a 6-hour gamma emitter that then decays to long-lived technetium-99.|Najčešće korišćen medicinski izotop: gama emiter od 6 sati koji se potom raspada u dugoživeći tehnecijum-99.|El isótopo médico más usado: emisor gamma de 6 horas que luego pasa a tecnecio-99 de larga vida.|L'isotope médical le plus utilisé : un émetteur gamma de 6 heures qui se désintègre ensuite en technétium 99 à longue durée de vie.|Das am häufigsten verwendete medizinische Isotop: ein Gammastrahler mit 6 Stunden, der dann zum langlebigen Technetium-99 zerfällt.
+Americium-241 (smoke detectors) and neptunium series|Americijum-241 (detektori dima) i niz neptunijuma|Americio-241 (detectores de humo) y serie del neptunio|Américium 241 (détecteurs de fumée) et série du neptunium|Americium-241 (Rauchmelder) und Neptunium-Reihe
+The alpha source in smoke detectors; the chain is followed down to thorium-229.|Alfa izvor u detektorima dima; niz se prati do torijuma-229.|La fuente alfa de los detectores de humo; la cadena se sigue hasta el torio-229.|La source alpha des détecteurs de fumée ; la chaîne est suivie jusqu'au thorium 229.|Die Alphaquelle in Rauchmeldern; die Reihe wird bis zu Thorium-229 verfolgt.
+Plutonium-239 and the actinium series|Plutonijum-239 i niz aktinijuma|Plutonio-239 y la serie del actinio|Plutonium 239 et série de l'actinium|Plutonium-239 und die Actinium-Reihe
+Reactor-bred plutonium decays to uranium-235; the chain is followed to actinium-227.|Plutonijum iz reaktora raspada se u uranijum-235; niz se prati do aktinijuma-227.|El plutonio de reactor se desintegra en uranio-235; la cadena se sigue hasta el actinio-227.|Le plutonium de réacteur se désintègre en uranium 235 ; la chaîne est suivie jusqu'à l'actinium 227.|Im Reaktor erbrütetes Plutonium zerfällt zu Uran-235; die Reihe wird bis Actinium-227 verfolgt.

@@ -1,0 +1,17 @@
+set.graphics|Grafika|Gráficos|Graphismes|Grafik
+set.msaa|Anti-aliasing (MSAA)|Suavizado (MSAA)|Anticrénelage (MSAA)|Kantenglättung (MSAA)
+set.fontq|Oštrina teksta|Nitidez del texto|Netteté du texte|Textschärfe
+set.smooth|Glatke linije i oblici|Líneas y formas suaves|Lignes et formes lisses|Glatte Linien und Formen
+set.detail|Detaljnost krugova i krivih|Detalle de círculos y curvas|Détail des cercles et courbes|Detailgrad von Kreisen und Kurven
+low|nisko|bajo|bas|niedrig
+normal|normalno|normal|normal|normal
+high|visoko|alto|élevé|hoch
+fast|brzo|rápido|rapide|schnell
+precise|precizno|preciso|précis|präzise
+set.gfxnote|Anti-aliasing i oštrina teksta važe posle ponovnog pokretanja. Ako je slika i dalje mutna, proverite skaliranje Windows-a (125 %, 150 %) i podesite razmeru interfejsa iznad.|El suavizado y la nitidez se aplican al reiniciar. Si la imagen sigue borrosa, revise la escala de Windows (125 %, 150 %) y ajuste la escala de la interfaz arriba.|L'anticrénelage et la netteté s'appliquent au redémarrage. Si l'image reste floue, vérifiez la mise à l'échelle de Windows (125 %, 150 %) et réglez l'échelle de l'interface ci-dessus.|Kantenglättung und Textschärfe gelten nach dem Neustart. Ist das Bild weiter unscharf, prüfen Sie die Windows-Skalierung (125 %, 150 %) und stellen Sie oben die Oberflächenskalierung ein.
+set.sim|Simulacija|Simulación|Simulation|Simulation
+set.precision|Preciznost rešavača|Precisión del solucionador|Précision du solveur|Solver-Genauigkeit
+set.maxfrag|Najviše fragmenata eksplozije u sceni (0 = neograničeno)|Máximo de fragmentos de explosión en la escena (0 = ilimitado)|Nombre maximal de fragments d'explosion dans la scène (0 = illimité)|Maximale Explosionsfragmente in der Szene (0 = unbegrenzt)
+set.fragcollide|Fragmenti se međusobno sudaraju (sporije)|Los fragmentos chocan entre sí (más lento)|Les fragments se heurtent entre eux (plus lent)|Fragmente stoßen untereinander (langsamer)
+set.ccdall|Neprekidna detekcija sudara za sva tela (sporije)|Colisión continua para todos los cuerpos (más lento)|Collision continue pour tous les corps (plus lent)|Kontinuierliche Kollision für alle Körper (langsamer)
+set.simnote|Brže = manje iteracija rešavača (manje tačno kod gomila tela). Najstariji fragmenti se brišu kad se pređe ograničenje, da scena ostane glatka.|Más rápido = menos iteraciones del solucionador (menos exacto en montones). Los fragmentos más antiguos se eliminan al superar el límite para que la escena fluya.|Plus rapide = moins d'itérations du solveur (moins précis pour les tas). Les plus anciens fragments sont supprimés au-delà de la limite pour garder la scène fluide.|Schneller = weniger Solver-Iterationen (bei Haufen ungenauer). Die ältesten Fragmente werden beim Überschreiten des Limits entfernt, damit die Szene flüssig bleibt.

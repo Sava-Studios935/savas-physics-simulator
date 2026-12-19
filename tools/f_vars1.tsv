@@ -1,0 +1,367 @@
+Kinematics|Kinematika|Cinemática|Cinématique|Kinematik
+Forces & dynamics|Sile i dinamika|Fuerzas y dinámica|Forces et dynamique|Kräfte und Dynamik
+Energy & work|Energija i rad|Energía y trabajo|Énergie et travail|Energie und Arbeit
+Rotation|Rotacija|Rotación|Rotation|Rotation
+Oscillations & waves|Oscilacije i talasi|Oscilaciones y ondas|Oscillations et ondes|Schwingungen und Wellen
+Fluids & heat|Fluidi i toplota|Fluidos y calor|Fluides et chaleur|Fluide und Wärme
+Electricity & magnetism|Elektricitet i magnetizam|Electricidad y magnetismo|Électricité et magnétisme|Elektrizität und Magnetismus
+Modern physics|Moderna fizika|Física moderna|Physique moderne|Moderne Physik
+Statics & levers|Statika i poluge|Estática y palancas|Statique et leviers|Statik und Hebel
+Electric circuits|Električna kola|Circuitos eléctricos|Circuits électriques|Stromkreise
+Optics|Optika|Óptica|Optique|Optik
+Acoustics|Akustika|Acústica|Acoustique|Akustik
+Nuclear physics|Nuklearna fizika|Física nuclear|Physique nucléaire|Kernphysik
+Space & black holes|Svemir i crne rupe|Espacio y agujeros negros|Espace et trous noirs|Weltraum und Schwarze Löcher
+standard gravity|standardno ubrzanje Zemljine teže|gravedad estándar|gravité standard|Normfallbeschleunigung
+vacuum permittivity|permitivnost vakuuma|permitividad del vacío|permittivité du vide|Permittivität des Vakuums
+vacuum permeability|permeabilnost vakuuma|permeabilidad del vacío|perméabilité du vide|Permeabilität des Vakuums
+electron mass|masa elektrona|masa del electrón|masse de l'électron|Elektronenmasse
+proton mass|masa protona|masa del protón|masse du proton|Protonenmasse
+air density (sea level, 15 °C)|gustina vazduha (nivo mora, 15 °C)|densidad del aire (nivel del mar, 15 °C)|masse volumique de l'air (niveau de la mer, 15 °C)|Luftdichte (Meereshöhe, 15 °C)
+water density|gustina vode|densidad del agua|masse volumique de l'eau|Dichte von Wasser
+standard atmosphere|standardna atmosfera|atmósfera estándar|atmosphère normale|Normaldruck
+specific heat of water|specifična toplota vode|calor específico del agua|capacité thermique massique de l'eau|spezifische Wärmekapazität von Wasser
+final velocity|krajnja brzina|velocidad final|vitesse finale|Endgeschwindigkeit
+initial velocity|početna brzina|velocidad inicial|vitesse initiale|Anfangsgeschwindigkeit
+acceleration|ubrzanje|aceleración|accélération|Beschleunigung
+time|vreme|tiempo|temps|Zeit
+displacement|pomeraj|desplazamiento|déplacement|Verschiebung
+distance|rastojanje|distancia|distance|Entfernung
+velocity|brzina (vektor)|velocidad|vitesse|Geschwindigkeit
+height fallen|visina pada|altura de caída|hauteur de chute|Fallhöhe
+gravitational acceleration|gravitaciono ubrzanje|aceleración gravitatoria|accélération gravitationnelle|Gravitationsbeschleunigung
+speed|brzina|rapidez|vitesse (norme)|Betrag der Geschwindigkeit
+height|visina|altura|hauteur|Höhe
+range|domet|alcance|portée|Wurfweite
+launch speed|brzina izbacivanja|velocidad de lanzamiento|vitesse de lancement|Abwurfgeschwindigkeit
+launch angle|ugao izbacivanja|ángulo de lanzamiento|angle de lancement|Abwurfwinkel
+maximum height|maksimalna visina|altura máxima|hauteur maximale|maximale Höhe
+flight time|vreme leta|tiempo de vuelo|durée du vol|Flugzeit
+net force|rezultujuća sila|fuerza neta|force résultante|Nettokraft
+mass|masa|masa|masse|Masse
+weight|težina|peso|poids|Gewichtskraft
+momentum|impuls (količina kretanja)|cantidad de movimiento|quantité de mouvement|Impuls
+average force|srednja sila|fuerza media|force moyenne|mittlere Kraft
+contact time|vreme kontakta|tiempo de contacto|durée du contact|Kontaktzeit
+change of velocity|promena brzine|cambio de velocidad|variation de vitesse|Geschwindigkeitsänderung
+friction force|sila trenja|fuerza de rozamiento|force de frottement|Reibungskraft
+friction coefficient|koeficijent trenja|coeficiente de rozamiento|coefficient de frottement|Reibungskoeffizient
+normal force|normalna sila|fuerza normal|force normale|Normalkraft
+slope angle|ugao nagiba|ángulo de la pendiente|angle de la pente|Neigungswinkel
+force along slope|sila duž strme ravni|fuerza a lo largo de la pendiente|force le long de la pente|Hangabtriebskraft
+kinetic friction coefficient|koeficijent kinetičkog trenja|coeficiente de rozamiento cinético|coefficient de frottement cinétique|Gleitreibungskoeffizient
+inertia factor I/(m r²)|faktor inercije I/(m r²)|factor de inercia I/(m r²)|facteur d'inertie I/(m r²)|Trägheitsfaktor I/(m r²)
+static friction force|sila statičkog trenja|fuerza de rozamiento estático|force de frottement statique|Haftreibungskraft
+drag force|sila otpora|fuerza de arrastre|force de traînée|Luftwiderstandskraft
+fluid density|gustina fluida|densidad del fluido|masse volumique du fluide|Fluiddichte
+drag coefficient|koeficijent otpora|coeficiente de arrastre|coefficient de traînée|Widerstandsbeiwert
+reference area|referentna površina|área de referencia|surface de référence|Bezugsfläche
+terminal velocity|granična brzina|velocidad terminal|vitesse limite|Endgeschwindigkeit im Fluid
+air density|gustina vazduha|densidad del aire|masse volumique de l'air|Luftdichte
+spring force|sila opruge|fuerza del resorte|force du ressort|Federkraft
+spring constant|konstanta opruge|constante del resorte|constante de raideur|Federkonstante
+extension|izduženje|elongación|allongement|Dehnung
+centripetal force|centripetalna sila|fuerza centrípeta|force centripète|Zentripetalkraft
+radius|poluprečnik|radio|rayon|Radius
+centripetal acceleration|centripetalno ubrzanje|aceleración centrípeta|accélération centripète|Zentripetalbeschleunigung
+gravitational force|gravitaciona sila|fuerza gravitatoria|force gravitationnelle|Gravitationskraft
+gravitational constant|gravitaciona konstanta|constante gravitatoria|constante gravitationnelle|Gravitationskonstante
+mass 1|masa 1|masa 1|masse 1|Masse 1
+mass 2|masa 2|masa 2|masse 2|Masse 2
+planet mass|masa planete|masa del planeta|masse de la planète|Planetenmasse
+planet radius|poluprečnik planete|radio del planeta|rayon de la planète|Planetenradius
+orbital speed|orbitalna brzina|velocidad orbital|vitesse orbitale|Bahngeschwindigkeit
+central mass|centralna masa|masa central|masse centrale|Zentralmasse
+orbit radius|poluprečnik orbite|radio de la órbita|rayon de l'orbite|Bahnradius
+escape speed|druga kosmička brzina|velocidad de escape|vitesse de libération|Fluchtgeschwindigkeit
+orbital period|orbitalni period|período orbital|période orbitale|Umlaufzeit
+kinetic energy|kinetička energija|energía cinética|énergie cinétique|kinetische Energie
+potential energy|potencijalna energija|energía potencial|énergie potentielle|potenzielle Energie
+spring energy|energija opruge|energía del resorte|énergie du ressort|Federenergie
+work|rad|trabajo|travail|Arbeit
+force|sila|fuerza|force|Kraft
+angle|ugao|ángulo|angle|Winkel
+net work|ukupan rad|trabajo neto|travail net|Nettoarbeit
+final speed|krajnja brzina|rapidez final|vitesse finale|Endgeschwindigkeit
+initial speed|početna brzina|rapidez inicial|vitesse initiale|Anfangsgeschwindigkeit
+power|snaga|potencia|puissance|Leistung
+total mechanical energy|ukupna mehanička energija|energía mecánica total|énergie mécanique totale|mechanische Gesamtenergie
+efficiency|korisnost|rendimiento|rendement|Wirkungsgrad
+output power|izlazna snaga|potencia de salida|puissance de sortie|Ausgangsleistung
+input power|ulazna snaga|potencia de entrada|puissance d'entrée|Eingangsleistung
+torque|moment sile|momento de fuerza|moment de force|Drehmoment
+lever arm|krak sile|brazo de palanca|bras de levier|Hebelarm
+angle between r and F|ugao između r i F|ángulo entre r y F|angle entre r et F|Winkel zwischen r und F
+moment of inertia|moment inercije|momento de inercia|moment d'inertie|Trägheitsmoment
+angular acceleration|ugaono ubrzanje|aceleración angular|accélération angulaire|Winkelbeschleunigung
+shape factor|faktor oblika|factor de forma|facteur de forme|Formfaktor
+angular momentum|moment impulsa|momento angular|moment cinétique|Drehimpuls
+angular velocity|ugaona brzina|velocidad angular|vitesse angulaire|Winkelgeschwindigkeit
+rotational energy|rotaciona energija|energía rotacional|énergie de rotation|Rotationsenergie
+speed of centre|brzina centra mase|rapidez del centro|vitesse du centre|Schwerpunktgeschwindigkeit
+frequency|frekvencija|frecuencia|fréquence|Frequenz
+period|period|período|période|Periode
+length|dužina|longitud|longueur|Länge
+total energy|ukupna energija|energía total|énergie totale|Gesamtenergie
+amplitude|amplituda|amplitud|amplitude|Amplitude
+wave speed|brzina talasa|velocidad de la onda|vitesse de l'onde|Wellengeschwindigkeit
+wavelength|talasna dužina|longitud de onda|longueur d'onde|Wellenlänge
+tension|zatezanje|tensión|tension|Spannkraft
+mass per length|masa po dužini|masa por unidad de longitud|masse linéique|Masse pro Länge
+observed frequency|registrovana frekvencija|frecuencia observada|fréquence observée|beobachtete Frequenz
+source frequency|frekvencija izvora|frecuencia de la fuente|fréquence de la source|Quellfrequenz
+speed of sound|brzina zvuka|velocidad del sonido|vitesse du son|Schallgeschwindigkeit
+source speed|brzina izvora|velocidad de la fuente|vitesse de la source|Quellgeschwindigkeit
+level|nivo|nivel|niveau|Pegel
+intensity|intenzitet|intensidad|intensité|Intensität
+reference intensity|referentni intenzitet|intensidad de referencia|intensité de référence|Bezugsintensität
+index 1|indeks 1|índice 1|indice 1|Index 1
+angle 1|ugao 1|ángulo 1|angle 1|Winkel 1
+index 2|indeks 2|índice 2|indice 2|Index 2
+angle 2|ugao 2|ángulo 2|angle 2|Winkel 2
+density|gustina|densidad|masse volumique|Dichte
+volume|zapremina|volumen|volume|Volumen
+pressure|pritisak|presión|pression|Druck
+area|površina|área|aire|Fläche
+depth|dubina|profundidad|profondeur|Tiefe
+buoyant force|sila potiska|fuerza de empuje|poussée d'Archimède|Auftriebskraft
+displaced volume|istisnuta zapremina|volumen desplazado|volume déplacé|verdrängtes Volumen
+area 1|površina 1|área 1|aire 1|Fläche 1
+speed 1|brzina 1|rapidez 1|vitesse 1|Geschwindigkeit 1
+area 2|površina 2|área 2|aire 2|Fläche 2
+speed 2|brzina 2|rapidez 2|vitesse 2|Geschwindigkeit 2
+heat|toplota|calor|chaleur|Wärme
+specific heat|specifična toplota|calor específico|capacité thermique massique|spezifische Wärmekapazität
+temperature change|promena temperature|cambio de temperatura|variation de température|Temperaturänderung
+amount|količina supstance|cantidad de sustancia|quantité de matière|Stoffmenge
+gas constant|gasna konstanta|constante de los gases|constante des gaz parfaits|Gaskonstante
+temperature|temperatura|temperatura|température|Temperatur
+cold reservoir|hladni rezervoar|foco frío|source froide|kaltes Reservoir
+hot reservoir|topli rezervoar|foco caliente|source chaude|heißes Reservoir
+radiated power|izračena snaga|potencia radiada|puissance rayonnée|abgestrahlte Leistung
+emissivity|emisivnost|emisividad|émissivité|Emissionsgrad
+Stefan–Boltzmann constant|Štefan–Bolcmanova konstanta|constante de Stefan–Boltzmann|constante de Stefan–Boltzmann|Stefan-Boltzmann-Konstante
+Coulomb constant|Kulonova konstanta|constante de Coulomb|constante de Coulomb|Coulomb-Konstante
+charge 1|naelektrisanje 1|carga 1|charge 1|Ladung 1
+charge 2|naelektrisanje 2|carga 2|charge 2|Ladung 2
+field strength|jačina polja|intensidad de campo|intensité du champ|Feldstärke
+charge|naelektrisanje|carga|charge|Ladung
+potential|potencijal|potencial|potentiel|Potential
+voltage|napon|tensión|tension électrique|Spannung
+current|jačina struje|corriente|courant|Stromstärke
+resistance|otpornost|resistencia|résistance|Widerstand
+total resistance|ukupna otpornost|resistencia total|résistance totale|Gesamtwiderstand
+resistor 1|otpornik 1|resistor 1|résistance 1|Widerstand 1
+resistor 2|otpornik 2|resistor 2|résistance 2|Widerstand 2
+capacitance|kapacitivnost|capacitancia|capacité|Kapazität
+energy|energija|energía|énergie|Energie
+magnetic field|magnetno polje|campo magnético|champ magnétique|Magnetfeld
+angle between v and B|ugao između v i B|ángulo entre v y B|angle entre v et B|Winkel zwischen v und B
+permeability of free space|permeabilnost vakuuma|permeabilidad del vacío|perméabilité du vide|Permeabilität des Vakuums
+speed of light|brzina svetlosti|velocidad de la luz|vitesse de la lumière|Lichtgeschwindigkeit
+mass converted to energy|masa pretvorena u energiju|masa convertida en energía|masse convertie en énergie|in Energie umgewandelte Masse
+mass of fuel burned|masa sagorelog goriva|masa de combustible quemado|masse de combustible brûlé|Masse des verbrannten Brennstoffs
+energy per kg of fuel|energija po kg goriva|energía por kg de combustible|énergie par kg de combustible|Energie pro kg Brennstoff
+photon energy|energija fotona|energía del fotón|énergie du photon|Photonenenergie
+Planck constant|Plankova konstanta|constante de Planck|constante de Planck|Planck-Konstante
+time in the lab frame|vreme u laboratorijskom sistemu|tiempo en el sistema del laboratorio|temps dans le référentiel du laboratoire|Zeit im Laborsystem
+proper time|sopstveno vreme|tiempo propio|temps propre|Eigenzeit
+length in the lab frame|dužina u laboratorijskom sistemu|longitud en el sistema del laboratorio|longueur dans le référentiel du laboratoire|Länge im Laborsystem
+proper length|sopstvena dužina|longitud propia|longueur propre|Eigenlänge
+nuclei left|preostala jezgra|núcleos restantes|noyaux restants|verbleibende Kerne
+initial number|početan broj|número inicial|nombre initial|Anfangszahl
+decay constant|konstanta raspada|constante de desintegración|constante de désintégration|Zerfallskonstante
+half-life|vreme poluraspada|período de semidesintegración|demi-vie|Halbwertszeit
+moment|moment|momento|moment|Moment
+perpendicular distance|normalno rastojanje|distancia perpendicular|distance perpendiculaire|senkrechter Abstand
+force 1|sila 1|fuerza 1|force 1|Kraft 1
+arm 1|krak 1|brazo 1|bras 1|Hebelarm 1
+force 2|sila 2|fuerza 2|force 2|Kraft 2
+arm 2|krak 2|brazo 2|bras 2|Hebelarm 2
+distance 1|rastojanje 1|distancia 1|distance 1|Abstand 1
+distance 2|rastojanje 2|distancia 2|distance 2|Abstand 2
+mechanical advantage|mehanička prednost|ventaja mecánica|avantage mécanique|mechanischer Vorteil
+effort arm|krak sile|brazo de la fuerza motriz|bras de l'effort|Kraftarm
+load arm|krak tereta|brazo de la carga|bras de la charge|Lastarm
+centre of mass position|položaj centra mase|posición del centro de masa|position du centre de masse|Schwerpunktlage
+position 1|položaj 1|posición 1|position 1|Position 1
+position 2|položaj 2|posición 2|position 2|Position 2
+effort|uložena sila|fuerza motriz|effort|Kraftaufwand
+load weight|težina tereta|peso de la carga|poids de la charge|Lastgewicht
+supporting ropes|noseća užad|cuerdas de soporte|brins porteurs|tragende Seile
+holding force|sila držanja|fuerza de sujeción|force de maintien|Haltekraft
+gravity|gravitacija|gravedad|pesanteur|Schwerkraft
+horizontal distance|horizontalno rastojanje|distancia horizontal|distance horizontale|horizontaler Abstand
+reaction at A|reakcija u A|reacción en A|réaction en A|Auflagerkraft in A
+load|opterećenje|carga|charge|Last
+beam length|dužina grede|longitud de la viga|longueur de la poutre|Balkenlänge
+load position from A|položaj tereta od A|posición de la carga desde A|position de la charge depuis A|Lastposition ab A
+final angular velocity|krajnja ugaona brzina|velocidad angular final|vitesse angulaire finale|Endwinkelgeschwindigkeit
+initial angular velocity|početna ugaona brzina|velocidad angular inicial|vitesse angulaire initiale|Anfangswinkelgeschwindigkeit
+angle turned|zaokrenut ugao|ángulo girado|angle parcouru|Drehwinkel
+tangential acceleration|tangencijalno ubrzanje|aceleración tangencial|accélération tangentielle|Tangentialbeschleunigung
+moment about the centre|moment oko centra|momento respecto al centro|moment par rapport au centre|Moment um den Schwerpunkt
+distance between axes|rastojanje između osa|distancia entre ejes|distance entre les axes|Achsenabstand
+centre of mass distance|rastojanje do centra mase|distancia al centro de masa|distance au centre de masse|Abstand zum Schwerpunkt
+resistor 3|otpornik 3|resistor 3|résistance 3|Widerstand 3
+voltage across R₂|napon na R₂|tensión en R₂|tension aux bornes de R₂|Spannung an R₂
+supply voltage|napon izvora|tensión de alimentación|tension d'alimentation|Versorgungsspannung
+current in R₁|struja kroz R₁|corriente en R₁|courant dans R₁|Strom durch R₁
+total current|ukupna struja|corriente total|courant total|Gesamtstrom
+EMF|EMS|fem|f.é.m.|EMK
+load resistance|otpornost potrošača|resistencia de carga|résistance de charge|Lastwiderstand
+internal resistance|unutrašnja otpornost|resistencia interna|résistance interne|Innenwiderstand
+terminal voltage|napon na priključcima|tensión en bornes|tension aux bornes|Klemmenspannung
+resistivity|specifična otpornost|resistividad|résistivité|spezifischer Widerstand
+cross-section area|površina preseka|área de la sección|aire de la section|Querschnittsfläche
+resistance at the start|početna otpornost|resistencia inicial|résistance initiale|Anfangswiderstand
+temperature coefficient|temperaturni koeficijent|coeficiente de temperatura|coefficient de température|Temperaturkoeffizient
+time constant|vremenska konstanta|constante de tiempo|constante de temps|Zeitkonstante
+capacitor voltage|napon na kondenzatoru|tensión del condensador|tension du condensateur|Kondensatorspannung
+initial voltage|početni napon|tensión inicial|tension initiale|Anfangsspannung
+total capacitance|ukupna kapacitivnost|capacitancia total|capacité totale|Gesamtkapazität
+capacitor 1|kondenzator 1|condensador 1|condensateur 1|Kondensator 1
+capacitor 2|kondenzator 2|condensador 2|condensateur 2|Kondensator 2
+permittivity of free space|permitivnost vakuuma|permitividad del vacío|permittivité du vide|Permittivität des Vakuums
+plate area|površina ploča|área de las placas|aire des armatures|Plattenfläche
+gap|razmak|separación|écartement|Abstand
+induced voltage|indukovani napon|tensión inducida|tension induite|induzierte Spannung
+inductance|induktivnost|inductancia|inductance|Induktivität
+current change|promena struje|cambio de corriente|variation du courant|Stromänderung
+turns|broj navoja|número de espiras|nombre de spires|Windungszahl
+RMS voltage|efektivni napon|tensión eficaz|tension efficace|Effektivspannung
+peak voltage|maksimalni napon|tensión de pico|tension de crête|Spitzenspannung
+reactance|reaktansa|reactancia|réactance|Blindwiderstand
+impedance|impedansa|impedancia|impédance|Impedanz
+inductive reactance|induktivna reaktansa|reactancia inductiva|réactance inductive|induktiver Blindwiderstand
+capacitive reactance|kapacitivna reaktansa|reactancia capacitiva|réactance capacitive|kapazitiver Blindwiderstand
+resonant frequency|rezonantna frekvencija|frecuencia de resonancia|fréquence de résonance|Resonanzfrequenz
+primary voltage|primarni napon|tensión del primario|tension primaire|Primärspannung
+secondary voltage|sekundarni napon|tensión del secundario|tension secondaire|Sekundärspannung
+primary turns|primarni navoji|espiras del primario|spires du primaire|Primärwindungen
+secondary turns|sekundarni navoji|espiras del secundario|spires du secondaire|Sekundärwindungen
+resistor 4|otpornik 4|resistor 4|résistance 4|Widerstand 4
+refractive index|indeks prelamanja|índice de refracción|indice de réfraction|Brechungsindex
+speed in the medium|brzina u sredini|velocidad en el medio|vitesse dans le milieu|Geschwindigkeit im Medium
+angle of reflection|ugao refleksije|ángulo de reflexión|angle de réflexion|Reflexionswinkel
+angle of incidence|upadni ugao|ángulo de incidencia|angle d'incidence|Einfallswinkel
+critical angle|granični ugao|ángulo crítico|angle critique|Grenzwinkel
+denser medium index|indeks gušće sredine|índice del medio más denso|indice du milieu le plus dense|Index des dichteren Mediums
+other medium index|indeks druge sredine|índice del otro medio|indice de l'autre milieu|Index des anderen Mediums
+focal length|žižna daljina|distancia focal|distance focale|Brennweite
+object distance|udaljenost predmeta|distancia del objeto|distance de l'objet|Gegenstandsweite
+image distance|udaljenost lika|distancia de la imagen|distance de l'image|Bildweite
+magnification|uvećanje|aumento|grandissement|Vergrößerung
+image height|visina lika|altura de la imagen|hauteur de l'image|Bildhöhe
+object height|visina predmeta|altura del objeto|hauteur de l'objet|Gegenstandshöhe
+radius of curvature|poluprečnik krivine|radio de curvatura|rayon de courbure|Krümmungsradius
+radius of face 1|poluprečnik prve površi|radio de la cara 1|rayon de la face 1|Radius der Fläche 1
+radius of face 2|poluprečnik druge površi|radio de la cara 2|rayon de la face 2|Radius der Fläche 2
+combined focal length|ukupna žižna daljina|distancia focal combinada|distance focale combinée|Gesamtbrennweite
+focal length 1|žižna daljina 1|distancia focal 1|distance focale 1|Brennweite 1
+focal length 2|žižna daljina 2|distancia focal 2|distance focale 2|Brennweite 2
+apparent depth|prividna dubina|profundidad aparente|profondeur apparente|scheinbare Tiefe
+real depth|stvarna dubina|profundidad real|profondeur réelle|wahre Tiefe
+index of the medium|indeks sredine|índice del medio|indice du milieu|Index des Mediums
+index of the observer's medium|indeks sredine posmatrača|índice del medio del observador|indice du milieu de l'observateur|Index des Beobachtermediums
+apex angle|ugao prizme|ángulo del vértice|angle au sommet|Prismenwinkel
+minimum deviation|minimalno skretanje|desviación mínima|déviation minimale|minimale Ablenkung
+slit spacing|razmak otvora|separación de las rendijas|écartement des fentes|Spaltabstand
+angle of the fringe|ugao pruge|ángulo de la franja|angle de la frange|Winkel des Streifens
+order|red|orden|ordre|Ordnung
+fringe spacing|razmak pruga|separación de franjas|interfrange|Streifenabstand
+screen distance|rastojanje do ekrana|distancia a la pantalla|distance à l'écran|Schirmabstand
+slit width|širina otvora|ancho de la rendija|largeur de la fente|Spaltbreite
+angle of the minimum|ugao minimuma|ángulo del mínimo|angle du minimum|Winkel des Minimums
+smallest angle|najmanji ugao|ángulo mínimo|plus petit angle|kleinster Winkel
+aperture diameter|prečnik otvora|diámetro de la abertura|diamètre de l'ouverture|Öffnungsdurchmesser
+Brewster angle|Brusterov ugao|ángulo de Brewster|angle de Brewster|Brewster-Winkel
+transmitted intensity|propušteni intenzitet|intensidad transmitida|intensité transmise|durchgelassene Intensität
+incident intensity|upadni intenzitet|intensidad incidente|intensité incidente|einfallende Intensität
+angle between polarisers|ugao između polarizatora|ángulo entre polarizadores|angle entre polariseurs|Winkel zwischen Polarisatoren
+film index|indeks filma|índice de la película|indice du film|Index des Films
+film thickness|debljina filma|espesor de la película|épaisseur du film|Filmdicke
+wavelength in air|talasna dužina u vazduhu|longitud de onda en el aire|longueur d'onde dans l'air|Wellenlänge in Luft
+numerical aperture|numerička apertura|apertura numérica|ouverture numérique|numerische Apertur
+core index|indeks jezgra|índice del núcleo|indice du cœur|Kernindex
+cladding index|indeks omotača|índice del revestimiento|indice de la gaine|Mantelindex
+adiabatic index|adijabatski indeks|índice adiabático|indice adiabatique|Adiabatenexponent
+molar mass|molarna masa|masa molar|masse molaire|molare Masse
+bulk modulus|modul stišljivosti|módulo de compresibilidad|module de compressibilité|Kompressionsmodul
+acoustic power|akustička snaga|potencia acústica|puissance acoustique|Schallleistung
+level at distance 2|nivo na rastojanju 2|nivel a la distancia 2|niveau à la distance 2|Pegel bei Abstand 2
+level at distance 1|nivo na rastojanju 1|nivel a la distancia 1|niveau à la distance 1|Pegel bei Abstand 1
+total level|ukupan nivo|nivel total|niveau total|Gesamtpegel
+level 1|nivo 1|nivel 1|niveau 1|Pegel 1
+level 2|nivo 2|nivel 2|niveau 2|Pegel 2
+sound pressure level|nivo zvučnog pritiska|nivel de presión sonora|niveau de pression acoustique|Schalldruckpegel
+RMS pressure|efektivni pritisak|presión eficaz|pression efficace|Effektivdruck
+reference pressure|referentni pritisak|presión de referencia|pression de référence|Bezugsdruck
+observer speed|brzina posmatrača|velocidad del observador|vitesse de l'observateur|Beobachtergeschwindigkeit
+beat frequency|frekvencija udara|frecuencia de batido|fréquence de battement|Schwebungsfrequenz
+frequency 1|frekvencija 1|frecuencia 1|fréquence 1|Frequenz 1
+frequency 2|frekvencija 2|frecuencia 2|fréquence 2|Frequenz 2
+frequency of harmonic n|frekvencija n-tog harmonika|frecuencia del armónico n|fréquence de l'harmonique n|Frequenz der n-ten Harmonischen
+harmonic number|redni broj harmonika|número de armónico|rang de l'harmonique|Ordnungszahl der Harmonischen
+string length|dužina žice|longitud de la cuerda|longueur de la corde|Saitenlänge
+pipe length|dužina cevi|longitud del tubo|longueur du tuyau|Rohrlänge
+odd harmonic number|neparan harmonik|número de armónico impar|rang d'harmonique impair|ungerade Harmonische
+speed of the object|brzina objekta|velocidad del objeto|vitesse de l'objet|Geschwindigkeit des Objekts
+cone half-angle|poluugao konusa|semiángulo del cono|demi-angle du cône|halber Kegelwinkel
+echo delay|kašnjenje jeke|retardo del eco|retard de l'écho|Echolaufzeit
+reverberation time|vreme reverberacije|tiempo de reverberación|temps de réverbération|Nachhallzeit
+room volume|zapremina prostorije|volumen de la sala|volume de la salle|Raumvolumen
+total absorption|ukupna apsorpcija|absorción total|absorption totale|Gesamtabsorption
+binding energy|energija veze|energía de enlace|énergie de liaison|Bindungsenergie
+mass defect|defekt mase|defecto de masa|défaut de masse|Massendefekt
+protons|protoni|protones|protons|Protonen
+mass of ¹H atom|masa atoma ¹H|masa del átomo de ¹H|masse de l'atome ¹H|Masse des ¹H-Atoms
+nucleons|nukleoni|nucleones|nucléons|Nukleonen
+neutron mass|masa neutrona|masa del neutrón|masse du neutron|Neutronenmasse
+mass of the atom|masa atoma|masa del átomo|masse de l'atome|Atommasse
+binding energy per nucleon|energija veze po nukleonu|energía de enlace por nucleón|énergie de liaison par nucléon|Bindungsenergie pro Nukleon
+energy released|oslobođena energija|energía liberada|énergie libérée|freigesetzte Energie
+total mass before|ukupna masa pre|masa total antes|masse totale avant|Gesamtmasse vorher
+total mass after|ukupna masa posle|masa total después|masse totale après|Gesamtmasse nachher
+number of reactions|broj reakcija|número de reacciones|nombre de réactions|Anzahl der Reaktionen
+energy per reaction|energija po reakciji|energía por reacción|énergie par réaction|Energie pro Reaktion
+mass of U-235|masa U-235|masa de U-235|masse d'U-235|Masse von U-235
+Avogadro constant|Avogadrova konstanta|constante de Avogadro|constante d'Avogadro|Avogadro-Konstante
+energy per fission|energija po fisiji|energía por fisión|énergie par fission|Energie pro Spaltung
+activity|aktivnost|actividad|activité|Aktivität
+nuclei|jezgra|núcleos|noyaux|Kerne
+mean lifetime|srednje vreme života|vida media|durée de vie moyenne|mittlere Lebensdauer
+radius constant|konstanta poluprečnika|constante del radio|constante de rayon|Radiuskonstante
+barrier|barijera|barrera|barrière|Barriere
+charge number 1|redni broj 1|número atómico 1|numéro atomique 1|Ladungszahl 1
+charge number 2|redni broj 2|número atómico 2|numéro atomique 2|Ladungszahl 2
+elementary charge|elementarno naelektrisanje|carga elemental|charge élémentaire|Elementarladung
+neutrons|neutroni|neutrones|neutrons|Neutronen
+starting neutrons|početni neutroni|neutrones iniciales|neutrons initiaux|Anfangsneutronen
+multiplication factor|faktor umnožavanja|factor de multiplicación|facteur de multiplication|Multiplikationsfaktor
+generations|generacije|generaciones|générations|Generationen
+intensity behind the shield|intenzitet iza štita|intensidad tras el blindaje|intensité derrière le blindage|Intensität hinter der Abschirmung
+attenuation coefficient|koeficijent slabljenja|coeficiente de atenuación|coefficient d'atténuation|Schwächungskoeffizient
+thickness|debljina|espesor|épaisseur|Dicke
+absorbed dose|apsorbovana doza|dosis absorbida|dose absorbée|Energiedosis
+absorbed energy|apsorbovana energija|energía absorbida|énergie absorbée|absorbierte Energie
+mass of tissue|masa tkiva|masa de tejido|masse de tissu|Gewebemasse
+photon sphere radius|poluprečnik fotonske sfere|radio de la esfera de fotones|rayon de la sphère de photons|Photonensphärenradius
+ISCO radius|poluprečnik ISCO|radio de la ISCO|rayon de l'ISCO|ISCO-Radius
+time on the clock at r|vreme na satu na r|tiempo del reloj en r|temps de l'horloge en r|Zeit der Uhr bei r
+time far away|vreme daleko|tiempo lejano|temps lointain|Zeit weit entfernt
+emitted frequency|emitovana frekvencija|frecuencia emitida|fréquence émise|emittierte Frequenz
+emission radius|poluprečnik emisije|radio de emisión|rayon d'émission|Emissionsradius
+deflection angle|ugao skretanja|ángulo de deflexión|angle de déviation|Ablenkwinkel
+impact parameter|parametar sudara|parámetro de impacto|paramètre d'impact|Stoßparameter
+reduced Planck constant|redukovana Plankova konstanta|constante de Planck reducida|constante de Planck réduite|reduziertes Planck-Wirkungsquantum
+Boltzmann constant|Bolcmanova konstanta|constante de Boltzmann|constante de Boltzmann|Boltzmann-Konstante
+semi-major axis|velika poluosa|semieje mayor|demi-grand axe|große Halbachse
+tidal force|plimska sila|fuerza de marea|force de marée|Gezeitenkraft
+mass of the object|masa objekta|masa del objeto|masse de l'objet|Masse des Objekts
+length of the object|dužina objekta|longitud del objeto|longueur de l'objet|Länge des Objekts
+distance from the centre|rastojanje od centra|distancia al centro|distance au centre|Abstand vom Zentrum
+recession speed|brzina udaljavanja|velocidad de recesión|vitesse de récession|Fluchtgeschwindigkeit der Galaxie
+Hubble constant|Hablova konstanta|constante de Hubble|constante de Hubble|Hubble-Konstante
+resulting speed|rezultujuća brzina|rapidez resultante|vitesse résultante|resultierende Geschwindigkeit
+speed (approaching)|brzina (približavanje)|rapidez (acercándose)|vitesse (rapprochement)|Geschwindigkeit (Annäherung)

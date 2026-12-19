@@ -1,0 +1,32 @@
+# Build output
+build/
+build-*/
+out/
+dist/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+
+# NSIS / packaging output
+installer/*.exe
+*.msi
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local user data (saved simulations, settings, logs someone drops next to the exe for testing)
+*.sps
+!assets/**/*.sps
+lang.txt.local
+*.log

@@ -1,0 +1,179 @@
+env.g|Gravity g (m/s²)|Gravitacija g (m/s²)|Gravedad g (m/s²)|Gravité g (m/s²)|Schwerkraft g (m/s²)
+env.g.tip|Strength of gravity. 9.81 = Earth, 1.62 = Moon, 0 = weightless.|Jačina gravitacije. 9,81 = Zemlja, 1,62 = Mesec, 0 = bestežinsko stanje.|Intensidad de la gravedad. 9,81 = Tierra, 1,62 = Luna, 0 = ingravidez.|Intensité de la gravité. 9,81 = Terre, 1,62 = Lune, 0 = apesanteur.|Stärke der Schwerkraft. 9,81 = Erde, 1,62 = Mond, 0 = schwerelos.
+env.gdir|Gravity direction (°)|Smer gravitacije (°)|Dirección de la gravedad (°)|Direction de la gravité (°)|Richtung der Schwerkraft (°)
+env.gdir.tip|-90° = straight down. Change it to tilt the whole world (the same as tilting every surface).|-90° = pravo nadole. Promeni da nagneš ceo svet (isto kao da nagneš sve podloge).|-90° = hacia abajo. Cámbialo para inclinar todo el mundo (equivale a inclinar todas las superficies).|-90° = vers le bas. Modifiez pour incliner tout le monde (comme incliner toutes les surfaces).|-90° = senkrecht nach unten. Ändern, um die ganze Welt zu kippen (wie das Kippen aller Flächen).
+env.air|Air density ρ (kg/m³)|Gustina vazduha ρ (kg/m³)|Densidad del aire ρ (kg/m³)|Densité de l'air ρ (kg/m³)|Luftdichte ρ (kg/m³)
+env.air.tip|Quadratic air drag ½ρ Cd A v². 1.225 = air at sea level, 0 = vacuum.|Kvadratni otpor vazduha ½ρ Cd A v². 1,225 = vazduh na nivou mora, 0 = vakuum.|Resistencia cuadrática del aire ½ρ Cd A v². 1,225 = aire a nivel del mar, 0 = vacío.|Traînée quadratique ½ρ Cd A v². 1,225 = air au niveau de la mer, 0 = vide.|Quadratischer Luftwiderstand ½ρ Cd A v². 1,225 = Luft auf Meereshöhe, 0 = Vakuum.
+env.wind|Wind speed (m/s)|Brzina vetra (m/s)|Velocidad del viento (m/s)|Vitesse du vent (m/s)|Windgeschwindigkeit (m/s)
+env.wind.tip|Speed of the air. Drag acts on the velocity relative to the air.|Brzina vazduha. Otpor deluje na brzinu u odnosu na vazduh.|Velocidad del aire. La resistencia actúa sobre la velocidad relativa al aire.|Vitesse de l'air. La traînée dépend de la vitesse relative à l'air.|Geschwindigkeit der Luft. Der Widerstand wirkt auf die Relativgeschwindigkeit zur Luft.
+env.winddir|Wind direction (°)|Smer vetra (°)|Dirección del viento (°)|Direction du vent (°)|Windrichtung (°)
+env.winddir.tip|Direction the wind blows TOWARDS. 0° = right, 180° = left, 90° = up.|Smer u KOJI duva vetar. 0° = desno, 180° = levo, 90° = gore.|Dirección HACIA la que sopla el viento. 0° = derecha, 180° = izquierda, 90° = arriba.|Direction VERS laquelle souffle le vent. 0° = droite, 180° = gauche, 90° = haut.|Richtung, IN die der Wind weht. 0° = rechts, 180° = links, 90° = oben.
+env.mutual|Bodies attract each other (gravity)|Tela se međusobno privlače (gravitacija)|Los cuerpos se atraen (gravedad)|Les corps s'attirent (gravité)|Körper ziehen sich an (Gravitation)
+env.mutual.tip|F = G m₁ m₂ / r² between every pair of bodies. Try a 10¹⁰ kg object next to a light ball.|F = G m₁ m₂ / r² između svakog para tela. Probaj telo od 10¹⁰ kg pored lake lopte.|F = G m₁ m₂ / r² entre cada par de cuerpos. Prueba un objeto de 10¹⁰ kg junto a una bola ligera.|F = G m₁ m₂ / r² entre chaque paire de corps. Essayez un objet de 10¹⁰ kg près d'une balle légère.|F = G m₁ m₂ / r² zwischen jedem Körperpaar. Ein 10¹⁰-kg-Objekt neben einem leichten Ball ausprobieren.
+env.fluid.on|Liquid below a water line|Tečnost ispod nivoa vode|Líquido bajo una línea de agua|Liquide sous une ligne d'eau|Flüssigkeit unter einer Wasserlinie
+env.fluid.rho|Liquid density (kg/m³)|Gustina tečnosti (kg/m³)|Densidad del líquido (kg/m³)|Densité du liquide (kg/m³)|Dichte der Flüssigkeit (kg/m³)
+env.fluid.tip|1000 = water. Buoyancy = ρ g × submerged area (per metre of depth).|1000 = voda. Potisak = ρ g × potopljena površina (po metru dubine).|1000 = agua. Empuje = ρ g × área sumergida (por metro de profundidad).|1000 = eau. Poussée = ρ g × aire immergée (par mètre de profondeur).|1000 = Wasser. Auftrieb = ρ g × eingetauchte Fläche (pro Meter Tiefe).
+env.fluid.level|Water surface height y (m)|Visina površine vode y (m)|Altura de la superficie y (m)|Hauteur de la surface y (m)|Höhe der Wasseroberfläche y (m)
+env.lin|Linear drag (N·s/m)|Linearni otpor (N·s/m)|Resistencia lineal (N·s/m)|Frottement linéaire (N·s/m)|Linearer Widerstand (N·s/m)
+env.lin.tip|Extra viscous drag proportional to the speed (Stokes drag).|Dodatni viskozni otpor srazmeran brzini (Stoksov otpor).|Resistencia viscosa extra proporcional a la velocidad (Stokes).|Frottement visqueux supplémentaire proportionnel à la vitesse (Stokes).|Zusätzlicher zähigkeitsbedingter Widerstand proportional zur Geschwindigkeit (Stokes).
+env.fric|Friction multiplier|Množilac trenja|Multiplicador de fricción|Multiplicateur de frottement|Reibungsfaktor
+env.fric.tip|Multiplies every friction coefficient (0.05 = ice, 2 = sticky).|Množi svaki koeficijent trenja (0,05 = led, 2 = lepljivo).|Multiplica cada coeficiente de fricción (0,05 = hielo, 2 = pegajoso).|Multiplie chaque coefficient de frottement (0,05 = glace, 2 = collant).|Multipliziert jeden Reibungskoeffizienten (0,05 = Eis, 2 = klebrig).
+env.bounce|Bounce multiplier|Množilac odbijanja|Multiplicador de rebote|Multiplicateur de rebond|Rückprallfaktor
+env.bounce.tip|Multiplies every restitution (bounciness).|Množi svaki koeficijent odbijanja.|Multiplica cada coeficiente de restitución.|Multiplie chaque coefficient de restitution.|Multipliziert jede Rückprallzahl.
+env.bigG|Gravitational constant G|Gravitaciona konstanta G|Constante gravitacional G|Constante gravitationnelle G|Gravitationskonstante G
+env.bigG.tip|Real value 6.674e-11 N·m²/kg². Raise it to see gravity between ordinary objects.|Stvarna vrednost 6,674e-11 N·m²/kg². Povećaj je da vidiš gravitaciju između običnih predmeta.|Valor real 6,674e-11 N·m²/kg². Súbela para ver gravedad entre objetos corrientes.|Valeur réelle 6,674e-11 N·m²/kg². Augmentez-la pour voir la gravité entre objets ordinaires.|Realwert 6,674e-11 N·m²/kg². Erhöhen, um Gravitation zwischen normalen Gegenständen zu sehen.
+env.efield|Uniform electric field E (V/m)|Homogeno električno polje E (V/m)|Campo eléctrico uniforme E (V/m)|Champ électrique uniforme E (V/m)|Homogenes elektrisches Feld E (V/m)
+env.coulomb|Charges attract / repel (Coulomb)|Naelektrisanja se privlače / odbijaju (Kulon)|Las cargas se atraen / repelen (Coulomb)|Les charges s'attirent / se repoussent (Coulomb)|Ladungen ziehen sich an / stoßen sich ab (Coulomb)
+insp.title|Inspector|Svojstva|Inspector|Inspecteur|Eigenschaften
+insp.none|Click an object on the canvas to inspect and edit it.|Klikni objekat na platnu da ga pregledaš i menjaš.|Haz clic en un objeto del lienzo para inspeccionarlo y editarlo.|Cliquez un objet pour l'inspecter et le modifier.|Objekt anklicken, um es zu untersuchen und zu bearbeiten.
+insp.dynamic|Moves|Pokretno|Se mueve|Mobile|Beweglich
+insp.static|Fixed|Fiksirano|Fijo|Fixe|Fest
+insp.size|Size|Veličina|Tamaño|Taille|Größe
+insp.radius|Radius (m)|Poluprečnik (m)|Radio (m)|Rayon (m)|Radius (m)
+insp.circumr|Circumradius (m)|Opisani poluprečnik (m)|Circunradio (m)|Rayon circonscrit (m)|Umkreisradius (m)
+insp.sides|Sides|Stranica|Lados|Côtés|Seiten
+insp.sweep|Opening angle (°)|Ugao isečka (°)|Ángulo de apertura (°)|Angle d'ouverture (°)|Öffnungswinkel (°)
+insp.outerr|Outer radius (m)|Spoljni poluprečnik (m)|Radio exterior (m)|Rayon extérieur (m)|Außenradius (m)
+insp.points|Points|Krakova|Puntas|Branches|Zacken
+insp.inner|Inner / outer radius|Unutrašnji / spoljni poluprečnik|Radio interior / exterior|Rayon intérieur / extérieur|Innen- / Außenradius
+insp.length|Length (m)|Dužina (m)|Longitud (m)|Longueur (m)|Länge (m)
+insp.diameter|Diameter (m)|Prečnik (m)|Diámetro (m)|Diamètre (m)|Durchmesser (m)
+insp.axisx|Width (m)|Širina (m)|Ancho (m)|Largeur (m)|Breite (m)
+insp.axisy|Height (m)|Visina (m)|Alto (m)|Hauteur (m)|Höhe (m)
+insp.width|Width (m)|Širina (m)|Ancho (m)|Largeur (m)|Breite (m)
+insp.height|Height (m)|Visina (m)|Alto (m)|Hauteur (m)|Höhe (m)
+insp.slope|Slope angle (°)|Ugao nagiba (°)|Ángulo de inclinación (°)|Angle de pente (°)|Neigungswinkel (°)
+insp.slope.tip|Angle of the sloped surface above the horizontal.|Ugao kose površi u odnosu na horizontalu.|Ángulo de la superficie inclinada sobre la horizontal.|Angle de la surface inclinée par rapport à l'horizontale.|Winkel der schrägen Fläche zur Waagerechten.
+insp.slopelen|Slope length (m)|Dužina nagiba (m)|Longitud de la pendiente (m)|Longueur de la pente (m)|Länge der Schräge (m)
+insp.mirror|Mirror|Preslikaj|Reflejar|Miroir|Spiegeln
+insp.chain|Freehand surface with %d points.|Slobodna podloga sa %d tačaka.|Superficie libre con %d puntos.|Surface libre de %d points.|Freie Fläche mit %d Punkten.
+insp.free|Freehand shape, area %.3f m².|Slobodan oblik, površina %.3f m².|Forma libre, área %.3f m².|Forme libre, aire %.3f m².|Freie Form, Fläche %.3f m².
+insp.start|Starting position and motion|Početni položaj i kretanje|Posición y movimiento iniciales|Position et mouvement initiaux|Startposition und Bewegung
+insp.pos|Position x, y (m)|Položaj x, y (m)|Posición x, y (m)|Position x, y (m)|Position x, y (m)
+insp.speed|Initial speed (m/s)|Početna brzina (m/s)|Velocidad inicial (m/s)|Vitesse initiale (m/s)|Anfangsgeschwindigkeit (m/s)
+insp.speed.tip|Type any number below c = 299 792 458 m/s. Above 30 000 m/s the simulation uses relativistic dynamics.|Upiši bilo koji broj ispod c = 299 792 458 m/s. Iznad 30 000 m/s simulacija koristi relativističku dinamiku.|Escribe cualquier número por debajo de c = 299 792 458 m/s. Por encima de 30 000 m/s se usa dinámica relativista.|Saisissez un nombre inférieur à c = 299 792 458 m/s. Au-dessus de 30 000 m/s la simulation est relativiste.|Beliebige Zahl unter c = 299 792 458 m/s eingeben. Über 30 000 m/s wird relativistisch gerechnet.
+insp.dir|Direction (°)|Smer (°)|Dirección (°)|Direction (°)|Richtung (°)
+insp.mass|Mass (kg)|Masa (kg)|Masa (kg)|Masse (kg)|Masse (kg)
+insp.mass.tip|Exact mass. The density is chosen to give exactly this mass.|Tačna masa. Gustina se bira tako da daje tačno ovu masu.|Masa exacta. La densidad se elige para dar exactamente esta masa.|Masse exacte. La densité est choisie pour donner exactement cette masse.|Exakte Masse. Die Dichte wird so gewählt, dass genau diese Masse entsteht.
+insp.look|Appearance|Izgled|Apariencia|Apparence|Aussehen
+insp.more|More…|Više…|Más…|Plus…|Mehr…
+insp.less|Fewer options|Manje opcija|Menos opciones|Moins d'options|Weniger Optionen
+insp.pose|Pose and motion|Položaj i kretanje|Pose y movimiento|Pose et mouvement|Lage und Bewegung
+insp.rot|Rotation (°)|Rotacija (°)|Rotación (°)|Rotation (°)|Drehung (°)
+insp.vxy|Initial velocity vx, vy (m/s)|Početna brzina vx, vy (m/s)|Velocidad inicial vx, vy (m/s)|Vitesse initiale vx, vy (m/s)|Anfangsgeschwindigkeit vx, vy (m/s)
+insp.spin|Initial spin (rad/s)|Početno obrtanje (rad/s)|Giro inicial (rad/s)|Rotation initiale (rad/s)|Anfangsdrehung (rad/s)
+insp.spin.tip|Counter-clockwise is positive.|Suprotno kazaljci sata je pozitivno.|El sentido antihorario es positivo.|Le sens antihoraire est positif.|Gegen den Uhrzeigersinn ist positiv.
+insp.material|Mass and material|Masa i materijal|Masa y material|Masse et matériau|Masse und Material
+insp.fixrot|Fixed rotation (cannot spin)|Fiksirana rotacija (ne može da se obrće)|Rotación fija (no puede girar)|Rotation bloquée (ne peut pas tourner)|Drehung gesperrt (kann nicht rotieren)
+insp.mus|Static friction μs|Statičko trenje μs|Fricción estática μs|Frottement statique μs|Haftreibung μs
+insp.mus.tip|Friction while the surfaces stick. A pair uses √(μ₁μ₂).|Trenje dok se površine lepe. Par koristi √(μ₁μ₂).|Fricción mientras las superficies se pegan. Un par usa √(μ₁μ₂).|Frottement tant que les surfaces adhèrent. Une paire utilise √(μ₁μ₂).|Reibung, solange die Flächen haften. Ein Paar nutzt √(μ₁μ₂).
+insp.muk|Kinetic friction μk|Kinetičko trenje μk|Fricción cinética μk|Frottement cinétique μk|Gleitreibung μk
+insp.muk.tip|Friction while the surfaces slide.|Trenje dok površine klize.|Fricción mientras las superficies deslizan.|Frottement pendant le glissement.|Reibung beim Gleiten.
+insp.bounce|Bounciness (restitution)|Odskočnost (restitucija)|Elasticidad (restitución)|Rebond (restitution)|Rückprall (Restitution)
+insp.bounce.tip|0 = no bounce, 1 = perfectly elastic.|0 = bez odskoka, 1 = savršeno elastično.|0 = sin rebote, 1 = perfectamente elástico.|0 = aucun rebond, 1 = parfaitement élastique.|0 = kein Rückprall, 1 = vollkommen elastisch.
+insp.air|Air and electricity|Vazduh i elektricitet|Aire y electricidad|Air et électricité|Luft und Elektrizität
+insp.cd|Drag coefficient Cd|Koeficijent otpora Cd|Coeficiente de arrastre Cd|Coefficient de traînée Cd|Widerstandsbeiwert Cd
+insp.cd.tip|Sphere ≈ 0.47, cube ≈ 1.05, streamlined ≈ 0.04.|Lopta ≈ 0,47, kocka ≈ 1,05, aerodinamično ≈ 0,04.|Esfera ≈ 0,47, cubo ≈ 1,05, aerodinámico ≈ 0,04.|Sphère ≈ 0,47, cube ≈ 1,05, profilé ≈ 0,04.|Kugel ≈ 0,47, Würfel ≈ 1,05, windschnittig ≈ 0,04.
+insp.area|Reference area (m², 0 = auto)|Referentna površina (m², 0 = auto)|Área de referencia (m², 0 = auto)|Surface de référence (m², 0 = auto)|Bezugsfläche (m², 0 = auto)
+insp.charge|Charge (µC)|Naelektrisanje (µC)|Carga (µC)|Charge (µC)|Ladung (µC)
+insp.charge.tip|1 µC = 10⁻⁶ C. Charges feel the electric field and each other.|1 µC = 10⁻⁶ C. Naelektrisanja osećaju električno polje i jedno drugo.|1 µC = 10⁻⁶ C. Las cargas sienten el campo eléctrico y a las demás.|1 µC = 10⁻⁶ C. Les charges subissent le champ électrique et s'influencent.|1 µC = 10⁻⁶ C. Ladungen spüren das elektrische Feld und einander.
+insp.force|Applied force|Primenjena sila|Fuerza aplicada|Force appliquée|Angewandte Kraft
+insp.fxy|Constant force Fx, Fy (N)|Stalna sila Fx, Fy (N)|Fuerza constante Fx, Fy (N)|Force constante Fx, Fy (N)|Konstante Kraft Fx, Fy (N)
+insp.fxy.tip|A constant push in world coordinates. Ctrl+drag on the object also sets it.|Stalno guranje u koordinatama sveta. Ctrl+prevlačenje po objektu takođe je zadaje.|Un empuje constante en coordenadas del mundo. Ctrl+arrastrar también lo fija.|Une poussée constante en coordonnées du monde. Ctrl+glisser la règle aussi.|Ein konstanter Schub in Weltkoordinaten. Strg+Ziehen am Objekt setzt ihn auch.
+insp.torque|Torque (N·m)|Moment sile (N·m)|Momento (N·m)|Moment (N·m)|Drehmoment (N·m)
+insp.explosive|Explosive charge|Eksplozivno punjenje|Carga explosiva|Charge explosive|Sprengladung
+insp.explosive.on|This body explodes|Ovo telo eksplodira|Este cuerpo explota|Ce corps explose|Dieser Körper explodiert
+insp.tnt|Energy (kg of TNT)|Energija (kg TNT-a)|Energía (kg de TNT)|Énergie (kg de TNT)|Energie (kg TNT)
+insp.tnt.tip|1 kg of TNT releases 4.184 MJ.|1 kg TNT-a oslobađa 4,184 MJ.|1 kg de TNT libera 4,184 MJ.|1 kg de TNT libère 4,184 MJ.|1 kg TNT setzt 4,184 MJ frei.
+insp.fuse|Fuse: explodes at t = (s)|Fitilj: eksplodira u t = (s)|Mecha: explota en t = (s)|Mèche : explose à t = (s)|Zünder: explodiert bei t = (s)
+insp.fuse.tip|Seconds after the start. -1 = never (use the Detonate button).|Sekundi nakon starta. -1 = nikad (koristi dugme Aktiviraj).|Segundos tras el inicio. -1 = nunca (usa el botón Detonar).|Secondes après le départ. -1 = jamais (utilisez le bouton Détoner).|Sekunden nach dem Start. -1 = nie (Zünden-Taste benutzen).
+insp.frags|Number of fragments|Broj fragmenata|Número de fragmentos|Nombre de fragments|Anzahl Splitter
+insp.fragke|Energy to fragments (kinetic)|Energija fragmentima (kinetička)|Energía a los fragmentos (cinética)|Énergie aux fragments (cinétique)|Energie an Splitter (kinetisch)
+insp.blast|Energy to the blast wave|Energija udarnog talasa|Energía a la onda expansiva|Énergie de l'onde de choc|Energie der Druckwelle
+insp.blast.tip|The wave pushes nearby bodies; the rest becomes heat, light and sound.|Talas gura obližnja tela; ostatak postaje toplota, svetlost i zvuk.|La onda empuja los cuerpos cercanos; el resto se vuelve calor, luz y sonido.|L'onde pousse les corps proches ; le reste devient chaleur, lumière et son.|Die Welle schiebt nahe Körper; der Rest wird Wärme, Licht und Schall.
+insp.heat|Heat, light, sound:|Toplota, svetlost, zvuk:|Calor, luz, sonido:|Chaleur, lumière, son :|Wärme, Licht, Schall:
+insp.detonate|Detonate now|Aktiviraj sada|Detonar ya|Détoner maintenant|Jetzt zünden
+inertia.title|Moment of inertia of the round body|Moment inercije okruglog tela|Momento de inercia del cuerpo redondo|Moment d'inertie du corps rond|Trägheitsmoment des runden Körpers
+inertia.tip|A true 2D circle is a disk. A real ball is a sphere, which rolls differently (solid sphere 5/7 g sinθ, disk 2/3 g sinθ).|Pravi 2D krug je disk. Prava lopta je sfera i kotrlja se drugačije (puna sfera 5/7 g sinθ, disk 2/3 g sinθ).|Un círculo 2D es un disco. Una bola real es una esfera y rueda distinto (esfera maciza 5/7 g sinθ, disco 2/3 g sinθ).|Un cercle 2D est un disque. Une vraie balle est une sphère et roule autrement (sphère pleine 5/7 g sinθ, disque 2/3 g sinθ).|Ein 2D-Kreis ist eine Scheibe. Ein echter Ball ist eine Kugel und rollt anders (Vollkugel 5/7 g sinθ, Scheibe 2/3 g sinθ).
+inertia.disk|Disk: I = ½ m r² (2D cylinder)|Disk: I = ½ m r² (2D cilindar)|Disco: I = ½ m r² (cilindro 2D)|Disque : I = ½ m r² (cylindre 2D)|Scheibe: I = ½ m r² (2D-Zylinder)
+inertia.solid|Solid sphere: I = ⅖ m r²|Puna sfera: I = ⅖ m r²|Esfera maciza: I = ⅖ m r²|Sphère pleine : I = ⅖ m r²|Vollkugel: I = ⅖ m r²
+inertia.hollow|Hollow sphere: I = ⅔ m r²|Šuplja sfera: I = ⅔ m r²|Esfera hueca: I = ⅔ m r²|Sphère creuse : I = ⅔ m r²|Hohlkugel: I = ⅔ m r²
+inertia.ring|Ring / hoop: I = m r²|Prsten / obruč: I = m r²|Anillo / aro: I = m r²|Anneau / cerceau : I = m r²|Ring / Reif: I = m r²
+inertia.custom|Custom factor|Proizvoljan faktor|Factor personalizado|Facteur personnalisé|Eigener Faktor
+inertia.k|Factor k in I = k m r²|Faktor k u I = k m r²|Factor k en I = k m r²|Facteur k dans I = k m r²|Faktor k in I = k m r²
+joint.length|Length (m)|Dužina (m)|Longitud (m)|Longueur (m)|Länge (m)
+joint.length.tip|Rest length. 0 = the distance between the two ends at the start.|Dužina u mirovanju. 0 = rastojanje između dva kraja na početku.|Longitud en reposo. 0 = la distancia entre los extremos al inicio.|Longueur au repos. 0 = la distance entre les extrémités au départ.|Ruhelänge. 0 = Abstand der beiden Enden zu Beginn.
+joint.k|Stiffness k (N/m)|Krutost k (N/m)|Rigidez k (N/m)|Raideur k (N/m)|Federkonstante k (N/m)
+joint.k.tip|F = k·x. The period of a mass m on it is T = 2π√(m/k).|F = k·x. Period tega mase m na njoj je T = 2π√(m/k).|F = k·x. El periodo de una masa m en ella es T = 2π√(m/k).|F = k·x. La période d'une masse m est T = 2π√(m/k).|F = k·x. Die Periode einer Masse m daran ist T = 2π√(m/k).
+joint.c|Damping (N·s/m)|Prigušenje (N·s/m)|Amortiguamiento (N·s/m)|Amortissement (N·s/m)|Dämpfung (N·s/m)
+joint.ratio|Pulley ratio|Odnos koturova|Relación de la polea|Rapport de la poulie|Rollenverhältnis
+joint.pulley.tip|The rope runs from body A over wheel A and wheel B down to body B.|Uže ide od tela A preko točka A i točka B do tela B.|La cuerda va del cuerpo A sobre la rueda A y la rueda B hasta el cuerpo B.|La corde va du corps A sur la roue A et la roue B jusqu'au corps B.|Das Seil läuft von Körper A über Rad A und Rad B zu Körper B.
+joint.wheelA|Wheel A position x, y (m)|Položaj točka A x, y (m)|Posición de la rueda A x, y (m)|Position de la roue A x, y (m)|Position Rad A x, y (m)
+joint.wheelB|Wheel B position x, y (m)|Položaj točka B x, y (m)|Posición de la rueda B x, y (m)|Position de la roue B x, y (m)|Position Rad B x, y (m)
+joint.motor|Motor (constant angular speed)|Motor (stalna ugaona brzina)|Motor (velocidad angular constante)|Moteur (vitesse angulaire constante)|Motor (konstante Winkelgeschwindigkeit)
+joint.motor.speed|Motor speed (rad/s)|Brzina motora (rad/s)|Velocidad del motor (rad/s)|Vitesse du moteur (rad/s)|Motordrehzahl (rad/s)
+joint.motor.torque|Max motor torque (N·m)|Maks. moment motora (N·m)|Par máximo del motor (N·m)|Couple moteur max (N·m)|Max. Motordrehmoment (N·m)
+joint.limit|Limit the angle|Ograniči ugao|Limitar el ángulo|Limiter l'angle|Winkel begrenzen
+joint.lower|Lower limit (°)|Donja granica (°)|Límite inferior (°)|Limite basse (°)|Untere Grenze (°)
+joint.upper|Upper limit (°)|Gornja granica (°)|Límite superior (°)|Limite haute (°)|Obere Grenze (°)
+joint.angle|Angle:|Ugao:|Ángulo:|Angle :|Winkel:
+joint.angspeed|Angular speed:|Ugaona brzina:|Velocidad angular:|Vitesse angulaire :|Winkelgeschwindigkeit:
+joint.reaction|Reaction force:|Reakcija veze:|Fuerza de reacción:|Force de réaction :|Reaktionskraft:
+joint.tension|Tension / force:|Zatezanje / sila:|Tensión / fuerza:|Tension / force :|Zugkraft / Kraft:
+part.volt|EMF (V)|EMS (V)|FEM (V)|FEM (V)|EMK (V)
+part.rint|Internal resistance (Ω)|Unutrašnja otpornost (Ω)|Resistencia interna (Ω)|Résistance interne (Ω)|Innenwiderstand (Ω)
+part.rint.tip|A real battery loses voltage under load: U = EMF − I·r.|Prava baterija gubi napon pod opterećenjem: U = EMS − I·r.|Una batería real pierde tensión con carga: U = FEM − I·r.|Une vraie pile perd de la tension en charge : U = FEM − I·r.|Eine echte Batterie verliert unter Last Spannung: U = EMK − I·r.
+part.ohm|Resistance (Ω)|Otpornost (Ω)|Resistencia (Ω)|Résistance (Ω)|Widerstand (Ω)
+part.rated|Rated power (W)|Nominalna snaga (W)|Potencia nominal (W)|Puissance nominale (W)|Nennleistung (W)
+part.rated.tip|The bulb glows with P / P_rated and burns out above 4× its rating.|Sijalica sija srazmerno P / P_nom i pregori iznad 4× nominalne snage.|La bombilla brilla con P / P_nom y se quema por encima de 4× su valor nominal.|L'ampoule brille selon P / P_nom et grille au-delà de 4× sa valeur nominale.|Die Birne leuchtet mit P / P_nenn und brennt oberhalb des 4-Fachen durch.
+part.closed|Switch closed|Prekidač zatvoren|Interruptor cerrado|Interrupteur fermé|Schalter geschlossen
+part.cap|Capacitance (µF)|Kapacitivnost (µF)|Capacidad (µF)|Capacité (µF)|Kapazität (µF)
+part.v0|Initial voltage (V)|Početni napon (V)|Tensión inicial (V)|Tension initiale (V)|Anfangsspannung (V)
+part.v0.tip|Voltage across the capacitor at t = 0.|Napon na kondenzatoru u t = 0.|Tensión en el condensador en t = 0.|Tension aux bornes du condensateur à t = 0.|Spannung am Kondensator bei t = 0.
+part.rotate|Rotate|Rotiraj|Girar|Pivoter|Drehen
+part.now|Right now|Trenutno|Ahora mismo|En ce moment|Gerade jetzt
+part.u|U|U|U|U|U
+part.i|I|I|I|I|I
+part.p|P|P|P|P|P
+part.q|Q|Q|Q|Q|Q
+part.e|E|E|E|E|E
+forces.title|Forces and motion|Sile i kretanje|Fuerzas y movimiento|Forces et mouvement|Kräfte und Bewegung
+forces.select|Select a dynamic object.|Izaberi pokretni objekat.|Selecciona un objeto móvil.|Sélectionnez un objet mobile.|Ein bewegliches Objekt wählen.
+forces.static|Static objects have no motion. Select a moving object.|Fiksirani objekti se ne kreću. Izaberi pokretni objekat.|Los objetos fijos no se mueven. Selecciona uno móvil.|Les objets fixes ne bougent pas. Sélectionnez un objet mobile.|Feste Objekte bewegen sich nicht. Ein bewegliches wählen.
+forces.show|show|prikaži|mostrar|afficher|zeigen
+forces.vector|vector|vektor|vector|vecteur|Vektor
+forces.comp.tip|Show components of this vector|Prikaži komponente ovog vektora|Mostrar componentes de este vector|Afficher les composantes de ce vecteur|Komponenten dieses Vektors zeigen
+forces.units|Units: forces in N, v in m/s, a in m/s², p in kg·m/s.|Jedinice: sile u N, v u m/s, a u m/s², p u kg·m/s.|Unidades: fuerzas en N, v en m/s, a en m/s², p en kg·m/s.|Unités : forces en N, v en m/s, a en m/s², p en kg·m/s.|Einheiten: Kräfte in N, v in m/s, a in m/s², p in kg·m/s.
+forces.numbers|Numbers|Brojevi|Números|Valeurs|Zahlen
+forces.mass|Mass|Masa|Masa|Masse|Masse
+forces.speed|Speed|Brzina|Velocidad|Vitesse|Geschwindigkeit
+forces.acc|Acceleration|Ubrzanje|Aceleración|Accélération|Beschleunigung
+forces.spin|Spin|Obrtanje|Giro|Rotation|Drehung
+forces.ketrans|Kinetic energy: translation|Kinetička energija: translacija|Energía cinética: traslación|Énergie cinétique : translation|Kinetische Energie: Translation
+forces.kerot|Kinetic energy: rotation|Kinetička energija: rotacija|Energía cinética: rotación|Énergie cinétique : rotation|Kinetische Energie: Rotation
+forces.pe|Potential energy|Potencijalna energija|Energía potencial|Énergie potentielle|Potenzielle Energie
+forces.etotal|Total energy|Ukupna energija|Energía total|Énergie totale|Gesamtenergie
+forces.angmom|Angular momentum|Moment impulsa|Momento angular|Moment cinétique|Drehimpuls
+forces.friction|Friction|Trenje|Fricción|Frottement|Reibung
+forces.fric.static|static (sticking / rolling)|statičko (lepi se / kotrlja)|estática (adherida / rodando)|statique (adhère / roule)|haftend (haftet / rollt)
+forces.fric.kinetic|kinetic (sliding)|kinetičko (klizi)|cinética (deslizando)|cinétique (glisse)|gleitend (rutscht)
+forces.maxfric|Max friction|Maks. trenje|Fricción máx.|Frottement max|Max. Reibung
+forces.torque|Net torque|Ukupni moment|Momento neto|Moment net|Gesamtdrehmoment
+forces.boom|Explosion|Eksplozija|Explosión|Explosion|Explosion
+forces.frags|fragments|fragmenata|fragmentos|fragments|Splitter
+forces.fragke|Fragments (kinetic):|Fragmenti (kinetička):|Fragmentos (cinética):|Fragments (cinétique) :|Splitter (kinetisch):
+forces.blastE|Blast wave:|Udarni talas:|Onda expansiva:|Onde de choc :|Druckwelle:
+forces.heat|Heat, light, sound:|Toplota, svetlost, zvuk:|Calor, luz, sonido:|Chaleur, lumière, son :|Wärme, Licht, Schall:
+vec.weight|Weight|Težina|Peso|Poids|Gewichtskraft
+vec.normal|Normal force|Normalna sila|Fuerza normal|Force normale|Normalkraft
+vec.friction|Friction|Trenje|Fricción|Frottement|Reibung
+vec.drag|Air drag|Otpor vazduha|Resistencia del aire|Traînée|Luftwiderstand
+vec.applied|Applied force|Primenjena sila|Fuerza aplicada|Force appliquée|Angewandte Kraft
+vec.electric|Electric force|Električna sila|Fuerza eléctrica|Force électrique|Elektrische Kraft
+vec.gravity|Gravitational pull|Gravitaciono privlačenje|Atracción gravitatoria|Attraction gravitationnelle|Gravitationsanziehung
+vec.buoyancy|Buoyancy|Potisak|Empuje|Poussée d'Archimède|Auftrieb
+vec.constraint|Rope / rod / spring|Uže / štap / opruga|Cuerda / varilla / resorte|Corde / tige / ressort|Seil / Stab / Feder
+vec.net|Net force|Rezultantna sila|Fuerza neta|Force résultante|Gesamtkraft
+vec.vel|Velocity|Brzina|Velocidad|Vitesse|Geschwindigkeit
+vec.acc|Acceleration|Ubrzanje|Aceleración|Accélération|Beschleunigung
+vec.mom|Momentum|Impuls|Momento lineal|Quantité de mouvement|Impuls

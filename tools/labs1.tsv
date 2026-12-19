@@ -1,0 +1,144 @@
+Plane mirror|Ravno ogledalo|Espejo plano|Miroir plan|Planspiegel
+Concave mirror|Konkavno ogledalo|Espejo cóncavo|Miroir concave|Hohlspiegel
+Convex mirror|Konveksno ogledalo|Espejo convexo|Miroir convexe|Wölbspiegel
+Converging lens|Sabirno sočivo|Lente convergente|Lentille convergente|Sammellinse
+Diverging lens|Rasipno sočivo|Lente divergente|Lentille divergente|Zerstreuungslinse
+Refraction|Prelamanje|Refracción|Réfraction|Brechung
+Prism|Prizma|Prisma|Prisme|Prisma
+virtual image|imaginarni lik|imagen virtual|image virtuelle|virtuelles Bild
+real image|realni lik|imagen real|image réelle|reelles Bild
+object|predmet|objeto|objet|Gegenstand
+TOTAL INTERNAL REFLECTION|TOTALNA UNUTRAŠNJA REFLEKSIJA|REFLEXIÓN INTERNA TOTAL|RÉFLEXION TOTALE INTERNE|TOTALREFLEXION
+Deviation (green light)|Skretanje (zelena svetlost)|Desviación (luz verde)|Déviation (lumière verte)|Ablenkung (grünes Licht)
+Minimum deviation|Minimalno skretanje|Desviación mínima|Déviation minimale|Minimale Ablenkung
+Some rays are totally reflected inside the prism|Neki zraci se totalno odbijaju unutar prizme|Algunos rayos se reflejan totalmente dentro del prisma|Certains rayons sont totalement réfléchis dans le prisme|Einige Strahlen werden im Prisma totalreflektiert
+Optics Lab|Laboratorija za optiku|Laboratorio de óptica|Laboratoire d'optique|Optik-Labor
+Light rays are drawn as animated pulses; in glass or water they move slower (v = c/n).|Svetlosni zraci su prikazani kao animirani impulsi; u staklu ili vodi se kreću sporije (v = c/n).|Los rayos de luz se dibujan como pulsos animados; en vidrio o agua se mueven más despacio (v = c/n).|Les rayons lumineux sont dessinés comme des impulsions animées ; dans le verre ou l'eau ils vont plus lentement (v = c/n).|Lichtstrahlen werden als animierte Impulse gezeichnet; in Glas oder Wasser bewegen sie sich langsamer (v = c/n).
+Settings|Podešavanja|Ajustes|Réglages|Einstellungen
+Object distance s (cm)|Udaljenost predmeta s (cm)|Distancia del objeto s (cm)|Distance de l'objet s (cm)|Gegenstandsweite s (cm)
+Object height h (cm)|Visina predmeta h (cm)|Altura del objeto h (cm)|Hauteur de l'objet h (cm)|Gegenstandshöhe h (cm)
+Focal length (cm, positive number)|Žižna daljina (cm, pozitivan broj)|Distancia focal (cm, número positivo)|Distance focale (cm, nombre positif)|Brennweite (cm, positive Zahl)
+Refractive index n1 (upper)|Indeks prelamanja n1 (gornja sredina)|Índice de refracción n1 (superior)|Indice de réfraction n1 (milieu supérieur)|Brechungsindex n1 (oben)
+Refractive index n2 (lower)|Indeks prelamanja n2 (donja sredina)|Índice de refracción n2 (inferior)|Indice de réfraction n2 (milieu inférieur)|Brechungsindex n2 (unten)
+Angle of incidence (degrees)|Upadni ugao (stepeni)|Ángulo de incidencia (grados)|Angle d'incidence (degrés)|Einfallswinkel (Grad)
+Quick media:|Brzi izbor sredina:|Medios rápidos:|Milieux rapides :|Schnellauswahl:
+Air|Vazduh|Aire|Air|Luft
+Water|Voda|Agua|Eau|Wasser
+Glass|Staklo|Vidrio|Verre|Glas
+Diamond|Dijamant|Diamante|Diamant|Diamant
+Click = lower medium, Shift+click = upper medium.|Klik = donja sredina, Shift+klik = gornja sredina.|Clic = medio inferior, Mayús+clic = medio superior.|Clic = milieu inférieur, Maj+clic = milieu supérieur.|Klick = unteres Medium, Umschalt+Klick = oberes Medium.
+Apex angle (degrees)|Ugao prizme (stepeni)|Ángulo del vértice (grados)|Angle au sommet (degrés)|Brechungswinkel des Prismas (Grad)
+Refractive index (yellow light)|Indeks prelamanja (žuta svetlost)|Índice de refracción (luz amarilla)|Indice de réfraction (lumière jaune)|Brechungsindex (gelbes Licht)
+Dispersion B (um^2)|Disperzija B (um^2)|Dispersión B (um^2)|Dispersion B (um^2)|Dispersion B (um^2)
+Animate light|Animiraj svetlost|Animar la luz|Animer la lumière|Licht animieren
+Labels|Oznake|Etiquetas|Étiquettes|Beschriftungen
+Show all three rays|Prikaži sva tri zraka|Mostrar los tres rayos|Afficher les trois rayons|Alle drei Strahlen zeigen
+Animation speed|Brzina animacije|Velocidad de la animación|Vitesse de l'animation|Animationsgeschwindigkeit
+Results|Rezultati|Resultados|Résultats|Ergebnisse
+Focal length f|Žižna daljina f|Distancia focal f|Distance focale f|Brennweite f
+Object distance s|Udaljenost predmeta s|Distancia del objeto s|Distance de l'objet s|Gegenstandsweite s
+Image distance s'|Udaljenost lika s'|Distancia de la imagen s'|Distance de l'image s'|Bildweite s'
+at infinity|u beskonačnosti|en el infinito|à l'infini|im Unendlichen
+The object is at the focal point: the outgoing rays are parallel and no image forms.|Predmet je u žiži: izlazni zraci su paralelni i lik se ne formira.|El objeto está en el foco: los rayos salientes son paralelos y no se forma imagen.|L'objet est au foyer : les rayons sortants sont parallèles et aucune image ne se forme.|Der Gegenstand liegt im Brennpunkt: die austretenden Strahlen sind parallel und es entsteht kein Bild.
+Magnification m|Uvećanje m|Aumento m|Grandissement m|Abbildungsmaßstab m
+Image height h'|Visina lika h'|Altura de la imagen h'|Hauteur de l'image h'|Bildhöhe h'
+real|realan|real|réelle|reell
+virtual|imaginaran|virtual|virtuelle|virtuell
+inverted|obrnut|invertida|renversée|umgekehrt
+upright|uspravan|derecha|droite|aufrecht
+magnified|uvećan|aumentada|agrandie|vergrößert
+reduced|umanjen|reducida|réduite|verkleinert
+same size|iste veličine|del mismo tamaño|de même taille|gleich groß
+Image|Lik|Imagen|Image|Bild
+Optical power|Optička jačina|Potencia óptica|Vergence|Brechkraft
+Radius of curvature R = 2f|Poluprečnik krivine R = 2f|Radio de curvatura R = 2f|Rayon de courbure R = 2f|Krümmungsradius R = 2f
+Sign convention: f > 0 for concave mirrors and converging lenses. Rays are drawn in the paraxial approximation (thin lens, small angles).|Konvencija znakova: f > 0 za konkavna ogledala i sabirna sočiva. Zraci su nacrtani u paraksijalnoj aproksimaciji (tanko sočivo, mali uglovi).|Convención de signos: f > 0 para espejos cóncavos y lentes convergentes. Los rayos se dibujan en la aproximación paraxial (lente delgada, ángulos pequeños).|Convention de signes : f > 0 pour les miroirs concaves et les lentilles convergentes. Les rayons sont tracés dans l'approximation paraxiale (lentille mince, petits angles).|Vorzeichenkonvention: f > 0 für Hohlspiegel und Sammellinsen. Die Strahlen sind in paraxialer Näherung gezeichnet (dünne Linse, kleine Winkel).
+Refraction angle|Ugao prelamanja|Ángulo de refracción|Angle de réfraction|Brechungswinkel
+none (total reflection)|nema (totalna refleksija)|ninguno (reflexión total)|aucun (réflexion totale)|keiner (Totalreflexion)
+Critical angle|Granični ugao|Ángulo crítico|Angle critique|Grenzwinkel
+none (light enters a denser medium)|nema (svetlost ulazi u gušću sredinu)|ninguno (la luz entra en un medio más denso)|aucun (la lumière entre dans un milieu plus dense)|keiner (Licht tritt in ein dichteres Medium ein)
+Speed in medium 1|Brzina u sredini 1|Velocidad en el medio 1|Vitesse dans le milieu 1|Geschwindigkeit in Medium 1
+Speed in medium 2|Brzina u sredini 2|Velocidad en el medio 2|Vitesse dans le milieu 2|Geschwindigkeit in Medium 2
+Reflected (Fresnel)|Odbijeno (Frenel)|Reflejado (Fresnel)|Réfléchi (Fresnel)|Reflektiert (Fresnel)
+Transmitted|Propušteno|Transmitido|Transmis|Durchgelassen
+The thin reflected ray is the part of the light that bounces off the surface; its brightness follows the Fresnel equations for unpolarised light.|Tanki odbijeni zrak je deo svetlosti koji se odbija od površine; njegova jačina sledi Frenelove jednačine za nepolarizovanu svetlost.|El rayo reflejado delgado es la parte de la luz que rebota en la superficie; su brillo sigue las ecuaciones de Fresnel para luz no polarizada.|Le rayon réfléchi fin est la part de la lumière qui rebondit sur la surface ; son intensité suit les équations de Fresnel pour la lumière non polarisée.|Der dünne reflektierte Strahl ist der Lichtanteil, der an der Oberfläche zurückgeworfen wird; seine Helligkeit folgt den Fresnel-Gleichungen für unpolarisiertes Licht.
+Blue light is slowed more than red (dispersion, Cauchy model n = n0 + B/lambda^2), so white light fans out into a spectrum.|Plava svetlost se usporava više od crvene (disperzija, Košijev model n = n0 + B/lambda^2), pa se bela svetlost raščlanjuje u spektar.|La luz azul se frena más que la roja (dispersión, modelo de Cauchy n = n0 + B/lambda^2), así que la luz blanca se abre en un espectro.|La lumière bleue est plus ralentie que la rouge (dispersion, modèle de Cauchy n = n0 + B/lambda^2) ; la lumière blanche s'étale donc en spectre.|Blaues Licht wird stärker verlangsamt als rotes (Dispersion, Cauchy-Modell n = n0 + B/lambda^2), deshalb wird weißes Licht zu einem Spektrum aufgefächert.
+Drag the object tip with the mouse. Wheel = zoom, right/middle drag = pan.|Vuci vrh predmeta mišem. Točkić = zumiranje, desno/srednje dugme = pomeranje.|Arrastra la punta del objeto con el ratón. Rueda = zoom, arrastre con botón derecho/central = desplazar.|Faites glisser la pointe de l'objet à la souris. Molette = zoom, glisser clic droit/milieu = déplacer.|Ziehe die Spitze des Gegenstands mit der Maus. Mausrad = Zoom, Ziehen mit rechter/mittlerer Taste = Verschieben.
+Wave interference|Interferencija talasa|Interferencia de ondas|Interférence d'ondes|Wellen-Interferenz
+Doppler and sonic boom|Doplerov efekat i zvučni prasak|Doppler y estampido sónico|Doppler et bang supersonique|Doppler-Effekt und Überschallknall
+Standing waves|Stojeći talasi|Ondas estacionarias|Ondes stationnaires|Stehende Wellen
+Beats and decibels|Udari i decibeli|Pulsaciones y decibelios|Battements et décibels|Schwebungen und Dezibel
+SUPERSONIC: shock wave (sonic boom)|NADZVUČNO: udarni talas (zvučni prasak)|SUPERSÓNICO: onda de choque (estampido sónico)|SUPERSONIQUE : onde de choc (bang supersonique)|ÜBERSCHALL: Stoßwelle (Überschallknall)
+Sound barrier: the wavefronts pile up in front of the source|Zvučni zid: talasni frontovi se nagomilavaju ispred izvora|Barrera del sonido: los frentes de onda se acumulan delante de la fuente|Mur du son : les fronts d'onde s'accumulent devant la source|Schallmauer: die Wellenfronten stauen sich vor der Quelle
+Observer ahead|Posmatrač ispred|Observador delante|Observateur devant|Beobachter vorne
+Observer behind|Posmatrač iza|Observador detrás|Observateur derrière|Beobachter hinten
+no steady tone (shock)|nema stalnog tona (udar)|sin tono estable (choque)|pas de ton stable (choc)|kein stabiler Ton (Stoß)
+Animation: one tick of the clock = one period of the source.|Animacija: jedan otkucaj sata = jedan period izvora.|Animación: un tic del reloj = un período de la fuente.|Animation : un tic d'horloge = une période de la source.|Animation: ein Tick der Uhr = eine Periode der Quelle.
+Displacement of the air layers (orange): nodes have no motion, antinodes move most; pressure behaves the opposite way.|Pomeranje slojeva vazduha (narandžasto): čvorovi miruju, trbusi se najviše pomeraju; pritisak se ponaša obrnuto.|Desplazamiento de las capas de aire (naranja): los nodos no se mueven, los vientres se mueven más; la presión se comporta al revés.|Déplacement des couches d'air (orange) : les nœuds ne bougent pas, les ventres bougent le plus ; la pression se comporte à l'inverse.|Auslenkung der Luftschichten (orange): Knoten bewegen sich nicht, Bäuche am stärksten; der Druck verhält sich umgekehrt.
+Red dots: nodes. Animation frequency is scaled so that you can see it.|Crvene tačke: čvorovi. Frekvencija animacije je smanjena da bi se videla.|Puntos rojos: nodos. La frecuencia de la animación está reducida para que se vea.|Points rouges : nœuds. La fréquence de l'animation est réduite pour qu'on la voie.|Rote Punkte: Knoten. Die Animationsfrequenz ist herabgesetzt, damit man sie sieht.
+Sum of the two tones|Zbir dva tona|Suma de los dos tonos|Somme des deux sons|Summe der beiden Töne
+Threshold of hearing|Prag čujnosti|Umbral de audición|Seuil d'audition|Hörschwelle
+Whisper|Šapat|Susurro|Chuchotement|Flüstern
+Conversation|Razgovor|Conversación|Conversation|Unterhaltung
+Heavy traffic (risk after hours)|Gust saobraćaj (rizik posle nekoliko sati)|Tráfico intenso (riesgo tras horas)|Circulation dense (risque après des heures)|Starker Verkehr (Risiko nach Stunden)
+Rock concert|Rok koncert|Concierto de rock|Concert de rock|Rockkonzert
+Pain threshold|Prag bola|Umbral del dolor|Seuil de la douleur|Schmerzgrenze
+Jet engine at 30 m|Mlazni motor na 30 m|Motor a reacción a 30 m|Réacteur à 30 m|Düsentriebwerk in 30 m
+Decibel scale|Skala decibela|Escala de decibelios|Échelle des décibels|Dezibel-Skala
+Acoustics Lab|Laboratorija za akustiku|Laboratorio de acústica|Laboratoire d'acoustique|Akustik-Labor
+Sound is a pressure wave in a medium; its speed depends on the temperature of the air.|Zvuk je talas pritiska u sredini; njegova brzina zavisi od temperature vazduha.|El sonido es una onda de presión en un medio; su velocidad depende de la temperatura del aire.|Le son est une onde de pression dans un milieu ; sa vitesse dépend de la température de l'air.|Schall ist eine Druckwelle in einem Medium; seine Geschwindigkeit hängt von der Lufttemperatur ab.
+Air temperature (deg C)|Temperatura vazduha (°C)|Temperatura del aire (°C)|Température de l'air (°C)|Lufttemperatur (°C)
+Speed of sound|Brzina zvuka|Velocidad del sonido|Vitesse du son|Schallgeschwindigkeit
+Animate|Animiraj|Animar|Animer|Animieren
+Frequency of S1 (Hz)|Frekvencija izvora S1 (Hz)|Frecuencia de S1 (Hz)|Fréquence de S1 (Hz)|Frequenz von S1 (Hz)
+Frequency of S2 (Hz)|Frekvencija izvora S2 (Hz)|Frecuencia de S2 (Hz)|Fréquence de S2 (Hz)|Frequenz von S2 (Hz)
+Same frequency|Ista frekvencija|Misma frecuencia|Même fréquence|Gleiche Frequenz
+Slow motion factor (1/N)|Faktor usporenja (1/N)|Factor de cámara lenta (1/N)|Facteur de ralenti (1/N)|Zeitlupenfaktor (1/N)
+Show time-averaged intensity (needs equal frequencies)|Prikaži vremenski usrednjen intenzitet (potrebne iste frekvencije)|Mostrar la intensidad promedio en el tiempo (requiere frecuencias iguales)|Afficher l'intensité moyenne dans le temps (fréquences égales requises)|Zeitlich gemittelte Intensität zeigen (gleiche Frequenzen nötig)
+Wavelength of S1|Talasna dužina izvora S1|Longitud de onda de S1|Longueur d'onde de S1|Wellenlänge von S1
+Wavelength of S2|Talasna dužina izvora S2|Longitud de onda de S2|Longueur d'onde de S2|Wellenlänge von S2
+Probe: path difference|Sonda: razlika puteva|Sonda: diferencia de camino|Sonde : différence de marche|Sonde: Gangunterschied
+Probe: result|Sonda: rezultat|Sonda: resultado|Sonde : résultat|Sonde: Ergebnis
+loud (constructive)|glasno (konstruktivno)|fuerte (constructiva)|fort (constructive)|laut (konstruktiv)
+quiet (destructive)|tiho (destruktivno)|débil (destructiva)|faible (destructive)|leise (destruktiv)
+in between|između|intermedio|intermédiaire|dazwischen
+Click on the field to place a probe. Drag S1 and S2. Constructive interference where the path difference is a whole number of wavelengths, destructive at half-integers. (This is a flat 2D model: the amplitude falls as 1/sqrt(r).)|Klikni na polje da postaviš sondu. Vuci S1 i S2. Konstruktivna interferencija je tamo gde je razlika puteva ceo broj talasnih dužina, a destruktivna na polovinama. (Ovo je ravanski 2D model: amplituda opada kao 1/sqrt(r).)|Haz clic en el campo para colocar una sonda. Arrastra S1 y S2. Interferencia constructiva donde la diferencia de camino es un número entero de longitudes de onda, destructiva en los semienteros. (Modelo plano 2D: la amplitud cae como 1/sqrt(r).)|Cliquez sur le champ pour placer une sonde. Faites glisser S1 et S2. Interférence constructive là où la différence de marche vaut un nombre entier de longueurs d'onde, destructive aux demi-entiers. (Modèle plan 2D : l'amplitude décroît en 1/sqrt(r).)|Klicke ins Feld, um eine Sonde zu setzen. Ziehe S1 und S2. Konstruktive Interferenz, wo der Gangunterschied ein ganzes Vielfaches der Wellenlänge ist, destruktive bei halben Vielfachen. (Ebenes 2D-Modell: die Amplitude nimmt wie 1/sqrt(r) ab.)
+Source frequency (Hz)|Frekvencija izvora (Hz)|Frecuencia de la fuente (Hz)|Fréquence de la source (Hz)|Quellfrequenz (Hz)
+Source speed (m/s)|Brzina izvora (m/s)|Velocidad de la fuente (m/s)|Vitesse de la source (m/s)|Quellgeschwindigkeit (m/s)
+Mach 1|Mah 1|Mach 1|Mach 1|Mach 1
+Mach 2|Mah 2|Mach 2|Mach 2|Mach 2
+Car 30 m/s|Auto 30 m/s|Coche 30 m/s|Voiture 30 m/s|Auto 30 m/s
+Mach number|Mahov broj|Número de Mach|Nombre de Mach|Mach-Zahl
+Pitch ahead of the source|Visina tona ispred izvora|Tono delante de la fuente|Hauteur du son devant la source|Tonhöhe vor der Quelle
+Pitch behind the source|Visina tona iza izvora|Tono detrás de la fuente|Hauteur du son derrière la source|Tonhöhe hinter der Quelle
+Mach cone half angle|Poluugao Mahovog konusa|Semiángulo del cono de Mach|Demi-angle du cône de Mach|Halber Öffnungswinkel des Mach-Kegels
+Faster than sound the source outruns its own waves: they pile up on a cone (the shock wave) that we hear as a sonic boom. sin(theta) = c / v.|Brži od zvuka, izvor prestiže sopstvene talase: oni se nagomilavaju na konusu (udarni talas) koji čujemo kao zvučni prasak. sin(theta) = c / v.|Más rápido que el sonido, la fuente adelanta a sus propias ondas: se acumulan en un cono (la onda de choque) que oímos como estampido sónico. sin(theta) = c / v.|Plus vite que le son, la source dépasse ses propres ondes : elles s'accumulent sur un cône (l'onde de choc) que nous entendons comme un bang supersonique. sin(theta) = c / v.|Schneller als der Schall überholt die Quelle ihre eigenen Wellen: Sie stauen sich auf einem Kegel (der Stoßwelle), den wir als Überschallknall hören. sin(theta) = c / v.
+String|Žica|Cuerda|Corde|Saite
+Open pipe|Otvorena cev|Tubo abierto|Tuyau ouvert|Offene Pfeife
+Closed pipe|Zatvorena cev|Tubo cerrado|Tuyau fermé|Gedackte Pfeife
+Length L (m)|Dužina L (m)|Longitud L (m)|Longueur L (m)|Länge L (m)
+Tension T (N)|Zatezanje T (N)|Tensión T (N)|Tension T (N)|Spannkraft T (N)
+Mass per length (kg/m)|Masa po dužini (kg/m)|Masa por longitud (kg/m)|Masse linéique (kg/m)|Masse pro Länge (kg/m)
+Harmonic (odd: 1, 3, 5 ...)|Harmonik (neparni: 1, 3, 5 ...)|Armónico (impares: 1, 3, 5 ...)|Harmonique (impairs : 1, 3, 5 ...)|Oberton (ungerade: 1, 3, 5 ...)
+Harmonic number n|Redni broj harmonika n|Número de armónico n|Rang de l'harmonique n|Ordnungszahl n
+Fundamental frequency|Osnovna frekvencija|Frecuencia fundamental|Fréquence fondamentale|Grundfrequenz
+Selected harmonic|Izabrani harmonik|Armónico seleccionado|Harmonique choisi|Gewählte Oberschwingung
+Wave speed on the string|Brzina talasa na žici|Velocidad de la onda en la cuerda|Vitesse de l'onde sur la corde|Wellengeschwindigkeit auf der Saite
+Play this note|Odsviraj ovaj ton|Reproducir esta nota|Jouer cette note|Diesen Ton abspielen
+Stop|Zaustavi|Detener|Arrêter|Stopp
+Frequency f1 (Hz)|Frekvencija f1 (Hz)|Frecuencia f1 (Hz)|Fréquence f1 (Hz)|Frequenz f1 (Hz)
+Frequency f2 (Hz)|Frekvencija f2 (Hz)|Frecuencia f2 (Hz)|Fréquence f2 (Hz)|Frequenz f2 (Hz)
+Amplitude of tone 2|Amplituda tona 2|Amplitud del tono 2|Amplitude du son 2|Amplitude von Ton 2
+Time window (s)|Vremenski prozor (s)|Ventana de tiempo (s)|Fenêtre de temps (s)|Zeitfenster (s)
+Play tone 1|Odsviraj ton 1|Reproducir tono 1|Jouer le son 1|Ton 1 abspielen
+Play tone 2|Odsviraj ton 2|Reproducir tono 2|Jouer le son 2|Ton 2 abspielen
+Play both (beats)|Odsviraj oba (udari)|Reproducir ambos (pulsaciones)|Jouer les deux (battements)|Beide abspielen (Schwebung)
+Sound level|Nivo zvuka|Nivel de sonido|Niveau sonore|Schallpegel
+Acoustic power of one source (W)|Akustička snaga jednog izvora (W)|Potencia acústica de una fuente (W)|Puissance acoustique d'une source (W)|Schallleistung einer Quelle (W)
+Distance (m)|Rastojanje (m)|Distancia (m)|Distance (m)|Entfernung (m)
+Number of identical sources|Broj istih izvora|Número de fuentes idénticas|Nombre de sources identiques|Anzahl gleicher Quellen
+Intensity at the listener|Intenzitet kod slušaoca|Intensidad en el oyente|Intensité chez l'auditeur|Intensität am Hörer
+Level of one source|Nivo jednog izvora|Nivel de una fuente|Niveau d'une source|Pegel einer Quelle
+Level of all sources|Nivo svih izvora|Nivel de todas las fuentes|Niveau de toutes les sources|Pegel aller Quellen
+Beat frequency|Frekvencija udara|Frecuencia de pulsación|Fréquence de battement|Schwebungsfrequenz
+Doubling the distance lowers the level by about 6 dB; doubling the number of sources raises it by 3 dB.|Udvostručenje rastojanja smanjuje nivo za oko 6 dB; udvostručenje broja izvora povećava ga za 3 dB.|Duplicar la distancia reduce el nivel unos 6 dB; duplicar el número de fuentes lo aumenta 3 dB.|Doubler la distance baisse le niveau d'environ 6 dB ; doubler le nombre de sources l'augmente de 3 dB.|Verdoppelt man die Entfernung, sinkt der Pegel um etwa 6 dB; verdoppelt man die Zahl der Quellen, steigt er um 3 dB.
