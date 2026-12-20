@@ -1,6 +1,10 @@
 # Sava's Physics Simulator  —  version 1.0
 
-Offline physics and maths lab for Windows 11 (C++17, OpenGL, no internet, no extra DLLs). One program, ten areas:
+**An offline physics, electronics and maths lab for your desktop.** Build experiments with rigid bodies, circuits, light rays, orbits, reactors, sound waves and quantum wave packets, then watch them run in real time. Everything is computed from the actual equations, runs entirely on your computer, needs no internet and no account, and is free software (GPLv3). For Windows and Linux. Written in C++17 with Dear ImGui, GLFW and Box2D.
+
+Website: [savastudios.com](https://savastudios.com)  ·  Program page and downloads: [sps.savastudios.com](https://sps.savastudios.com)
+
+One program, many labs:
 
 | Area | What it does |
 |---|---|
@@ -20,7 +24,9 @@ Offline physics and maths lab for Windows 11 (C++17, OpenGL, no internet, no ext
 Languages: English (default), Serbian, Spanish, French, German, Chinese (Simplified). All texts are in `assets/lang/lang.txt` (embedded in the exe); a `lang.txt` next to the exe overrides it.
 
 ## Install / run
-Run `SavasPhysicsSimulator-Setup.exe` (per-user install, no admin rights; pick the language, optional desktop shortcut; `.sps` files open with a double-click), or just run `SavasPhysicsSimulator.exe` from the zip.
+**Linux:** Debian/Ubuntu/Mint: `sudo apt install ./savas-physics-simulator_1.0_amd64.deb`. Any other distribution: extract `savas-physics-simulator-linux.tar.gz` and run `./install.sh` (no root needed). Both are on the Releases page.
+
+**Windows:** run `SavasPhysicsSimulator-Setup.exe` (per-user install, no admin rights; pick the language, optional desktop shortcut; `.sps` files open with a double-click), or just run `SavasPhysicsSimulator.exe` from the zip.
 Windows SmartScreen will warn about an *unknown publisher* because the installer and exe are not code-signed ("More info" → "Run anyway").
 
 The window is borderless (like a game). Windowed mode: Settings. Alt+F4 asks Exit / Save / Don't save / Cancel.
