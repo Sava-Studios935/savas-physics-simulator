@@ -9,6 +9,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <initializer_list>
+#include <set>
 #include <sstream>
 #include <vector>
 #include <functional>
@@ -223,9 +224,28 @@ bool projectDirty() { return g_labDirty || sandboxDirty(); }
 std::string projectText(int screen) {
     std::string o = "SPS-PROJECT 1\nscreen " + std::to_string(screen) + "\nused " + usedLabsEncode() + "\n";
     auto sec = [&](const char* kind, const std::string& body) { o += "@@ " + std::string(kind) + " " + std::to_string(body.size()) + "\n" + body + "\n"; };
-    sec("sandbox", sandboxSnapshot());
-    for (auto& k : labKinds()) sec(k.kind, k.snapshot());
+    // only tabs that are open are stored: closing a tab (after the warning) removes that lab from the project
+    if (usedLabsOpen((int)Screen::Sandbox)) sec("sandbox", sandboxSnapshot());
+    for (auto& k : labKinds()) if (usedLabsOpen(k.screen)) sec(k.kind, k.snapshot());
     return o;
+}
+
+// ---- pristine state of every lab, for resets
+static std::map<std::string, std::string> g_pristine;
+static bool g_pristineDone = false;
+void labCapturePristine() {
+    if (g_pristineDone) return;
+    g_pristineDone = true;
+    for (auto& k : labKinds()) g_pristine[k.kind] = k.snapshot();
+}
+void labResetScreen(int screen) {
+    if (screen == (int)Screen::Sandbox) { sandboxNew(0); return; }
+    for (auto& k : labKinds()) if (k.screen == screen) { auto it = g_pristine.find(k.kind); if (it != g_pristine.end()) k.restore(it->second); }
+}
+bool labIsPristine(int screen) {
+    if (screen == (int)Screen::Sandbox) return !sandboxDirty();
+    for (auto& k : labKinds()) if (k.screen == screen) { auto it = g_pristine.find(k.kind); return it != g_pristine.end() && it->second == k.snapshot(); }
+    return true;
 }
 
 // returns the number of sections that failed to load (-1: not a project)
@@ -237,6 +257,7 @@ static int projectApply(const std::string& text, int& screen, bool dryRun = fals
     int bad = 0;
     screen = 0;
     bool sawUsed = false;
+    std::set<std::string> seen;   // sections present in the file
     while (pos < text.size()) {
         size_t nl = text.find('\n', pos);
         if (nl == std::string::npos) break;
@@ -253,13 +274,51 @@ static int projectApply(const std::string& text, int& screen, bool dryRun = fals
         std::string body = text.substr(pos, len);
         pos += len + 1;
         if (dryRun) continue;
+        seen.insert(kind);
         if (kind == "sandbox") { if (!sandboxLoadText(body, g_projPath)) bad++; continue; }
         bool found = false;
         for (auto& k : labKinds()) if (kind == k.kind) { found = true; if (!k.restore(body)) bad++; }
         (void)found;   // unknown sections (written by a newer version) are ignored
     }
     if (!dryRun && !sawUsed) usedLabsSetAll();   // older project file: show every lab, nothing hidden
+    if (!dryRun) {
+        // labs this project does not contain must not keep the previous project's content
+        if (!seen.count("sandbox")) sandboxNew(0);
+        for (auto& k : labKinds()) if (!seen.count(k.kind)) labResetScreen(k.screen);
+    }
     return bad;
+}
+
+std::string projectRecoveryText(int screen, const std::string& path) {
+    return "# path=" + path + "\n# screen=" + std::to_string(screen) + "\n" + projectText(screen);
+}
+bool projectRecover(const std::string& file, int& screen, std::string& path) {
+    std::string t;
+    if (!plat::readFile(file, t)) return false;
+    path.clear();
+    screen = (int)Screen::Sandbox;
+    // header lines "# key=value"
+    while (t.compare(0, 2, "# ") == 0) {
+        size_t nl = t.find('\n');
+        if (nl == std::string::npos) break;
+        std::string ln = t.substr(2, nl - 2);
+        if (ln.compare(0, 5, "path=") == 0) path = ln.substr(5);
+        else if (ln.compare(0, 7, "screen=") == 0) screen = std::atoi(ln.c_str() + 7);
+        t.erase(0, nl + 1);
+    }
+    std::string keep = g_projPath;
+    g_projPath = path;
+    if (t.compare(0, 12, "SPS-PROJECT ") == 0) {
+        int sc = 0;
+        int bad = projectApply(t, sc);
+        if (bad < 0) { g_projPath = keep; return false; }
+        if (screen < 0 || screen > 11) screen = sc;
+    } else {   // recovery file written by an older version: sandbox scene only
+        usedLabsClear();
+        if (!sandboxRestore(t, path)) { g_projPath = keep; return false; }
+    }
+    g_labDirty = true;   // recovered work is unsaved work
+    return true;
 }
 
 static bool writeProject(const std::string& path, int screen) {

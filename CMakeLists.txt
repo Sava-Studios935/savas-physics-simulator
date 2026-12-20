@@ -28,6 +28,8 @@ add_library(imgui STATIC ${IMGUI}/imgui.cpp ${IMGUI}/imgui_draw.cpp ${IMGUI}/img
   ${IMGUI}/imgui_widgets.cpp ${IMGUI}/backends/imgui_impl_glfw.cpp ${IMGUI}/backends/imgui_impl_opengl2.cpp)
 target_include_directories(imgui PUBLIC ${IMGUI} ${IMGUI}/backends)
 target_link_libraries(imgui PUBLIC glfw)
+# 32-bit draw indices: the default 16-bit ones wrap around at 65k vertices per draw list, which shows up as giant garbage triangles in dense scenes
+target_compile_definitions(imgui PUBLIC "ImDrawIdx=unsigned int")
 
 # ---- math core (CAS + step-by-step solver)
 file(GLOB CORE_SRC src/core/*.cpp)

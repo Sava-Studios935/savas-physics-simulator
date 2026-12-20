@@ -122,7 +122,20 @@ std::vector<std::string> commandLineFiles() {
 }
 #else
 void setWindowIcon(GLFWwindow*) {}
-std::vector<std::string> commandLineFiles() { return {}; }
+std::vector<std::string> commandLineFiles() {
+    std::vector<std::string> out;
+    std::ifstream in("/proc/self/cmdline", std::ios::binary);
+    std::string all((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    size_t pos = 0;
+    int idx = 0;
+    while (pos < all.size()) {
+        size_t e = all.find('\0', pos);
+        if (e == std::string::npos) e = all.size();
+        if (idx++ > 0 && e > pos && all[pos] != '-') out.push_back(all.substr(pos, e - pos));
+        pos = e + 1;
+    }
+    return out;
+}
 #endif
 
 bool listDir(const std::string& dir, std::vector<DirEntry>& out) {

@@ -53,6 +53,14 @@ void projectForgetPath();
 // Opens a .sps (project or single-lab file). Returns -1 if `text` is neither, otherwise the screen to go to (or -2 when it failed to load).
 int labOpenText(const std::string& path, const std::string& text);
 void labToast(const std::string& s);
+// Lab reset (used when a tab is closed, and for labs a project file does not contain): every lab/sandbox is put
+// back to the state it had when the app started. labCapturePristine() must run once, before the user touches anything.
+void labCapturePristine();
+void labResetScreen(int screen);                    // Screen as int; Sandbox = a blank scene
+bool labIsPristine(int screen);                     // nothing worth saving in that lab/sandbox
+// Emergency save: the autosave file holds the whole project (every open tab), not just the sandbox.
+std::string projectRecoveryText(int screen, const std::string& path);   // header + project text
+bool projectRecover(const std::string& file, int& screen, std::string& path);  // false if it can't be read
 void labSelfTest();
 void labToastDraw();                                // call once per frame
 

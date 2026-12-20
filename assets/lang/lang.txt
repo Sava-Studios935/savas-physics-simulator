@@ -26298,3 +26298,35 @@ es = Generador Marx
 fr = Générateur de Marx
 de = Marx-Generator
 zh = 马克思发生器
+
+[tab.close.title]
+en = Close {0}?
+sr = Zatvoriti {0}?
+es = ¿Cerrar {0}?
+fr = Fermer {0} ?
+de = {0} schließen?
+zh = 关闭{0}？
+
+[tab.close.text]
+en = This lab will be removed from the project, and what you built in it will not be saved in the .sps file. Save first if you want to keep it.
+sr = Ova laboratorija će biti uklonjena iz projekta, a ono što si u njoj napravio neće biti sačuvano u .sps fajlu. Prvo sačuvaj ako želiš da ga zadržiš.
+es = Este laboratorio se quitará del proyecto y lo que hiciste en él no se guardará en el archivo .sps. Guarda antes si quieres conservarlo.
+fr = Ce labo sera retiré du projet et ce que vous y avez fait ne sera pas enregistré dans le fichier .sps. Enregistrez d'abord pour le conserver.
+de = Dieses Labor wird aus dem Projekt entfernt und was du darin gebaut hast, wird nicht in der .sps-Datei gespeichert. Speichere vorher, wenn du es behalten willst.
+zh = 此实验室将从项目中移除，其中的内容不会保存到 .sps 文件。如需保留，请先保存。
+
+[tab.close.yes]
+en = Close tab
+sr = Zatvori tab
+es = Cerrar pestaña
+fr = Fermer l'onglet
+de = Tab schließen
+zh = 关闭标签页
+
+[help.tabs]
+en = Tabs: drag a tab left or right to reorder it. The x on a tab (or Ctrl+W) closes it, after asking if it holds work; a closed lab is not stored in the .sps file. Every few seconds the whole project, all open tabs, is also saved for crash recovery.
+sr = Tabovi: prevuci tab levo ili desno da promeniš redosled. X na tabu (ili Ctrl+W) ga zatvara, uz pitanje ako ima rada; zatvorena laboratorija se ne čuva u .sps fajlu. Na nekoliko sekundi se ceo projekat, svi otvoreni tabovi, čuva i za oporavak posle pada.
+es = Pestañas: arrastra una pestaña a izquierda o derecha para reordenarla. La x de una pestaña (o Ctrl+W) la cierra, preguntando si tiene trabajo; un laboratorio cerrado no se guarda en el archivo .sps. Cada pocos segundos todo el proyecto, con todas las pestañas abiertas, se guarda también para recuperarlo tras un fallo.
+fr = Onglets : faites glisser un onglet à gauche ou à droite pour le réorganiser. Le x d'un onglet (ou Ctrl+W) le ferme, avec une question s'il contient du travail ; un labo fermé n'est pas enregistré dans le fichier .sps. Toutes les quelques secondes, tout le projet, onglets ouverts compris, est aussi sauvegardé pour la récupération après un plantage.
+de = Tabs: Ziehe einen Tab nach links oder rechts, um die Reihenfolge zu ändern. Das x am Tab (oder Strg+W) schließt ihn, mit Rückfrage wenn Arbeit darin steckt; ein geschlossenes Labor wird nicht in der .sps-Datei gespeichert. Alle paar Sekunden wird außerdem das ganze Projekt mit allen offenen Tabs für die Absturzwiederherstellung gesichert.
+zh = 标签页：左右拖动标签页可调整顺序。点击标签页上的 x（或 Ctrl+W）会关闭它，如有内容会先询问；已关闭的实验室不会保存到 .sps 文件。每隔几秒，整个项目（所有打开的标签页）也会自动保存，用于崩溃恢复。

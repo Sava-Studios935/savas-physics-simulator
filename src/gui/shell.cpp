@@ -11,6 +11,8 @@
 #include "phys/sim.h"
 #include <GLFW/glfw3.h>
 #include <algorithm>
+#include <chrono>
+#include <map>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
@@ -104,7 +106,7 @@ void shellRequestClose() {
     else g_quit = true;
 }
 
-static std::string recoveryFile() { return plat::appDataDir() + "\\recovery.sps"; }
+static std::string recoveryFile() { return plat::appDataDir() + "/recovery.sps"; }
 
 static void clearRecovery() { plat::removeFile(recoveryFile()); }
 
@@ -188,7 +190,9 @@ unsigned toolColorRgb(Screen s) { for (auto& t : kTools) if (t.s == s) return t.
 // hides it - the lab keeps its data and it is still saved in the .sps file. Opening an older .sps with
 // no recorded list falls back to showing everything (see usedLabsSetAll()).
 static std::vector<int> g_usedLabs{(int)Screen::Sandbox};
+bool usedLabsOpen(int v);
 static bool tabIsOpen(int v) { return std::find(g_usedLabs.begin(), g_usedLabs.end(), v) != g_usedLabs.end(); }
+bool usedLabsOpen(int v) { return tabIsOpen(v); }
 void usedLabsClear() { g_usedLabs.clear(); g_usedLabs.push_back((int)Screen::Sandbox); }
 void usedLabsSetAll() { g_usedLabs.clear(); for (auto& t : kTools) g_usedLabs.push_back((int)t.s); }
 void usedLabsMark(Screen s) { if (s >= Screen::Sandbox && s < Screen::Help && !tabIsOpen((int)s)) g_usedLabs.push_back((int)s); }
@@ -442,6 +446,60 @@ static void fileMenuPopup(ImVec2 anchorMin, ImVec2 anchorMax) {
     ImGui::PopStyleVar(3);
 }
 
+// ---------------------------------------------------------------- closing a tab
+// Closing a tab removes that lab from the project: it is no longer written to the .sps file. So a tab with
+// content asks first ("Close tab" dialog); an untouched one just closes.
+static int g_pendingClose = -1;
+static bool g_openCloseDlg = false;
+static void doCloseTab(int v) {
+    auto it = std::find(g_usedLabs.begin(), g_usedLabs.end(), v);
+    if (it == g_usedLabs.end()) return;
+    int idx = (int)(it - g_usedLabs.begin());
+    g_usedLabs.erase(it);
+    labResetScreen(v);   // the lab goes back to a blank state; nothing of it stays hidden in memory
+    projectTouched();
+    if ((int)g_screen == v) {
+        // leave the closed tab: go to its right-hand neighbour, else the left one, else Home
+        if (g_usedLabs.empty()) g_screen = Screen::Home;
+        else g_screen = (Screen)g_usedLabs[std::min(idx, (int)g_usedLabs.size() - 1)];
+    }
+}
+static void requestCloseTab(int v) {
+    if (!tabIsOpen(v)) return;
+    if (labIsPristine(v)) { doCloseTab(v); return; }
+    g_pendingClose = v;
+    g_openCloseDlg = true;
+}
+void shellCloseCurrentTab() { if (g_screen != Screen::Home && g_screen != Screen::Help) requestCloseTab((int)g_screen); }
+static void closeTabDialog() {
+    float sc = dpiScale;
+    if (g_openCloseDlg) { ImGui::OpenPopup("##closetab"); g_openCloseDlg = false; }
+    ImVec2 c = ImGui::GetMainViewport()->GetCenter();
+    ImGui::SetNextWindowPos(c, ImGuiCond_Appearing, ImVec2(0.5f, 0.5f));
+    ImGui::SetNextWindowSize(ImVec2(470 * sc, 0));
+    if (ImGui::BeginPopupModal("##closetab", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_AlwaysAutoResize)) {
+        const char* nm = "";
+        for (auto& t : kTools) if ((int)t.s == g_pendingClose) nm = TR(t.key);
+        ImGui::PushFont(fonts.big);
+        ImGui::TextUnformatted(lang::Tf("tab.close.title", {nm}).c_str());
+        ImGui::PopFont();
+        ImGui::Dummy(ImVec2(1, 6 * sc));
+        ImGui::PushTextWrapPos(ImGui::GetCursorPosX() + 440 * sc);
+        ImGui::TextUnformatted(TR("tab.close.text"));
+        ImGui::PopTextWrapPos();
+        ImGui::Dummy(ImVec2(1, 12 * sc));
+        float w = ImGui::GetContentRegionAvail().x, bh = 38 * sc;
+        ImGui::PushStyleColor(ImGuiCol_Button, IM_COL32(215, 55, 50, 255));
+        ImGui::PushStyleColor(ImGuiCol_ButtonHovered, IM_COL32(235, 80, 72, 255));
+        ImGui::PushStyleColor(ImGuiCol_Text, IM_COL32(255, 255, 255, 255));
+        if (ImGui::Button(TR("tab.close.yes"), ImVec2((w - 10 * sc) * 0.5f, bh))) { doCloseTab(g_pendingClose); g_pendingClose = -1; ImGui::CloseCurrentPopup(); }
+        ImGui::PopStyleColor(3);
+        ImGui::SameLine(0, 10 * sc);
+        if (ImGui::Button(TR("exit.cancel"), ImVec2(-FLT_MIN, bh)) || ImGui::IsKeyPressed(ImGuiKey_Escape)) { g_pendingClose = -1; ImGui::CloseCurrentPopup(); }
+        ImGui::EndPopup();
+    }
+}
+
 // ---------------------------------------------------------------- top bar
 static void topBar(GLFWwindow* w) {
     float s = dpiScale;
@@ -494,56 +552,86 @@ static void topBar(GLFWwindow* w) {
     for (int v : g_usedLabs) if (auto* t = toolOf(v)) need += ph * 0.5f + 44 * s + fonts.bold->CalcTextSizeA(fonts.bold->FontSize, FLT_MAX, 0, TR(t->key)).x + 22 * s;
     float used = ImGui::GetCursorScreenPos().x - p0.x;
     bool labels = used + need + 260 * s < totalW;
+
+    // ---- tabs: slide like browser tabs. The dragged tab follows the cursor, the others glide into their slots.
     static int dragTab = -1;                       // tool id being dragged, -1 = none
-    static std::vector<std::pair<int, float>> lastCenters;   // tab id + centre x from the previous frame
+    static float grabDx = 0;                       // cursor offset inside the dragged tab
+    static std::map<int, float> slideX;            // displayed left edge of each tab
     int closeTab = -1;
-    std::vector<std::pair<int, float>> centers;
-    for (int v : std::vector<int>(g_usedLabs)) {
+    float dtT = std::min(0.05f, ImGui::GetIO().DeltaTime);
+    ImVec2 strip = ImGui::GetCursorScreenPos();
+    float gapT = 2 * s;
+    // widths exactly as pill() computes them
+    auto tabW = [&](const ToolInfo* t, bool showLabel) {
+        ImFont* f = fonts.bold;
+        float tw = showLabel ? f->CalcTextSizeA(f->FontSize, FLT_MAX, 0, TR(t->key)).x : 0;
+        return ph * 0.5f + 20 * s + (showLabel ? tw + 20 * s : 0) + 24 * s;
+    };
+    std::vector<int> order = g_usedLabs;
+    std::vector<float> wv(order.size()), lx(order.size());
+    float cur = strip.x;
+    for (size_t i = 0; i < order.size(); i++) {
+        const ToolInfo* t = toolOf(order[i]);
+        wv[i] = t ? tabW(t, labels || g_screen == t->s) : 0;
+        lx[i] = cur;
+        cur += wv[i] + gapT;
+    }
+    float endX = cur;
+    // reorder while dragging: the tab takes the slot its centre is over
+    if (dragTab >= 0) {
+        size_t di = std::find(order.begin(), order.end(), dragTab) - order.begin();
+        if (!ImGui::IsMouseDown(ImGuiMouseButton_Left) || di >= order.size()) dragTab = -1;
+        else {
+            float cx = ImGui::GetIO().MousePos.x - grabDx + wv[di] * 0.5f;
+            size_t to = 0;
+            for (size_t i = 0; i < order.size(); i++) if (i != di && lx[i] + wv[i] * 0.5f < cx) to++;
+            if (to != di) {
+                int val = order[di];
+                order.erase(order.begin() + di);
+                order.insert(order.begin() + to, val);
+                g_usedLabs = order;
+                projectTouched();
+                // recompute slots for the new order
+                cur = strip.x;
+                for (size_t i = 0; i < order.size(); i++) {
+                    const ToolInfo* t = toolOf(order[i]);
+                    wv[i] = t ? tabW(t, labels || g_screen == t->s) : 0;
+                    lx[i] = cur;
+                    cur += wv[i] + gapT;
+                }
+            }
+        }
+    }
+    // draw: the dragged tab last, so it floats above the others
+    std::vector<size_t> drawOrder;
+    for (size_t i = 0; i < order.size(); i++) if (order[i] != dragTab) drawOrder.push_back(i);
+    for (size_t i = 0; i < order.size(); i++) if (order[i] == dragTab) drawOrder.push_back(i);
+    for (size_t i : drawOrder) {
+        int v = order[i];
         const ToolInfo* t = toolOf(v);
         if (!t) continue;
+        float target = lx[i];
+        if (v == dragTab) target = std::clamp(ImGui::GetIO().MousePos.x - grabDx, strip.x, std::max(strip.x, endX - gapT - wv[i]));
+        auto it = slideX.find(v);
+        if (it == slideX.end()) it = slideX.emplace(v, target).first;
+        if (v == dragTab) it->second = target;
+        else it->second += (target - it->second) * std::min(1.0f, dtT * 20.0f);
+        ImGui::SetCursorScreenPos(ImVec2(std::round(it->second), strip.y));
         bool act = g_screen == t->s;
         bool closed = false;
-        if (pill(t->key, t->icon, TR(t->key), t->rgb, act, labels || act, ph, &closed)) {
-            if (dragTab != v) setScreen(t->s);   // a drag that ends on the tab is not a click
-        }
-        if (closed) closeTab = v;
-        ImVec2 r0 = ImGui::GetItemRectMin(), r1 = ImGui::GetItemRectMax();
-        centers.push_back({v, 0.5f * (r0.x + r1.x)});
+        bool clicked = pill(t->key, t->icon, TR(t->key), t->rgb, act, labels || act, ph, &closed);
+        ImVec2 r0 = ImGui::GetItemRectMin();
+        if (ImGui::IsItemActive() && dragTab < 0) grabDx = ImGui::GetIO().MousePos.x - r0.x;   // remember where the tab was grabbed
         if (ImGui::IsItemActive() && ImGui::IsMouseDragging(ImGuiMouseButton_Left, 5 * s) && !closed) dragTab = v;
+        if (clicked && dragTab != v) setScreen(t->s);   // a drag that ends on the tab is not a click
+        if (closed) closeTab = v;
     }
-    if (dragTab >= 0) {
-        if (!ImGui::IsMouseDown(ImGuiMouseButton_Left)) dragTab = -1;
-        else {
-            // move the dragged tab past a neighbour once the cursor crosses that neighbour's centre
-            int from = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), dragTab) - g_usedLabs.begin());
-            float mx = ImGui::GetIO().MousePos.x;
-            int to = from;
-            for (auto& c : lastCenters) {
-                int idx = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), c.first) - g_usedLabs.begin());
-                if (idx == from) continue;
-                if (idx < from && mx < c.second) { to = std::min(to, idx); }
-                if (idx > from && mx > c.second) { to = std::max(to, idx); }
-            }
-            if (to != from && from < (int)g_usedLabs.size()) {
-                int val = g_usedLabs[from];
-                g_usedLabs.erase(g_usedLabs.begin() + from);
-                g_usedLabs.insert(g_usedLabs.begin() + to, val);
-            }
-            ImGui::SetMouseCursor(ImGuiMouseCursor_ResizeEW);
-        }
-    }
-    lastCenters = centers;
-    if (closeTab >= 0) {
-        // leaving the closed tab: go to its right-hand neighbour, else the left one, else Home
-        int idx = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), closeTab) - g_usedLabs.begin());
-        g_usedLabs.erase(g_usedLabs.begin() + idx);
-        if ((int)g_screen == closeTab) {
-            if (g_usedLabs.empty()) g_screen = Screen::Home;
-            else g_screen = (Screen)g_usedLabs[std::min(idx, (int)g_usedLabs.size() - 1)];
-        }
-        hidden.clear();
-        for (auto& t : kTools) if (!tabIsOpen((int)t.s)) hidden.push_back(&t);
-    }
+    if (dragTab >= 0) ImGui::SetMouseCursor(ImGuiMouseCursor_ResizeEW);
+    // the "+" button and everything after it sit right behind the last tab
+    ImGui::SetCursorScreenPos(ImVec2(endX, strip.y));
+    if (closeTab >= 0) requestCloseTab(closeTab);
+    hidden.clear();
+    for (auto& t : kTools) if (!tabIsOpen((int)t.s)) hidden.push_back(&t);
     ImVec2 addMin, addMax;
     bool openAddMenu = false;
     if (!hidden.empty()) {
@@ -664,8 +752,11 @@ static void homeScreen() {
         ImGui::PushStyleColor(ImGuiCol_ButtonHovered, IM_COL32(40, 150, 255, 255));
         ImGui::PushStyleColor(ImGuiCol_Text, IM_COL32(255, 255, 255, 255));
         if (ImGui::Button(TR("home.recover"), ImVec2(120 * s, 38 * s))) {
-            std::string t;
-            if (plat::readFile(recoveryFile(), t) && sandboxRestore(t, g_recoverPath)) { usedLabsClear(); setScreen(Screen::Sandbox); }
+            int rsc = 1; std::string rpath;
+            if (projectRecover(recoveryFile(), rsc, rpath)) {
+                if (rsc <= 0 || rsc > 11) rsc = (int)Screen::Sandbox;
+                setScreen((Screen)rsc);
+            }
             g_recoverOffered = false;
         }
         ImGui::PopStyleColor(3);
@@ -938,26 +1029,38 @@ static void exitDialog() {
     ImGui::PopStyleVar(2);
 }
 
-// ---------------------------------------------------------------- autosave
+// ---------------------------------------------------------------- autosave (emergency save)
+// Every few seconds, while there is unsaved work anywhere (Sandbox or any open lab), the WHOLE project is written to
+// the recovery file. After a crash or power cut the Home screen offers to restore it. A normal save or exit removes it.
 static void autosaveTick() {
     static int lastCC = -1;
-    static double changedAt = 0, lastWrite = -100;
-    static bool pending = false;
+    static double lastCheck = 0, lastWrite = -100;
+    static size_t lastHash = 0;
+    static bool wrote = false;
     double now = ImGui::GetTime();
     int cc = sandboxChangeCounter();
-    if (cc != lastCC) {
-        lastCC = cc;
-        if (!pending) changedAt = now;
-        pending = true;
-    }
+    bool sbChanged = cc != lastCC;
+    lastCC = cc;
     if (!g_set.autosave) return;
-    if (pending && now - lastWrite >= 6.0 && now - changedAt >= 1.0) {
-        if (sandboxDirty()) {
-            std::string path = sandboxPath();
-            plat::writeFile(recoveryFile(), "# path=" + path + "\n" + sandboxSnapshot());
-        } else clearRecovery();
+    // a sandbox edit is written soon (1 s later, at most every 4 s); lab work is checked every 4 s
+    static double sbAt = 0;
+    if (sbChanged) sbAt = now;
+    bool due = (sbAt > 0 && now - sbAt >= 1.0 && now - lastWrite >= 4.0) || now - lastCheck >= 4.0;
+    if (!due) return;
+    lastCheck = now;
+    if (projectDirty()) {
+        auto t0 = std::chrono::steady_clock::now();
+        std::string txt = projectRecoveryText((int)g_screen, projectPath());
+        if (std::getenv("FIZLAB_TRACE")) std::fprintf(stderr, "autosave: %zu bytes in %.1f ms\n", txt.size(), std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - t0).count());
+        size_t h = std::hash<std::string>()(txt);
+        if (!wrote || h != lastHash) {
+            if (plat::writeFile(recoveryFile(), txt)) { lastHash = h; wrote = true; }
+        }
         lastWrite = now;
-        pending = false;
+        sbAt = 0;
+    } else if (wrote) {
+        clearRecovery();
+        wrote = false;
     }
 }
 
@@ -1002,6 +1105,7 @@ static void globalShortcuts() {
     ImGuiIO& io = ImGui::GetIO();
     bool ctrl = io.KeyCtrl;
     if (!ctrl) return;
+    if (ImGui::IsKeyPressed(ImGuiKey_W, false) && !io.WantTextInput) shellCloseCurrentTab();
     if (ImGui::IsKeyPressed(ImGuiKey_N, false)) g_openNew = true;
     if (ImGui::IsKeyPressed(ImGuiKey_O, false)) projectOpenDialog();
     if (ImGui::IsKeyPressed(ImGuiKey_S, false)) projectSave(io.KeyShift, (int)g_screen, [](bool ok) { if (ok) clearRecovery(); });
@@ -1013,6 +1117,7 @@ static void globalShortcuts() {
 
 // ---------------------------------------------------------------- frame
 void shellFrame(GLFWwindow* w) {
+    { static int frameNo = 0; if (++frameNo == 2) labCapturePristine(); }   // fresh state of every lab, for resets (see labio.h)
     ImGuiViewport* vp = ImGui::GetMainViewport();
     ImGui::SetNextWindowPos(vp->WorkPos);
     ImGui::SetNextWindowSize(vp->WorkSize);
@@ -1064,6 +1169,7 @@ void shellFrame(GLFWwindow* w) {
     tutorialFrame(g_screen);
     settingsDialog();
     exitDialog();
+    closeTabDialog();
     newDialog();
     fileDialogFrame();
     globalShortcuts();

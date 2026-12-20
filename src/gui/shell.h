@@ -51,5 +51,6 @@ void usedLabsClear();                     // fresh project: nothing used yet
 void usedLabsSetAll();                    // older project file with no saved list: show everything
 std::string usedLabsEncode();             // comma-separated Screen ints, for projectText()
 void usedLabsDecode(const std::string& s);// restore from a saved project
+bool usedLabsOpen(int screen);            // is this tool currently an open tab (only open tabs are written to the .sps)
 
 }  // namespace ui

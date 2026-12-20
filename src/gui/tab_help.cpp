@@ -41,6 +41,7 @@ void tabHelp() {
     bullet(TR("Every lab has a guided tour: the book button in the top bar opens it, and it also opens by itself the first time you visit a lab. Use Back and Next, click the dots to jump, or close it with the cross."));
     bullet(TR("In every lab with a movable canvas, hover over it and use W A S D or the arrow keys to move the view, Q / E or − / + to zoom (hold Shift to move faster). The Nuclear and Quantum grids and the Acoustics sandbox have a fixed view."));
     bullet(TR("Everything is saved in ONE project file (.sps). Use the File button in the top bar: Save everything (Ctrl+S) stores the Physics Sandbox and every lab at once, Open... (Ctrl+O) loads it again, New simulation (Ctrl+N) starts fresh. Double-clicking an .sps file opens it, and older single-scene files still open. The sandbox autosaves every few seconds and offers to recover the last session after a crash. Alt+F4 asks whether to save before exiting."));
+    bullet(TR("help.tabs"));
     bullet(TR("Languages: English, Serbian, Spanish, French, German and Chinese, switchable in Settings at any time. All texts live in one file, assets/lang/lang.txt, and a lang.txt placed next to the program overrides it."));
     EndCard();
     ImGui::Spacing();

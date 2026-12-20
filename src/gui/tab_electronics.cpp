@@ -1052,14 +1052,25 @@ void canvas(PView& v, bool hov) {
     v = E.view;
     dl->AddRectFilled(v.a, v.b, IM_COL32(250, 247, 240, 255));
     dl->PushClipRect(v.a, v.b, true);
-    // dotted board
+    // dotted board. The draw list uses 16-bit indices (max ~65k vertices per list), so the dot count must stay
+    // bounded: zoomed far out, dots are thinned (every 2nd, 4th... one) and drawn as 4-vertex squares, with a hard cap.
     {
         double gs = 0.6;
         float px = (float)(gs * v.sx);
-        if (px > 9) {
-            for (double x = std::ceil(v.xmin() / gs) * gs; x <= v.xmax(); x += gs)
-                for (double y = std::ceil(v.ymin() / gs) * gs; y <= v.ymax(); y += gs)
-                    dl->AddCircleFilled(v.toScreen(x, y), 1.4f * dpiScale, IM_COL32(190, 170, 140, 150));
+        if (px > 4) {
+            int thin = 1;
+            while (px * thin < 14.0f * dpiScale) thin *= 2;
+            double g2 = gs * thin;
+            double x0 = std::ceil(v.xmin() / g2) * g2, y0 = std::ceil(v.ymin() / g2) * g2;
+            double nx = (v.xmax() - x0) / g2 + 1, ny = (v.ymax() - y0) / g2 + 1;
+            if (nx > 0 && ny > 0 && nx * ny <= 6000) {
+                float hr = 1.3f * dpiScale;
+                for (double x = x0; x <= v.xmax(); x += g2)
+                    for (double y = y0; y <= v.ymax(); y += g2) {
+                        ImVec2 c = v.toScreen(x, y);
+                        dl->AddRectFilled(ImVec2(c.x - hr, c.y - hr), ImVec2(c.x + hr, c.y + hr), IM_COL32(190, 170, 140, 150));
+                    }
+            }
         }
     }
     drawCircuit(dl);
