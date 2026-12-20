@@ -18,7 +18,7 @@ struct Settings {
     float uiScale = 1.0f;
     int msaa = 4;                // 0 / 2 / 4 / 8 samples (restart)
     bool sharpText = true;       // pixel-aligned, non-oversampled text (crisper) - restart
-    int dpiPercent = 0;          // 0 = follow Windows display scaling, otherwise force 100..200 % (restart)
+    int dpiPercent = 100;        // default 100 %; 0 = follow Windows display scaling, otherwise force 100..200 %
     int fontQuality = 2;         // glyph oversampling 1..3 (restart)
     bool smoothShapes = true;    // anti-aliased lines / fills in the UI and canvases
     int shapeDetail = 1;         // 0 low, 1 normal, 2 high: segments of circles and curves
