@@ -183,23 +183,33 @@ static const ToolInfo kTools[] = {
 };
 unsigned toolColorRgb(Screen s) { for (auto& t : kTools) if (t.s == s) return t.rgb; return 0x0A84FF; }
 
-// Which labs (besides Sandbox, always shown) the current project actually uses — the top bar
-// only shows a pill for these, plus a "+" to add more. New projects start with none; opening an
-// older .sps with no recorded list falls back to showing everything (see usedLabsSetAll()).
-static std::set<int> g_usedLabs;
-void usedLabsClear() { g_usedLabs.clear(); }
-void usedLabsSetAll() { g_usedLabs.clear(); for (auto& t : kTools) g_usedLabs.insert((int)t.s); }
-void usedLabsMark(Screen s) { if (s > Screen::Sandbox && s < Screen::Help) g_usedLabs.insert((int)s); }
+// Which tools are open as tabs in the top bar, in the order the user arranged them (drag to reorder,
+// x to close). New projects start with just the Sandbox; the rest live behind "+". Closing a tab only
+// hides it - the lab keeps its data and it is still saved in the .sps file. Opening an older .sps with
+// no recorded list falls back to showing everything (see usedLabsSetAll()).
+static std::vector<int> g_usedLabs{(int)Screen::Sandbox};
+static bool tabIsOpen(int v) { return std::find(g_usedLabs.begin(), g_usedLabs.end(), v) != g_usedLabs.end(); }
+void usedLabsClear() { g_usedLabs.clear(); g_usedLabs.push_back((int)Screen::Sandbox); }
+void usedLabsSetAll() { g_usedLabs.clear(); for (auto& t : kTools) g_usedLabs.push_back((int)t.s); }
+void usedLabsMark(Screen s) { if (s >= Screen::Sandbox && s < Screen::Help && !tabIsOpen((int)s)) g_usedLabs.push_back((int)s); }
 std::string usedLabsEncode() {
-    std::string o;
-    for (int v : g_usedLabs) { if (!o.empty()) o += ','; o += std::to_string(v); }
+    std::string o = "v2";   // marks the new format, where Sandbox is listed like every other tab
+    for (int v : g_usedLabs) { o += ','; o += std::to_string(v); }
     return o;
 }
 void usedLabsDecode(const std::string& s) {
     g_usedLabs.clear();
     std::istringstream is(s);
     std::string tok;
-    while (std::getline(is, tok, ',')) if (!tok.empty()) g_usedLabs.insert(std::atoi(tok.c_str()));
+    bool v2 = false;
+    while (std::getline(is, tok, ',')) {
+        if (tok.empty()) continue;
+        if (tok == "v2") { v2 = true; continue; }
+        int v = std::atoi(tok.c_str());
+        if (v >= (int)Screen::Sandbox && v < (int)Screen::Help && !tabIsOpen(v)) g_usedLabs.push_back(v);
+    }
+    // older files never listed the Sandbox (it was always shown): keep it first
+    if (!v2 && !tabIsOpen((int)Screen::Sandbox)) g_usedLabs.insert(g_usedLabs.begin(), (int)Screen::Sandbox);
 }
 
 static void setScreen(Screen s) { g_screen = s; usedLabsMark(s); }
@@ -210,14 +220,23 @@ static ImU32 rgb32(unsigned c, int a = 255) { return IM_COL32((c >> 16) & 255, (
 // ---------------------------------------------------------------- widgets
 struct PillRect { ImVec2 a, b; bool hov, active; };
 static std::vector<PillRect> g_pills;
-static bool pill(const char* id, Icon ic, const char* label, unsigned color, bool active, bool showLabel, float h) {
+static bool pill(const char* id, Icon ic, const char* label, unsigned color, bool active, bool showLabel, float h, bool* closeHit = nullptr) {
     float s = dpiScale;
     ImFont* f = fonts.bold;
     float tw = showLabel ? f->CalcTextSizeA(f->FontSize, FLT_MAX, 0, label).x : 0;
-    float w = h * 0.5f + 20 * s + (showLabel ? tw + 8 * s : 0) + (showLabel ? 12 * s : 0);
+    float closeW = closeHit ? 24 * s : 0;   // room for the tab's x
+    float w = h * 0.5f + 20 * s + (showLabel ? tw + 8 * s : 0) + (showLabel ? 12 * s : 0) + closeW;
     ImVec2 p = ImGui::GetCursorScreenPos();
     bool clicked = ImGui::InvisibleButton(id, ImVec2(w, h));
     bool hov = ImGui::IsItemHovered();
+    ImVec2 cc(0, 0); float cr = 0; bool onX = false;
+    if (closeHit) {
+        // small round x at the right end of the tab; its own hit area, so a click there closes instead of selecting
+        cc = ImVec2(p.x + w - closeW * 0.5f - 6 * s, p.y + h * 0.5f);
+        cr = 9 * s;
+        onX = ImGui::IsMouseHoveringRect(ImVec2(cc.x - cr, cc.y - cr), ImVec2(cc.x + cr, cc.y + cr)) && hov;
+        if (onX && clicked) { *closeHit = true; clicked = false; }
+    }
     ImDrawList* dl = ImGui::GetWindowDrawList();
     float ht = animTo(ImGui::GetItemID(), hov ? 1.0f : 0.0f);
     float at = animTo(ImGui::GetItemID() + 1, active ? 1.0f : 0.0f, 10.0f);
@@ -228,6 +247,14 @@ static bool pill(const char* id, Icon ic, const char* label, unsigned color, boo
     drawIcon(dl, ic, ImVec2(p.x + 10 * s + h * 0.25f, p.y + h * 0.5f), h * 0.46f, fg);
     if (showLabel) dl->AddText(f, f->FontSize, ImVec2(p.x + 10 * s + h * 0.5f + 6 * s, p.y + (h - f->FontSize) * 0.5f), active ? rgb32(color) : col::text, label);
     if (!showLabel && hov) ImGui::SetTooltip("%s", label);
+    if (closeHit && (hov || active)) {
+        ImDrawList* d2 = ImGui::GetWindowDrawList();
+        if (onX) d2->AddCircleFilled(cc, cr, IM_COL32(255, 69, 58, 46));
+        ImU32 xc = onX ? IM_COL32(215, 55, 50, 255) : IM_COL32(110, 110, 120, 220);
+        float k = 3.3f * s;
+        d2->AddLine(ImVec2(cc.x - k, cc.y - k), ImVec2(cc.x + k, cc.y + k), xc, 1.7f * s);
+        d2->AddLine(ImVec2(cc.x - k, cc.y + k), ImVec2(cc.x + k, cc.y - k), xc, 1.7f * s);
+    }
     ImGui::SameLine(0, 2 * s);
     return clicked;
 }
@@ -263,14 +290,23 @@ static bool tile(const char* id, ImVec2 size, Icon ic, unsigned color, const cha
     ImFont* fb = filled ? fonts.title : fonts.bold;
     ImU32 tc = filled ? IM_COL32(255, 255, 255, 255) : col::text;
     ImU32 sc = filled ? IM_COL32(255, 255, 255, 210) : col::textDim;
-    float ty = a.y + size.y * 0.5f - (sub ? fb->FontSize * 0.95f : fb->FontSize * 0.5f);
+    ImFont* fs = fonts.small;
+    float wrapW = std::max(20.0f * s, b.x - 14 * s - tx);
+    // sub text wraps into at most two lines; the title + sub block is centred vertically in the tile
+    float lineH = fs->FontSize * 1.18f;
+    float subH = 0;
+    if (sub && *sub) {
+        float full = fs->CalcTextSizeA(fs->FontSize, FLT_MAX, wrapW, sub).y;
+        subH = std::min(full, lineH * 2.0f + 1);
+    }
+    float blockH = fb->FontSize + (subH > 0 ? 3 * s + subH : 0);
+    float ty = a.y + (size.y - blockH) * 0.5f;
     dl->PushClipRect(ImVec2(tx, a.y), ImVec2(b.x - 8 * s, b.y), true);
     dl->AddText(fb, fb->FontSize, ImVec2(tx, ty), tc, title);
-    if (sub) {
-        ImFont* fs = fonts.small;
-        // wrap sub text into at most two lines
-        float wrapW = b.x - 10 * s - tx;
+    if (subH > 0) {
+        dl->PushClipRect(ImVec2(tx, ty + fb->FontSize + 3 * s), ImVec2(b.x - 8 * s, ty + fb->FontSize + 3 * s + subH + 1), true);
         dl->AddText(fs, fs->FontSize, ImVec2(tx, ty + fb->FontSize + 3 * s), sc, sub, nullptr, wrapW);
+        dl->PopClipRect();
     }
     dl->PopClipRect();
     return clicked;
@@ -447,21 +483,66 @@ static void topBar(GLFWwindow* w) {
     if (pill("##edit", Icon::Undo, TR("Edit"), 0x5E5CE6, ImGui::IsPopupOpen("##editmenu"), !narrow, ph)) g_openEditMenu = true;
     editMin = ImGui::GetItemRectMin(); editMax = ImGui::GetItemRectMax();
     if (pill("##home", Icon::Home, TR("nav.home"), 0x6E6E73, g_screen == Screen::Home, !narrow, ph)) g_screen = Screen::Home;
-    // Only Sandbox plus the labs actually used in this project get a pill; the rest live behind "+".
-    // (Sandbox is the default tool and is always shown.)
-    std::vector<const ToolInfo*> shown, hidden;
-    for (auto& t : kTools) {
-        if (t.s == Screen::Sandbox || g_usedLabs.count((int)t.s) || g_screen == t.s) shown.push_back(&t);
-        else hidden.push_back(&t);
-    }
+    // Open tabs, in the user's order. A tool that is on screen is always a tab. Each tab has an x to
+    // close it and can be dragged left/right to reorder, like browser tabs; closed tools live behind "+".
+    usedLabsMark(g_screen);
+    std::vector<const ToolInfo*> hidden;
+    for (auto& t : kTools) if (!tabIsOpen((int)t.s)) hidden.push_back(&t);
+    auto toolOf = [&](int v) -> const ToolInfo* { for (auto& t : kTools) if (t.s == (Screen)v) return &t; return nullptr; };
     // estimate whether labels fit
     float need = 0;
-    for (auto* t : shown) need += ph * 0.5f + 20 * s + fonts.bold->CalcTextSizeA(fonts.bold->FontSize, FLT_MAX, 0, TR(t->key)).x + 22 * s;
+    for (int v : g_usedLabs) if (auto* t = toolOf(v)) need += ph * 0.5f + 44 * s + fonts.bold->CalcTextSizeA(fonts.bold->FontSize, FLT_MAX, 0, TR(t->key)).x + 22 * s;
     float used = ImGui::GetCursorScreenPos().x - p0.x;
     bool labels = used + need + 260 * s < totalW;
-    for (auto* t : shown) {
+    static int dragTab = -1;                       // tool id being dragged, -1 = none
+    static std::vector<std::pair<int, float>> lastCenters;   // tab id + centre x from the previous frame
+    int closeTab = -1;
+    std::vector<std::pair<int, float>> centers;
+    for (int v : std::vector<int>(g_usedLabs)) {
+        const ToolInfo* t = toolOf(v);
+        if (!t) continue;
         bool act = g_screen == t->s;
-        if (pill(t->key, t->icon, TR(t->key), t->rgb, act, labels || act, ph)) setScreen(t->s);
+        bool closed = false;
+        if (pill(t->key, t->icon, TR(t->key), t->rgb, act, labels || act, ph, &closed)) {
+            if (dragTab != v) setScreen(t->s);   // a drag that ends on the tab is not a click
+        }
+        if (closed) closeTab = v;
+        ImVec2 r0 = ImGui::GetItemRectMin(), r1 = ImGui::GetItemRectMax();
+        centers.push_back({v, 0.5f * (r0.x + r1.x)});
+        if (ImGui::IsItemActive() && ImGui::IsMouseDragging(ImGuiMouseButton_Left, 5 * s) && !closed) dragTab = v;
+    }
+    if (dragTab >= 0) {
+        if (!ImGui::IsMouseDown(ImGuiMouseButton_Left)) dragTab = -1;
+        else {
+            // move the dragged tab past a neighbour once the cursor crosses that neighbour's centre
+            int from = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), dragTab) - g_usedLabs.begin());
+            float mx = ImGui::GetIO().MousePos.x;
+            int to = from;
+            for (auto& c : lastCenters) {
+                int idx = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), c.first) - g_usedLabs.begin());
+                if (idx == from) continue;
+                if (idx < from && mx < c.second) { to = std::min(to, idx); }
+                if (idx > from && mx > c.second) { to = std::max(to, idx); }
+            }
+            if (to != from && from < (int)g_usedLabs.size()) {
+                int val = g_usedLabs[from];
+                g_usedLabs.erase(g_usedLabs.begin() + from);
+                g_usedLabs.insert(g_usedLabs.begin() + to, val);
+            }
+            ImGui::SetMouseCursor(ImGuiMouseCursor_ResizeEW);
+        }
+    }
+    lastCenters = centers;
+    if (closeTab >= 0) {
+        // leaving the closed tab: go to its right-hand neighbour, else the left one, else Home
+        int idx = (int)(std::find(g_usedLabs.begin(), g_usedLabs.end(), closeTab) - g_usedLabs.begin());
+        g_usedLabs.erase(g_usedLabs.begin() + idx);
+        if ((int)g_screen == closeTab) {
+            if (g_usedLabs.empty()) g_screen = Screen::Home;
+            else g_screen = (Screen)g_usedLabs[std::min(idx, (int)g_usedLabs.size() - 1)];
+        }
+        hidden.clear();
+        for (auto& t : kTools) if (!tabIsOpen((int)t.s)) hidden.push_back(&t);
     }
     ImVec2 addMin, addMax;
     bool openAddMenu = false;

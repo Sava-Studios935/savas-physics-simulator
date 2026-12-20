@@ -299,28 +299,28 @@ de = Leerer Sandkasten — fang von vorn an
 zh = 空白沙盒——从零开始
 
 [tpl.ramp.desc]
-en = A ball rolls down an incline — friction and gravity at work
-sr = Lopta se kotrlja niz kosinu — trenje i gravitacija u akciji
-es = Una bola rueda por una rampa — fricción y gravedad en acción
-fr = Une balle roule sur une rampe — friction et gravité en action
-de = Eine Kugel rollt eine Rampe hinunter — Reibung und Schwerkraft in Aktion
-zh = 球沿斜面滚下——摩擦力与重力的作用
+en = A ball rolls down an incline
+sr = Lopta se kotrlja niz kosinu
+es = Una bola rueda por una rampa
+fr = Une balle roule sur une rampe
+de = Eine Kugel rollt eine Rampe hinunter
+zh = 球沿斜面滚下
 
 [tpl.lever.desc]
-en = A seesaw on a pivot — torque and leverage
-sr = Klackalica na osloncu — obrtni moment i poluga
-es = Un balancín sobre un pivote — torque y palanca
-fr = Une bascule sur un pivot — couple et effet de levier
-de = Eine Wippe auf einem Drehpunkt — Drehmoment und Hebelwirkung
-zh = 支点上的跷跷板——力矩与杠杆作用
+en = A seesaw: torque and leverage
+sr = Klackalica: moment i poluga
+es = Un balancín: torque y palanca
+fr = Une bascule: couple et levier
+de = Eine Wippe: Drehmoment und Hebel
+zh = 跷跷板：力矩与杠杆
 
 [tpl.collision.desc]
-en = Two bodies collide — momentum exchanged
-sr = Sudar dva tela — razmena impulsa
-es = Choque entre dos cuerpos — intercambio de momento
-fr = Collision entre deux corps — échange de quantité de mouvement
-de = Zusammenstoß zweier Körper — Impulsaustausch
-zh = 两物体相撞——动量的交换
+en = Two bodies collide
+sr = Sudar dva tela
+es = Choque entre dos cuerpos
+fr = Collision entre deux corps
+de = Zusammenstoß zweier Körper
+zh = 两物体相撞
 
 [tpl.pendulum.desc]
 en = A mass swings from a pivot

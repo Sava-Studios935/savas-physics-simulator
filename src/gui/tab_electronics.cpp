@@ -1031,8 +1031,23 @@ void canvas(PView& v, bool hov) {
         double sc = std::min({(v.b.x - v.a.x) / w, (v.b.y - v.a.y) / h, 90.0 * dpiScale});
         E.view.cx = 0.5 * (x0 + x1); E.view.cy = 0.5 * (y0 + y1); E.view.sx = E.view.sy = std::max(sc, 20.0);
     }
+    const PView before = E.view;
     bool pan = plotInteract(E.view, hov, true, false);
-    { double lo = 14.0 * dpiScale, hi = 420.0 * dpiScale; E.view.sx = E.view.sy = std::clamp(E.view.sx, lo, hi); }
+    {
+        double lo = 14.0 * dpiScale, hi = 420.0 * dpiScale;
+        double want = E.view.sx, got = std::clamp(want, lo, hi);
+        E.view.sx = E.view.sy = got;
+        if (got != want) {
+            // The wheel zoomed past the limit: plotInteract already re-centred the view for the scale it
+            // asked for, so keep the point under the cursor fixed for the scale we actually allow.
+            // (Without this the board slides away from the cursor each time the limit is hit.)
+            double mx = hov ? io.MousePos.x : 0.5 * (E.view.a.x + E.view.b.x);
+            double my = hov ? io.MousePos.y : 0.5 * (E.view.a.y + E.view.b.y);
+            double ax = before.wx(mx), ay = before.wy(my);
+            E.view.cx += ax - E.view.wx(mx);
+            E.view.cy += ay - E.view.wy(my);
+        }
+    }
     (void)pan;
     v = E.view;
     dl->AddRectFilled(v.a, v.b, IM_COL32(250, 247, 240, 255));
