@@ -64,7 +64,8 @@ jobs:
 
       - name: Build the executable
         run: |
-          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DFIZ_TESTS=OFF
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DFIZ_TESTS=OFF \
+            -DGLFW_BUILD_WAYLAND=OFF
           cmake --build build
 
       - name: Read the version

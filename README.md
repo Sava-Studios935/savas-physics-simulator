@@ -39,7 +39,7 @@ Needs a C++17 compiler, CMake 3.16+, and the OpenGL, X11 and ALSA development pa
 # Debian / Ubuntu
 sudo apt install build-essential cmake libgl1-mesa-dev libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev libasound2-dev
 
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGLFW_BUILD_WAYLAND=OFF
 cmake --build build -j
 ./build/SavasPhysicsSimulator            # or: ./build/SavasPhysicsSimulator project.sps
 ```
