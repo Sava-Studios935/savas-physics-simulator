@@ -6,7 +6,9 @@ namespace ui {
 enum class Icon {
     Home, Sandbox, Formulas, Solver, Grapher, Vectors, Optics, Space, Nuclear, Acoustics, Quantum,
     Gear, Minimize, Close, Plus, Folder, Clock, Save, Book, Info, Undo, Redo, Play, Pause, Step, Reset,
-    Ramp, Lever, Collision, Pendulum, Circuit, Blank, Trash, Copy, Check, Explosion, Help, Magnet, Fit
+    Ramp, Lever, Collision, Pendulum, Circuit, Blank, Trash, Copy, Check, Explosion, Help, Magnet, Fit,
+    OptRay, OptBeam, OptFan, OptPoint, OptMirror, OptCurved, OptConcave, OptLens, OptScreen, OptSplitter, OptPrism, OptBall,
+    OptTelescope, OptPeriscope, OptTIR, OptCorner, OptFibre, OptMagnifier
 };
 // draw icon centred at c, fitting a square of side `size`
 void drawIcon(ImDrawList* dl, Icon ic, ImVec2 c, float size, ImU32 col);

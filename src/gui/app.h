@@ -24,6 +24,8 @@ extern ImU32 text, textDim, accent, accentSoft, panel, bg, border, grid, gridMaj
 }
 
 void loadFonts(float scale);
+void requestRescale();   // Settings changed the interface size: main rebuilds fonts + theme on the next frame
+bool takeRescale();
 void syncFonts();   // per frame, before NewFrame: reload fonts if the language needs CJK glyphs
 // Font baked at (nearly) exactly this pixel size; *bakedSize receives the real size. Used by the formula typesetter for crisp glyphs.
 ImFont* texFont(float px, float* bakedSize);

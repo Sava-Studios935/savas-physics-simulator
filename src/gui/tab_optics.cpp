@@ -365,8 +365,9 @@ void tabOptics() {
     note("Light rays are drawn as animated pulses; in glass or water they move slower (v = c/n).");
     ImGui::Spacing();
     for (int i = 0; i < NMODES; i++) {
-        if (PillButton(Icon::Optics, TR(modeKeys[i]), s.mode == i)) { s.mode = i; s.init = false; }
-        if (i != 2 && i != 4 && i != 6 && i != NMODES - 1) ImGui::SameLine();
+        static const Icon mi[] = {Icon::OptMirror, Icon::OptCurved, Icon::OptCurved, Icon::OptLens, Icon::OptConcave, Icon::OptTIR, Icon::OptPrism, Icon::OptPoint};
+        if (PillButton(i < 8 ? mi[i] : Icon::Optics, TR(modeKeys[i]), s.mode == i)) { s.mode = i; s.init = false; }
+        if (i % 2 == 0 && i != NMODES - 1) ImGui::SameLine();
     }
     ImGui::Spacing();
     if (s.mode == Sandbox) { opticsSandboxPanel(); endLeft(); PView& vs = s.view; bool hv = beginCanvas(vs, IM_COL32(14, 17, 27, 255)); opticsSandboxCanvas(vs, hv); endCanvas(); return; }

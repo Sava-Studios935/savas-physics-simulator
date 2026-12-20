@@ -162,11 +162,14 @@ int main() {
     glfwSwapInterval(1);
     glEnable(0x809D);  // GL_MULTISAMPLE
 
-    float sx = 1, sy = 1;
-    glfwGetWindowContentScale(g_win, &sx, &sy);
-    if (sx < 0.75f) sx = 1.0f;
-    if (ui::settings().dpiPercent > 0) sx = sy = ui::settings().dpiPercent / 100.0f;   // manual display scaling override
-    sx *= 1.05f * ui::settings().uiScale;   // the "1.00" in Settings is really 1.05: the base size was a little too small
+    auto computeScale = [&]() {
+        float sx = 1, sy = 1;
+        glfwGetWindowContentScale(g_win, &sx, &sy);
+        if (sx < 0.75f) sx = 1.0f;
+        if (ui::settings().dpiPercent > 0) sx = ui::settings().dpiPercent / 100.0f;   // manual display scaling override
+        return sx * 1.05f * ui::settings().uiScale;   // the "1.00" in Settings is really 1.05: the base size was a little too small
+    };
+    float sx = computeScale();
 
     IMGUI_CHECKVERSION();
     ImGui::CreateContext();
@@ -241,6 +244,13 @@ int main() {
             }
         }
         if (glfwGetWindowAttrib(g_win, GLFW_ICONIFIED)) { glfwWaitEventsTimeout(0.1); continue; }
+        if (ui::takeRescale()) {   // interface size changed in Settings: apply it right now, no restart
+            ImGui_ImplOpenGL2_DestroyFontsTexture();
+            float ns = computeScale();
+            ui::loadFonts(ns);
+            ui::setupTheme(ns);
+            ui::applyQualitySettings();   // setupTheme resets the style: put the smooth-shapes / detail choices back
+        }
         ui::syncFonts();
         ImGui_ImplOpenGL2_NewFrame();
         ImGui_ImplGlfw_NewFrame();

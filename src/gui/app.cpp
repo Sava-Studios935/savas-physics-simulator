@@ -114,6 +114,9 @@ void loadFonts(float scale) {
 }
 
 // Call once per frame before ImGui::NewFrame(): rebuilds the font atlas when the language needs (or no longer needs) the CJK glyphs.
+static bool g_rescale = false;
+void requestRescale() { g_rescale = true; }
+bool takeRescale() { bool r = g_rescale; g_rescale = false; return r; }
 void syncFonts() {
     if (wantCjk() == g_cjkLoaded) return;
     ImGui_ImplOpenGL2_DestroyFontsTexture();

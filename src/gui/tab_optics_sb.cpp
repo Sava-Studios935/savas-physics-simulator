@@ -31,6 +31,9 @@ struct SB {
 SB B;
 
 const char* elemName[] = {"Flat mirror", "Curved mirror", "Thin lens", "Screen", "Beam splitter", "Glass prism / block", "Glass ball"};
+const Icon srcIcon[] = {Icon::OptRay, Icon::OptBeam, Icon::OptFan, Icon::OptPoint};
+const Icon elemIcon[] = {Icon::OptMirror, Icon::OptCurved, Icon::OptLens, Icon::OptScreen, Icon::OptSplitter, Icon::OptPrism, Icon::OptBall};
+const Icon exIcon[] = {Icon::OptPrism, Icon::OptTelescope, Icon::OptPeriscope, Icon::OptTIR, Icon::OptBall, Icon::OptCurved, Icon::OptSplitter, Icon::OptCorner, Icon::OptScreen, Icon::OptConcave, Icon::OptFibre, Icon::OptMagnifier};
 const char* srcName[] = {"Single ray", "Parallel beam", "Fan of rays", "Point source"};
 
 V2 vp(double x, double y) { return V2{x, y}; }
@@ -321,9 +324,9 @@ void opticsSandboxPanel() {
         float sp = ImGui::GetStyle().ItemSpacing.x, w = (ImGui::GetContentRegionAvail().x - sp) * 0.5f;
         for (int i = 0; i < 4; i++) {
             ImGui::PushID(3000 + i);
-            if (PillButton(Icon::Optics, TR(srcName[i]), false, ImVec2(w, 0))) { B.srcs.push_back(mkSource((SourceType)i, -15, 0, 0)); clearSel(); B.selKind = 1; B.sel = (int)B.srcs.size() - 1; B.ms.insert(B.sel); }
+            if (PillButton(srcIcon[i], TR(srcName[i]), false, ImVec2(w, 0))) { B.srcs.push_back(mkSource((SourceType)i, -15, 0, 0)); clearSel(); B.selKind = 1; B.sel = (int)B.srcs.size() - 1; B.ms.insert(B.sel); }
             ImGui::PopID();
-            if (i != 3) ImGui::SameLine();
+            if (i % 2 == 0) ImGui::SameLine();
         }
     }
     ImGui::Spacing();
@@ -332,7 +335,7 @@ void opticsSandboxPanel() {
         float sp = ImGui::GetStyle().ItemSpacing.x, w = (ImGui::GetContentRegionAvail().x - sp) * 0.5f;
         for (int i = 0; i < 7; i++) {
             ImGui::PushID(3100 + i);
-            if (PillButton(Icon::Optics, TR(elemName[i]), false, ImVec2(w, 0))) { B.els.push_back(mkElem((Kind)i, 0, 0)); clearSel(); B.selKind = 2; B.sel = (int)B.els.size() - 1; B.me.insert(B.sel); }
+            if (PillButton(elemIcon[i], TR(elemName[i]), false, ImVec2(w, 0))) { B.els.push_back(mkElem((Kind)i, 0, 0)); clearSel(); B.selKind = 2; B.sel = (int)B.els.size() - 1; B.me.insert(B.sel); }
             ImGui::PopID();
             if (i % 2 == 0 && i < 6) ImGui::SameLine();
         }
@@ -340,7 +343,7 @@ void opticsSandboxPanel() {
     ImGui::Spacing();
     SectionTitle(TR("Examples"));
     const char* pn[] = {"Prism + white light", "Telescope (2 lenses)", "Periscope", "Total internal reflection", "Rainbow in a drop", "Concave mirror", "Beam splitter", "Corner reflector", "Real image on a screen", "Diverging lens", "Light pipe (fibre)", "Magnifying glass"};
-    for (int i = 0; i < 12; i++) { ImGui::PushID(1000 + i); if (ListButton(Icon::Optics, TR(pn[i]))) preset(i); ImGui::PopID(); ImGui::Spacing(); }
+    for (int i = 0; i < 12; i++) { ImGui::PushID(1000 + i); if (ListButton(exIcon[i], TR(pn[i]))) preset(i); ImGui::PopID(); ImGui::Spacing(); }
     if (ListButton(Icon::Trash, TR("Clear all"))) clearAll();
     ImGui::Spacing();
     note("Shift+click or drag a box to select several objects. Ctrl+C / V / X, Ctrl+Z / Y, Del, Ctrl+A (also in the Edit menu).");
@@ -621,6 +624,49 @@ void opticsSandboxCanvas(PView& v, bool hov) {
         else if (io.KeyCtrl && ImGui::IsKeyPressed(ImGuiKey_A)) selectAll();
         else if (!io.KeyCtrl && (ImGui::IsKeyPressed(ImGuiKey_Delete) || ImGui::IsKeyPressed(ImGuiKey_Backspace)) && hasSel()) deleteSelected();
         else if (ImGui::IsKeyPressed(ImGuiKey_Escape)) clearSel();
+    }
+    // right-click (a click, not a pan drag): context menu with the same commands as the shortcuts
+    {
+        static ImVec2 rcDown{0, 0};
+        static V2 rcWorld{0, 0};
+        if (hov && ImGui::IsMouseClicked(ImGuiMouseButton_Right)) rcDown = io.MousePos;
+        if (hov && ImGui::IsMouseReleased(ImGuiMouseButton_Right) && dist2(io.MousePos, rcDown) < S(4) && !tutorialActive()) {
+            int bk = 0, bi = -1; double bd = 1e9;
+            for (size_t i = 0; i < B.srcs.size(); i++) { double d = std::hypot(m.x - B.srcs[i].pos.x, m.y - B.srcs[i].pos.y) * v.sx; if (d < S(14) && d < bd) { bd = d; bk = 1; bi = (int)i; } }
+            if (bi < 0) for (int i = (int)B.els.size() - 1; i >= 0; i--) { double d = elemDist(B.els[i], m) * v.sx; if (d < S(9)) { bk = 2; bi = i; break; } }
+            if (bi >= 0) {
+                std::set<int>& setH = bk == 1 ? B.ms : B.me;
+                if (!setH.count(bi)) { clearSel(); setH.insert(bi); }
+                B.selKind = bk; B.sel = bi;
+            } else clearSel();
+            rcWorld = m;
+            ImGui::OpenPopup("##optctx");
+        }
+        ImGui::PushStyleVar(ImGuiStyleVar_PopupRounding, S(12));
+        ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(S(8), S(8)));
+        ImGui::PushStyleVar(ImGuiStyleVar_FrameRounding, S(8));
+        if (ImGui::BeginPopup("##optctx")) {
+            if (ImGui::BeginMenu(TR("Add light"))) {
+                for (int i = 0; i < 4; i++) if (ImGui::MenuItem(TR(srcName[i]))) { B.srcs.push_back(mkSource((SourceType)i, rcWorld.x, rcWorld.y, 0)); clearSel(); B.selKind = 1; B.sel = (int)B.srcs.size() - 1; B.ms.insert(B.sel); }
+                ImGui::EndMenu();
+            }
+            if (ImGui::BeginMenu(TR("Add object"))) {
+                for (int i = 0; i < 7; i++) if (ImGui::MenuItem(TR(elemName[i]))) { B.els.push_back(mkElem((Kind)i, rcWorld.x, rcWorld.y)); clearSel(); B.selKind = 2; B.sel = (int)B.els.size() - 1; B.me.insert(B.sel); }
+                ImGui::EndMenu();
+            }
+            ImGui::Separator();
+            if (ImGui::MenuItem(TR("Undo"), "Ctrl+Z", false, B.undo.canUndo())) doUndo();
+            if (ImGui::MenuItem(TR("Redo"), "Ctrl+Y", false, B.undo.canRedo())) doRedo();
+            ImGui::Separator();
+            if (ImGui::MenuItem(TR("Cut"), "Ctrl+X", false, hasSel())) { copySelected(); deleteSelected(); }
+            if (ImGui::MenuItem(TR("Copy"), "Ctrl+C", false, hasSel())) copySelected();
+            if (ImGui::MenuItem(TR("Paste"), "Ctrl+V", false, !B.clipS.empty() || !B.clipE.empty())) pasteClip();
+            if (ImGui::MenuItem(TR("Delete"), "Del", false, hasSel())) deleteSelected();
+            ImGui::Separator();
+            if (ImGui::MenuItem(TR("Select all"), "Ctrl+A", false, !B.srcs.empty() || !B.els.empty())) selectAll();
+            ImGui::EndPopup();
+        }
+        ImGui::PopStyleVar(3);
     }
     // one undo step per finished gesture
     if (!io.MouseDown[0] && !ImGui::IsAnyItemActive()) B.undo.commit(modelText());

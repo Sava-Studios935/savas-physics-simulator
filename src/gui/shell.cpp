@@ -848,8 +848,10 @@ static void settingsDialog() {
     float s = dpiScale;
     if (g_openSettings) { ImGui::OpenPopup("##settings"); g_openSettings = false; }
     ImVec2 c = ImGui::GetMainViewport()->GetCenter();
-    ImGui::SetNextWindowPos(c, ImGuiCond_Appearing, ImVec2(0.5f, 0.5f));
-    ImGui::SetNextWindowSize(ImVec2(560 * s, 0));
+    ImVec2 disp = ImGui::GetIO().DisplaySize;
+    ImGui::SetNextWindowPos(c, ImGuiCond_Always, ImVec2(0.5f, 0.5f));   // always centred, also right after the interface size changed
+    ImGui::SetNextWindowSize(ImVec2(std::min(560 * s, disp.x - 30), 0));
+    ImGui::SetNextWindowSizeConstraints(ImVec2(0, 0), ImVec2(disp.x - 30, disp.y - 30));   // never bigger than the window: scrolls instead
     ImGui::PushStyleVar(ImGuiStyleVar_WindowRounding, 18 * s);
     ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(24 * s, 20 * s));
     if (ImGui::BeginPopupModal("##settings", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_AlwaysAutoResize)) {
@@ -929,17 +931,16 @@ static void settingsDialog() {
             for (int i = 0; i < 6; i++) if (dv[i] == g_set.dpiPercent) di = i;
             ImGui::SetNextItemWidth(-FLT_MIN);
             if (ImGui::BeginCombo("##dpi", di == 0 ? TR("set.dpi.auto") : dn[di])) {
-                for (int i = 0; i < 6; i++) if (ImGui::Selectable(i == 0 ? TR("set.dpi.auto") : dn[i], i == di)) { g_set.dpiPercent = dv[i]; saveSettings(); }
+                for (int i = 0; i < 6; i++) if (ImGui::Selectable(i == 0 ? TR("set.dpi.auto") : dn[i], i == di)) { g_set.dpiPercent = dv[i]; saveSettings(); requestRescale(); }
                 ImGui::EndCombo();
             }
-            if (ImGui::Checkbox(TR("set.sharp"), &g_set.sharpText)) saveSettings();
+            if (ImGui::Checkbox(TR("set.sharp"), &g_set.sharpText)) { saveSettings(); requestRescale(); }
             ImGui::PushStyleColor(ImGuiCol_Text, col::textDim); ImGui::TextWrapped("%s", TR("set.dpinote")); ImGui::PopStyleColor();
             ImGui::Dummy(ImVec2(1, 10 * s));
             ImGui::TextUnformatted(TR("set.uiscale"));
             ImGui::SetNextItemWidth(-FLT_MIN);
             ImGui::SliderFloat("##uis", &g_set.uiScale, 0.8f, 1.6f, "%.2f");
-            if (ImGui::IsItemDeactivatedAfterEdit()) saveSettings();
-            TextDim("%s", TR("set.restart"));
+            if (ImGui::IsItemDeactivatedAfterEdit()) { saveSettings(); requestRescale(); }
         } else if (tab == 2) {   // Graphics: MSAA, font quality, smooth shapes, shape detail
             static const int msaaV[4] = {0, 2, 4, 8};
             int mi = 2;
@@ -954,7 +955,7 @@ static void settingsDialog() {
             ImGui::SetNextItemWidth(-FLT_MIN);
             ImGui::BeginDisabled(g_set.sharpText);   // sharp text uses pixel-aligned glyphs without oversampling
             if (ImGui::BeginCombo("##fq", (std::string(TR("set.fontq")) + ": " + fl[g_set.fontQuality - 1]).c_str())) {
-                for (int i = 0; i < 3; i++) if (ImGui::Selectable(fl[i], i + 1 == g_set.fontQuality)) { g_set.fontQuality = i + 1; saveSettings(); }
+                for (int i = 0; i < 3; i++) if (ImGui::Selectable(fl[i], i + 1 == g_set.fontQuality)) { g_set.fontQuality = i + 1; saveSettings(); requestRescale(); }
                 ImGui::EndCombo();
             }
             ImGui::EndDisabled();
@@ -976,7 +977,7 @@ static void settingsDialog() {
             }
             ImGui::TextUnformatted(TR("set.maxfrag"));
             ImGui::SetNextItemWidth(-FLT_MIN);
-            ImGui::SliderInt("##mf", &g_set.maxFragments, 0, 2000, g_set.maxFragments == 0 ? "unlimited" : "%d");
+            ImGui::SliderInt("##mf", &g_set.maxFragments, 0, 2000, g_set.maxFragments == 0 ? TR("set.unlimited") : "%d");
             if (ImGui::IsItemDeactivatedAfterEdit()) { applyQualitySettings(); saveSettings(); }
             if (ImGui::Checkbox(TR("set.fragcollide"), &g_set.fragCollide)) { applyQualitySettings(); saveSettings(); }
             if (ImGui::Checkbox(TR("set.ccdall"), &g_set.ccdAll)) { applyQualitySettings(); saveSettings(); }

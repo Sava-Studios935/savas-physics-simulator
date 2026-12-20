@@ -16718,12 +16718,12 @@ de = präzise
 zh = 精确
 
 [set.gfxnote]
-en = Anti-aliasing and text sharpness apply after a restart. If the picture is still blurry, check the Windows display scaling (125%, 150%) and adjust the interface size above.
-sr = Anti-aliasing i oštrina teksta važe posle ponovnog pokretanja. Ako je slika i dalje mutna, proverite skaliranje Windows-a (125 %, 150 %) i podesite razmeru interfejsa iznad.
-es = El suavizado y la nitidez se aplican al reiniciar. Si la imagen sigue borrosa, revise la escala de Windows (125 %, 150 %) y ajuste la escala de la interfaz arriba.
-fr = L'anticrénelage et la netteté s'appliquent au redémarrage. Si l'image reste floue, vérifiez la mise à l'échelle de Windows (125 %, 150 %) et réglez l'échelle de l'interface ci-dessus.
-de = Kantenglättung und Textschärfe gelten nach dem Neustart. Ist das Bild weiter unscharf, prüfen Sie die Windows-Skalierung (125 %, 150 %) und stellen Sie oben die Oberflächenskalierung ein.
-zh = 抗锯齿和文字清晰度在重启后生效。如果画面仍然模糊,请检查 Windows 的显示缩放(125%、150%)并调整上面的界面大小。
+en = Multisampling (MSAA) applies after a restart; everything else here applies right away. If the picture is still blurry, check the Windows display scaling (125%, 150%) and adjust the interface size above.
+sr = Multisampling (MSAA) važi posle ponovnog pokretanja, sve ostalo odmah. Ako je slika i dalje mutna, proverite skaliranje Windows-a (125 %, 150 %) i podesite razmeru interfejsa iznad.
+es = El multimuestreo (MSAA) se aplica al reiniciar; lo demás, al instante. Si la imagen sigue borrosa, revise la escala de Windows (125 %, 150 %) y ajuste la escala de la interfaz arriba.
+fr = Le multi-échantillonnage (MSAA) s'applique au redémarrage ; le reste, tout de suite. Si l'image reste floue, vérifiez la mise à l'échelle de Windows (125 %, 150 %) et réglez l'échelle de l'interface ci-dessus.
+de = Multisampling (MSAA) gilt nach dem Neustart, alles andere sofort. Ist das Bild weiter unscharf, prüfen Sie die Windows-Skalierung (125 %, 150 %) und stellen Sie oben die Oberflächenskalierung ein.
+zh = 多重采样（MSAA）重启后生效，其余设置立即生效。如果画面仍然模糊,请检查 Windows 的显示缩放(125%、150%)并调整上面的界面大小。
 
 [set.sim]
 en = Simulation
@@ -24608,13 +24608,21 @@ fr = Texte net (aligné sur les pixels)
 de = Scharfer Text (pixelgenau)
 zh = 清晰文字（像素对齐）
 
+[set.unlimited]
+en = unlimited
+sr = neograničeno
+es = ilimitado
+fr = illimité
+de = unbegrenzt
+zh = 无限制
+
 [set.dpinote]
-en = If the picture looks blurry, try a different scaling or turn on sharp text. Both need a restart.
-sr = Ako slika deluje mutno, probaj drugo skaliranje ili uključi oštar tekst. Oba traže ponovno pokretanje.
-es = Si la imagen se ve borrosa, prueba otra escala o activa el texto nítido. Ambas opciones requieren reiniciar.
-fr = Si l'image paraît floue, essaie une autre échelle ou active le texte net. Les deux demandent un redémarrage.
-de = Wenn das Bild unscharf wirkt, probiere eine andere Skalierung oder aktiviere scharfen Text. Beides erfordert einen Neustart.
-zh = 如果画面模糊，请尝试其他缩放比例或开启清晰文字。两者都需要重启。
+en = If the picture looks blurry, try a different scaling or turn on sharp text.
+sr = Ako slika deluje mutno, probaj drugo skaliranje ili uključi oštar tekst.
+es = Si la imagen se ve borrosa, prueba otra escala o activa el texto nítido.
+fr = Si l'image paraît floue, essaie une autre échelle ou active le texte net.
+de = Wenn das Bild unscharf wirkt, probiere eine andere Skalierung oder aktiviere scharfen Text.
+zh = 如果画面模糊，请尝试其他缩放比例或开启清晰文字。
 
 [tool.electronics]
 en = Electronics Lab

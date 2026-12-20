@@ -170,6 +170,24 @@ void drawIcon(ImDrawList* dl, Icon ic, ImVec2 c, float size, ImU32 col) {
             poly({{21, 15}, {21, 21}, {15, 21}});
             poly({{9, 21}, {3, 21}, {3, 15}});
             break;
+        case Icon::OptRay: line(3, 18, 14, 9); tri(14, 9, 9.5f, 9.5f, 13.2f, 13.6f); line(14, 9, 21, 9); break;
+        case Icon::OptBeam: for (int k = 0; k < 3; k++) line(3, 7 + 5 * k, 19, 7 + 5 * k); tri(21.5f, 12, 17, 9, 17, 15); break;
+        case Icon::OptFan: disc(4, 12, 1.8f); line(4, 12, 21, 4); line(4, 12, 21, 12); line(4, 12, 21, 20); break;
+        case Icon::OptPoint: disc(12, 12, 2.2f); for (int k = 0; k < 8; k++) { float a = k * PI / 4; line(12 + 5 * std::cos(a), 12 + 5 * std::sin(a), 12 + 9 * std::cos(a), 12 + 9 * std::sin(a)); } break;
+        case Icon::OptMirror: line(6, 20, 18, 4); line(18, 4, 21, 4); for (int k = 0; k < 4; k++) line(7.5f + 3 * k - 0.0f, 17.5f - 4 * k + 0.0f, 5 + 3 * k, 19 - 4 * k + 2.5f); break;
+        case Icon::OptCurved: dl->PathClear(); for (int i = 0; i <= 14; i++) { float a = -1.0f + 2.0f * i / 14; dl->PathLineTo(P(17 - 5.5f * (1 - a * a) , 12 + 9 * a)); } dl->PathStroke(col, 0, th); line(2, 8, 12, 8); line(2, 16, 12, 16); break;
+        case Icon::OptConcave: poly({{5, 4}, {9.5f, 4}, {8, 8}}); dl->PathClear(); dl->PathLineTo(P(6.5f, 4)); dl->PathBezierQuadraticCurveTo(P(11, 12), P(6.5f, 20), 20); dl->PathStroke(col, 0, th); dl->PathClear(); dl->PathLineTo(P(17.5f, 4)); dl->PathBezierQuadraticCurveTo(P(13, 12), P(17.5f, 20), 20); dl->PathStroke(col, 0, th); line(6.5f, 4, 17.5f, 4); line(6.5f, 20, 17.5f, 20); break;
+        case Icon::OptLens: dl->PathClear(); dl->PathLineTo(P(12, 3)); dl->PathBezierQuadraticCurveTo(P(20, 12), P(12, 21), 20); dl->PathBezierQuadraticCurveTo(P(4, 12), P(12, 3), 20); dl->PathStroke(col, ImDrawFlags_Closed, th); break;
+        case Icon::OptScreen: line(17, 3, 17, 21); for (int k = 0; k < 5; k++) line(17, 5 + 4 * k, 20.5f, 3 + 4 * k); line(3, 12, 15, 12); tri(15, 12, 11.5f, 9.8f, 11.5f, 14.2f); break;
+        case Icon::OptSplitter: line(5, 19, 19, 5); line(2, 12, 12, 12); line(12, 12, 21, 12); line(12, 12, 12, 21); break;
+        case Icon::OptPrism: poly({{12, 4}, {21, 19}, {3, 19}}, true); line(1, 15, 8.5f, 12.5f); line(14.5f, 12, 22, 8); line(15.5f, 13.5f, 22, 13); line(16.5f, 15, 22, 18); break;
+        case Icon::OptBall: circ(12, 12, 8); line(2, 9, 6, 10); line(2.5f, 14, 7, 13); break;
+        case Icon::OptTelescope: dl->PathClear(); dl->PathLineTo(P(7, 5)); dl->PathBezierQuadraticCurveTo(P(12, 12), P(7, 19), 14); dl->PathBezierQuadraticCurveTo(P(2, 12), P(7, 5), 14); dl->PathStroke(col, ImDrawFlags_Closed, th); dl->PathClear(); dl->PathLineTo(P(16, 9)); dl->PathBezierQuadraticCurveTo(P(19, 12), P(16, 15), 12); dl->PathBezierQuadraticCurveTo(P(13, 12), P(16, 9), 12); dl->PathStroke(col, ImDrawFlags_Closed, th); line(1, 12, 4.5f, 12); line(10, 12, 13, 12); line(19, 12, 23, 12); break;
+        case Icon::OptPeriscope: poly({{3, 5}, {3, 19}}); line(3, 5, 11, 5); line(13, 19, 21, 19); line(5, 5, 5, 5); line(8, 3, 14, 9); line(10, 21, 16, 15); line(12, 7, 12, 17); line(3, 5, 12, 5); break;
+        case Icon::OptTIR: poly({{3, 6}, {21, 6}, {21, 19}, {3, 19}}, true); poly({{3, 10}, {10, 19}, {17, 10}}); tri(17, 10, 14, 10.2f, 16.3f, 12.4f); break;
+        case Icon::OptCorner: poly({{4, 4}, {4, 20}, {20, 20}}); line(4, 4, 4, 4); line(1.5f, 15, 12, 15); line(12, 15, 12, 5.5f); tri(12, 5.5f, 10, 9, 14, 9); break;
+        case Icon::OptFibre: dl->PathClear(); dl->PathLineTo(P(2, 16)); dl->PathBezierCubicCurveTo(P(9, 16), P(8, 6), P(15, 6), 20); dl->PathLineTo(P(22, 6)); dl->PathStroke(col, 0, th); dl->PathClear(); dl->PathLineTo(P(2, 20)); dl->PathBezierCubicCurveTo(P(12, 20), P(11, 10), P(22, 10), 20); dl->PathStroke(col, 0, th); break;
+        case Icon::OptMagnifier: circ(10, 10, 6.5f); line(14.8f, 14.8f, 21, 21); line(7, 8, 9.5f, 5.8f); break;
         case Icon::Trash:
             poly({{5, 7}, {19, 7}});
             poly({{9, 7}, {9, 4}, {15, 4}, {15, 7}});
