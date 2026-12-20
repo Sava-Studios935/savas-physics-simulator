@@ -287,7 +287,7 @@ void tutorialFrame(Screen cur) {
     float bd = 30 * s;
     dl->AddCircleFilled(ImVec2(c0.x + bd * 0.5f, c0.y + bd * 0.5f), bd * 0.5f, acc);
     {
-        char nb[8]; std::snprintf(nb, sizeof nb, "%d", g_step + 1);
+        char nb[16]; std::snprintf(nb, sizeof nb, "%d", g_step + 1);
         ImFont* f = fonts.bold; ImVec2 ts = f->CalcTextSizeA(f->FontSize, FLT_MAX, 0, nb);
         dl->AddText(f, f->FontSize, ImVec2(c0.x + (bd - ts.x) * 0.5f, c0.y + (bd - ts.y) * 0.5f), IM_COL32(255, 255, 255, 255), nb);
     }
