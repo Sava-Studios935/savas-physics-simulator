@@ -28,7 +28,7 @@ Languages: English (default), Serbian, Spanish, French, German, Chinese (Simplif
 ## Install / run
 **Linux:** Debian/Ubuntu/Mint: `sudo apt install ./savas-physics-simulator_1.0_amd64.deb`. Any other distribution: extract `savas-physics-simulator-linux.tar.gz` and run `./install.sh` (no root needed). Both are on the Releases page.
 
-**Windows:** run `SavasPhysicsSimulator-Setup.exe` (per-user install, no admin rights; pick the language, optional desktop shortcut; `.sps` files open with a double-click), or just run `SavasPhysicsSimulator.exe` from the zip.
+**Windows:** run `SavasPhysicsSimulator-Setup.exe` (per-user install, no admin rights; pick the language, optional desktop shortcut; `.sps` files open with a double-click), or run the portable `SavasPhysicsSimulator.exe` if you have it.
 Windows SmartScreen will warn about an *unknown publisher* because the installer and exe are not code-signed ("More info" → "Run anyway").
 
 The window is borderless (like a game). Windowed mode: Settings. Alt+F4 asks Exit / Save / Don't save / Cancel.
@@ -49,9 +49,9 @@ cmake --build build -j
 ```
 cmake -S . -B build-win -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64.cmake -DCMAKE_BUILD_TYPE=Release
 cmake --build build-win
-makensis installer/installer.nsi        # produces installer/SavasPhysicsSimulator-Setup.exe Dear ImGui and Box2D carry small local patches (see `third_party/box2d/PATCHES.txt` and the hooks in `third_party/imgui/imgui.cpp`).
+makensis installer/installer.nsi        # produces installer/SavasPhysicsSimulator-Setup.exe
 ```
-Third-party code is vendored in `third_party/` (Dear ImGui 1.91.9, GLFW 3.4, Box2D 2.4.2). Fonts are embedded.
+Third-party code is vendored in `third_party/` (Dear ImGui 1.91.9, GLFW 3.4, Box2D 2.4.2). Dear ImGui and Box2D carry small local patches (see `third_party/box2d/PATCHES.txt` and the hooks in `third_party/imgui/imgui.cpp`). Fonts are embedded.
 
 ## Tests
 `test_phys` (33), `test_phys2` (54), `test_circuit` (40), `test_quantum` (43), `test_core` (20), `test_formulas` (every formula, every variable), `test_nbody`, `tests/fuzz_vs_sympy.py` (solver vs sympy).
