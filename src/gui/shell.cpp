@@ -476,7 +476,10 @@ static void closeTabDialog() {
     if (g_openCloseDlg) { ImGui::OpenPopup("##closetab"); g_openCloseDlg = false; }
     ImVec2 c = ImGui::GetMainViewport()->GetCenter();
     ImGui::SetNextWindowPos(c, ImGuiCond_Appearing, ImVec2(0.5f, 0.5f));
-    ImGui::SetNextWindowSize(ImVec2(470 * sc, 0));
+    ImGui::SetNextWindowSize(ImVec2(490 * sc, 0));
+    ImGui::PushStyleVar(ImGuiStyleVar_WindowRounding, 18 * sc);
+    ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(24 * sc, 20 * sc));
+    ImGui::PushStyleVar(ImGuiStyleVar_FrameRounding, 12 * sc);
     if (ImGui::BeginPopupModal("##closetab", nullptr, ImGuiWindowFlags_NoTitleBar | ImGuiWindowFlags_AlwaysAutoResize)) {
         const char* nm = "";
         for (auto& t : kTools) if ((int)t.s == g_pendingClose) nm = TR(t.key);
@@ -484,7 +487,7 @@ static void closeTabDialog() {
         ImGui::TextUnformatted(lang::Tf("tab.close.title", {nm}).c_str());
         ImGui::PopFont();
         ImGui::Dummy(ImVec2(1, 6 * sc));
-        ImGui::PushTextWrapPos(ImGui::GetCursorPosX() + 440 * sc);
+        ImGui::PushTextWrapPos(ImGui::GetCursorPosX() + 442 * sc);
         ImGui::TextUnformatted(TR("tab.close.text"));
         ImGui::PopTextWrapPos();
         ImGui::Dummy(ImVec2(1, 12 * sc));
@@ -498,6 +501,7 @@ static void closeTabDialog() {
         if (ImGui::Button(TR("exit.cancel"), ImVec2(-FLT_MIN, bh)) || ImGui::IsKeyPressed(ImGuiKey_Escape)) { g_pendingClose = -1; ImGui::CloseCurrentPopup(); }
         ImGui::EndPopup();
     }
+    ImGui::PopStyleVar(3);
 }
 
 // ---------------------------------------------------------------- top bar
