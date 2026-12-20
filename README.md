@@ -59,7 +59,7 @@ Third-party code is vendored in `third_party/` (Dear ImGui 1.91.9, GLFW 3.4, Box
 ## Honest limitations
 * The GUI was tested only under Wine/Xvfb, not on a physical Windows 11 machine. Borderless window behaviour, installer, high-DPI scaling and sound output are unverified on real hardware.
 * The installer/exe are unsigned: SmartScreen will warn.
-* Translations (Serbian, Spanish, French, German, Chinese) were written by an AI and not reviewed by native speakers. The solver's step-by-step explanations are English only.
+* Translations (Serbian, Spanish, French, German, Chinese) were written by an AI and not reviewed by native speakers.
 * A 2D "ball" is a disk (balls default to solid-sphere inertia, switchable). Static friction is not μ·N; the table shows both.
 * Collisions at relativistic speed are Newtonian (only the force law is relativistic); Box2D uses single-precision floats (max speed ≈ 299 792 448 m/s, huge coordinates lose accuracy). Rigid joints lose roughly 0.5 %/s of energy.
 * Optics is paraxial; acoustics is a 2D model; black holes use the pseudo-Newtonian Paczyński–Wiita force; the rubber-sheet/Flamm view is an analogy; the chain reaction is a toy model. The "liquid glass" look is an imitation made with ImGui drawing.
