@@ -2,6 +2,7 @@
 // with Snell refraction, total internal reflection, Fresnel reflection and colour dispersion, beam splitters and screens.
 // Non-paraxial: every ray is traced exactly (vector form of Snell's law).
 #pragma once
+#include <cstddef>
 #include <vector>
 
 namespace phys {
