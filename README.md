@@ -4,7 +4,7 @@
 
 **[⬇ Download the latest version](https://github.com/Sava-Studios935/savas-physics-simulator/releases/latest)**  (Windows installer, Linux .deb and .tar.gz)
 
-Website: [savastudios.com](https://savastudios.com)  ·  Program page: [sps.savastudios.com](https://sps.savastudios.com)
+Website: [savastudios.net](https://savastudios.net)  ·  Program page: [sps.savastudios.net](https://sps.savastudios.net)
 
 One program, many labs:
 
