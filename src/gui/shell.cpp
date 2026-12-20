@@ -469,7 +469,7 @@ static void requestCloseTab(int v) {
     g_pendingClose = v;
     g_openCloseDlg = true;
 }
-void shellCloseCurrentTab() { if (g_screen != Screen::Home && g_screen != Screen::Help) requestCloseTab((int)g_screen); }
+void shellCloseCurrentTab() { if (tutorialActive()) return; if (g_screen != Screen::Home && g_screen != Screen::Help) requestCloseTab((int)g_screen); }
 static void closeTabDialog() {
     float sc = dpiScale;
     if (g_openCloseDlg) { ImGui::OpenPopup("##closetab"); g_openCloseDlg = false; }
@@ -1110,7 +1110,7 @@ static void newDialog() {
 static void globalShortcuts() {
     ImGuiIO& io = ImGui::GetIO();
     bool ctrl = io.KeyCtrl;
-    if (!ctrl) return;
+    if (!ctrl || tutorialActive()) return;   // the tour is modal: no tab/file shortcuts while it runs
     if (ImGui::IsKeyPressed(ImGuiKey_W, false)) shellCloseCurrentTab();
     if (ImGui::IsKeyPressed(ImGuiKey_N, false)) g_openNew = true;
     if (ImGui::IsKeyPressed(ImGuiKey_O, false)) projectOpenDialog();

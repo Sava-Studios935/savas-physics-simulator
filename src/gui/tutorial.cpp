@@ -206,13 +206,15 @@ void tutorialFrame(Screen cur) {
             g_shown.a.x += (want.a.x - g_shown.a.x) * k; g_shown.a.y += (want.a.y - g_shown.a.y) * k;
             g_shown.b.x += (want.b.x - g_shown.b.x) * k; g_shown.b.y += (want.b.y - g_shown.b.y) * k;
         } else if (g_shown.ok && ++miss > 60) g_shown.ok = false;
-        if (g_shown.ok) {
+        {
             // the dimming lives in its own click-through window that sits just BELOW the tutorial card, so the card itself stays bright
             ImGui::SetNextWindowPos(ImVec2(0, 0));
             ImGui::SetNextWindowSize(io.DisplaySize);
             ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(0, 0));
             ImGui::PushStyleVar(ImGuiStyleVar_WindowBorderSize, 0);
-            ImGui::Begin("##tutdim", nullptr, ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoInputs | ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus | ImGuiWindowFlags_NoNav);
+            ImGui::Begin("##tutdim", nullptr, ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoFocusOnAppearing | ImGuiWindowFlags_NoBringToFrontOnFocus | ImGuiWindowFlags_NoNav);
+            // this window takes the mouse (no NoInputs), so nothing behind the tour can be clicked while it runs
+            if (!g_shown.ok) { ImGui::End(); ImGui::PopStyleVar(2); ImGui::BringWindowToDisplayFront(ImGui::FindWindowByName("##tutdim")); goto dimDone; }
             ImDrawList* fg = ImGui::GetWindowDrawList();
             ImVec2 D = io.DisplaySize;
             ImVec2 a = g_shown.a, b = g_shown.b;
@@ -222,6 +224,22 @@ void tutorialFrame(Screen cur) {
             fg->AddRectFilled(ImVec2(0, b.y), ImVec2(D.x, D.y), dc);
             fg->AddRectFilled(ImVec2(0, a.y), ImVec2(a.x, b.y), dc);
             fg->AddRectFilled(ImVec2(b.x, a.y), ImVec2(D.x, b.y), dc);
+            {   // the hole is rounded: dim the four corner slivers between the square cut-out and the rounded outline
+                float rr = std::min(12 * s, std::min(b.x - a.x, b.y - a.y) * 0.5f);
+                const int N = 8;
+                for (int c = 0; c < 4; c++) {
+                    float sx = (c & 1) ? 1.f : -1.f, sy = (c & 2) ? 1.f : -1.f;
+                    ImVec2 corner((c & 1) ? b.x : a.x, (c & 2) ? b.y : a.y);
+                    ImVec2 ctr(corner.x - sx * rr, corner.y - sy * rr);
+                    ImVec2 prev(corner.x, ctr.y);
+                    for (int i = 1; i <= N; i++) {
+                        float t = (float)i / N * 1.5707963f;
+                        ImVec2 q(ctr.x + sx * rr * std::cos(t), ctr.y + sy * rr * std::sin(t));
+                        fg->AddTriangleFilled(corner, prev, q, dc);
+                        prev = q;
+                    }
+                }
+            }
             float pul = 0.5f + 0.5f * std::sin(g_pulse * 4.0f);
             float r = 12 * s;
             for (int i = 3; i >= 1; i--) fg->AddRect(ImVec2(a.x - i * 2.5f * s, a.y - i * 2.5f * s), ImVec2(b.x + i * 2.5f * s, b.y + i * 2.5f * s), withA(acc, (int)((26 + 30 * pul) * ease / i)), r + i * 2.5f * s, 0, 2.5f * s);
@@ -230,6 +248,7 @@ void tutorialFrame(Screen cur) {
             ImGui::PopStyleVar(2);
             ImGui::BringWindowToDisplayFront(ImGui::FindWindowByName("##tutdim"));
         }
+        dimDone:;
     }
 
     // the card sits at the bottom, but jumps to the top when the highlighted thing is in the lower half (so it never covers it)
