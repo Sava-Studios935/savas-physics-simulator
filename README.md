@@ -2,7 +2,9 @@
 
 **An offline physics, electronics and maths lab for your desktop.** Build experiments with rigid bodies, circuits, light rays, orbits, reactors, sound waves and quantum wave packets, then watch them run in real time. Everything is computed from the actual equations, runs entirely on your computer, needs no internet and no account, and is free software (GPLv3). For Windows and Linux. Written in C++17 with Dear ImGui, GLFW and Box2D.
 
-Website: [savastudios.com](https://savastudios.com)  ·  Program page and downloads: [sps.savastudios.com](https://sps.savastudios.com)
+**[⬇ Download the latest version](https://github.com/Sava-Studios935/savas-physics-simulator/releases/latest)**  (Windows installer, Linux .deb and .tar.gz)
+
+Website: [savastudios.com](https://savastudios.com)  ·  Program page: [sps.savastudios.com](https://sps.savastudios.com)
 
 One program, many labs:
 
@@ -47,7 +49,7 @@ cmake --build build -j
 ```
 cmake -S . -B build-win -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64.cmake -DCMAKE_BUILD_TYPE=Release
 cmake --build build-win
-makensis installer/installer.nsi        # produces installer/SavasPhysicsSimulator-Setup.exe
+makensis installer/installer.nsi        # produces installer/SavasPhysicsSimulator-Setup.exe Dear ImGui and Box2D carry small local patches (see `third_party/box2d/PATCHES.txt` and the hooks in `third_party/imgui/imgui.cpp`).
 ```
 Third-party code is vendored in `third_party/` (Dear ImGui 1.91.9, GLFW 3.4, Box2D 2.4.2). Fonts are embedded.
 
