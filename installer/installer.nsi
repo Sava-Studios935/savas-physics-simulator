@@ -75,7 +75,7 @@ FunctionEnd
 Section "Install"
   SetOutPath "$INSTDIR"
   File "..\build-win\${EXE}"
-  File "..\dist\README.txt"
+  File "README.txt"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
 
   ; program language (the app reads settings.ini on start)

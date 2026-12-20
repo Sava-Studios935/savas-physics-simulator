@@ -1,0 +1,163 @@
+name: Build release artifacts
+
+# Builds every published artifact from this repository, so that a release can be
+# traced back to a commit here. Runs on a tag like v1.1, or on demand.
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    name: Windows (cross-compiled)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake ninja-build g++-mingw-w64-x86-64 nsis
+
+      - name: Build the executable
+        run: |
+          cmake -S . -B build-win -G Ninja \
+            -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64.cmake \
+            -DCMAKE_BUILD_TYPE=Release -DFIZ_TESTS=OFF
+          cmake --build build-win
+
+      - name: Build the installer
+        working-directory: installer
+        run: makensis installer.nsi
+
+      - name: Collect
+        run: |
+          mkdir -p out
+          cp build-win/SavasPhysicsSimulator.exe out/
+          cp installer/SavasPhysicsSimulator-Setup.exe out/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: out/*
+          if-no-files-found: error
+
+  linux:
+    name: Linux
+    # An older runner links against an older glibc, so the binary also runs on
+    # older distributions.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential cmake ninja-build libgl1-mesa-dev libx11-dev \
+            libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev libasound2-dev
+
+      - name: Build the executable
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DFIZ_TESTS=OFF
+          cmake --build build
+
+      - name: Read the version
+        id: ver
+        run: |
+          v=$(sed -n 's/.*kAppVersion *= *"\([^"]*\)".*/\1/p' src/gui/shell.h | head -1)
+          echo "v=${v:-1.0}" >> "$GITHUB_OUTPUT"
+
+      - name: Build the .tar.gz installer
+        run: |
+          d=savas-physics-simulator
+          mkdir -p "$d"
+          cp build/SavasPhysicsSimulator "$d/savas-physics-simulator"
+          cp packaging/linux/install.sh packaging/linux/uninstall.sh "$d/"
+          cp packaging/linux/icon.png "$d/icon.png"
+          cp LICENSE "$d/"
+          chmod +x "$d/savas-physics-simulator" "$d/install.sh" "$d/uninstall.sh"
+          mkdir -p out
+          tar -czf out/savas-physics-simulator-linux.tar.gz "$d"
+
+      - name: Build the .deb package
+        run: |
+          v='${{ steps.ver.outputs.v }}'
+          r="deb/savas-physics-simulator_${v}_amd64"
+          mkdir -p "$r/DEBIAN" "$r/usr/bin" "$r/usr/share/applications" \
+                   "$r/usr/share/icons/hicolor/256x256/apps" \
+                   "$r/usr/share/mime/packages" "$r/usr/share/doc/savas-physics-simulator"
+          cp build/SavasPhysicsSimulator "$r/usr/bin/savas-physics-simulator"
+          cp packaging/linux/icon.png "$r/usr/share/icons/hicolor/256x256/apps/savas-physics-simulator.png"
+          cp LICENSE "$r/usr/share/doc/savas-physics-simulator/copyright"
+          cat > "$r/DEBIAN/control" <<CTRL
+          Package: savas-physics-simulator
+          Version: ${v}
+          Section: science
+          Priority: optional
+          Architecture: amd64
+          Depends: libc6, libstdc++6, libgl1, libx11-6, libasound2 | libasound2t64
+          Maintainer: Sava Studios <noreply@savastudios.net>
+          Homepage: https://sps.savastudios.net
+          Description: Offline lab for physics, electronics and mathematics
+           Build experiments with rigid bodies, circuits, light rays, orbits,
+           reactors, sound waves and quantum wave packets, and watch them run.
+           Everything is computed from the governing equations. Works offline.
+          CTRL
+          cat > "$r/usr/share/applications/savas-physics-simulator.desktop" <<DESK
+          [Desktop Entry]
+          Type=Application
+          Name=Sava's Physics Simulator
+          Comment=Offline physics, electronics and math lab
+          Exec=/usr/bin/savas-physics-simulator %f
+          Icon=savas-physics-simulator
+          Terminal=false
+          Categories=Education;Science;Physics;
+          MimeType=application/x-sps;
+          DESK
+          cat > "$r/usr/share/mime/packages/savas-physics-simulator.xml" <<MIME
+          <?xml version="1.0" encoding="UTF-8"?>
+          <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+            <mime-type type="application/x-sps">
+              <comment>Sava's Physics Simulator project</comment>
+              <glob pattern="*.sps"/>
+            </mime-type>
+          </mime-info>
+          MIME
+          cat > "$r/DEBIAN/postinst" <<'POST'
+          #!/bin/sh
+          set -e
+          command -v update-mime-database >/dev/null 2>&1 && update-mime-database /usr/share/mime >/dev/null 2>&1 || true
+          command -v update-desktop-database >/dev/null 2>&1 && update-desktop-database /usr/share/applications >/dev/null 2>&1 || true
+          exit 0
+          POST
+          chmod 755 "$r/DEBIAN/postinst"
+          mkdir -p out
+          dpkg-deb --build --root-owner-group "$r" "out/savas-physics-simulator_${v}_amd64.deb"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: out/*
+          if-no-files-found: error
+
+  attach:
+    name: Attach to the release
+    needs: [windows, linux]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: all
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${GITHUB_REF_NAME}" all/*/* \
+            --repo "${GITHUB_REPOSITORY}" --clobber
