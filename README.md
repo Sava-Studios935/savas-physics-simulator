@@ -25,7 +25,19 @@ Windows SmartScreen will warn about an *unknown publisher* because the installer
 
 The window is borderless (like a game). Windowed mode: Settings. Alt+F4 asks Exit / Save / Don't save / Cancel.
 
-## Build
+## Build on Linux
+Needs a C++17 compiler, CMake 3.16+, and the OpenGL, X11 and ALSA development packages.
+```
+# Debian / Ubuntu
+sudo apt install build-essential cmake libgl1-mesa-dev libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev libasound2-dev
+
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j
+./build/SavasPhysicsSimulator            # or: ./build/SavasPhysicsSimulator project.sps
+```
+(`-DFIZ_TESTS=OFF` skips the unit tests and builds faster.)
+
+## Build for Windows (cross-compile from Linux)
 ```
 cmake -S . -B build-win -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64.cmake -DCMAKE_BUILD_TYPE=Release
 cmake --build build-win
