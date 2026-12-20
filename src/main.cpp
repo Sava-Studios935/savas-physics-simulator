@@ -2,6 +2,7 @@
 #include "gui/lang.h"
 #include "gui/platform.h"
 #include "gui/shell.h"
+#include "gui/labio.h"
 #include "imgui.h"
 #include "imgui_impl_glfw.h"
 #include "imgui_impl_opengl2.h"
@@ -202,6 +203,7 @@ int main() {
         }
     }
     const double tFade = glfwGetTime();
+    ui::labCapturePristine();   // blank-lab state, taken before any project is opened
     for (auto& f : plat::commandLineFiles()) ui::shellOpenPath(f);
     if (const char* l = std::getenv("FIZLAB_LANG")) lang::set(std::atoi(l));
     if (const char* t = std::getenv("FIZLAB_TAB")) ui::goTo((ui::Screen)std::atoi(t));

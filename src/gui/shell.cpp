@@ -466,7 +466,6 @@ static void doCloseTab(int v) {
 }
 static void requestCloseTab(int v) {
     if (!tabIsOpen(v)) return;
-    if (labIsPristine(v)) { doCloseTab(v); return; }
     g_pendingClose = v;
     g_openCloseDlg = true;
 }
@@ -586,9 +585,11 @@ static void topBar(GLFWwindow* w) {
         size_t di = std::find(order.begin(), order.end(), dragTab) - order.begin();
         if (!ImGui::IsMouseDown(ImGuiMouseButton_Left) || di >= order.size()) dragTab = -1;
         else {
-            float cx = ImGui::GetIO().MousePos.x - grabDx + wv[di] * 0.5f;
-            size_t to = 0;
-            for (size_t i = 0; i < order.size(); i++) if (i != di && lx[i] + wv[i] * 0.5f < cx) to++;
+            // the tab swaps as soon as its leading edge passes the middle of a neighbour
+            float dl_ = ImGui::GetIO().MousePos.x - grabDx, dr_ = dl_ + wv[di];
+            size_t to = di;
+            for (size_t i = di + 1; i < order.size(); i++) { if (dr_ > lx[i] + wv[i] * 0.5f) to = i; else break; }
+            for (size_t i = di; i-- > 0;) { if (dl_ < lx[i] + wv[i] * 0.5f) to = i; else break; }
             if (to != di) {
                 int val = order[di];
                 order.erase(order.begin() + di);
@@ -618,15 +619,16 @@ static void topBar(GLFWwindow* w) {
         if (v == dragTab) target = std::clamp(ImGui::GetIO().MousePos.x - grabDx, strip.x, std::max(strip.x, endX - gapT - wv[i]));
         auto it = slideX.find(v);
         if (it == slideX.end()) it = slideX.emplace(v, target).first;
-        if (v == dragTab) it->second = target;
-        else it->second += (target - it->second) * std::min(1.0f, dtT * 20.0f);
+        // the grabbed tab trails the cursor a little (loose, not glued); the others glide quickly into their slots
+        if (v == dragTab) it->second += (target - it->second) * std::min(1.0f, dtT * 26.0f);
+        else it->second += (target - it->second) * std::min(1.0f, dtT * 28.0f);
         ImGui::SetCursorScreenPos(ImVec2(std::round(it->second), strip.y));
         bool act = g_screen == t->s;
         bool closed = false;
         bool clicked = pill(t->key, t->icon, TR(t->key), t->rgb, act, labels || act, ph, &closed);
         ImVec2 r0 = ImGui::GetItemRectMin();
         if (ImGui::IsItemActive() && dragTab < 0) grabDx = ImGui::GetIO().MousePos.x - r0.x;   // remember where the tab was grabbed
-        if (ImGui::IsItemActive() && ImGui::IsMouseDragging(ImGuiMouseButton_Left, 5 * s) && !closed) dragTab = v;
+        if (ImGui::IsItemActive() && ImGui::IsMouseDragging(ImGuiMouseButton_Left, 3 * s) && !closed) dragTab = v;
         if (clicked && dragTab != v) setScreen(t->s);   // a drag that ends on the tab is not a click
         if (closed) closeTab = v;
     }
@@ -1109,7 +1111,7 @@ static void globalShortcuts() {
     ImGuiIO& io = ImGui::GetIO();
     bool ctrl = io.KeyCtrl;
     if (!ctrl) return;
-    if (ImGui::IsKeyPressed(ImGuiKey_W, false) && !io.WantTextInput) shellCloseCurrentTab();
+    if (ImGui::IsKeyPressed(ImGuiKey_W, false)) shellCloseCurrentTab();
     if (ImGui::IsKeyPressed(ImGuiKey_N, false)) g_openNew = true;
     if (ImGui::IsKeyPressed(ImGuiKey_O, false)) projectOpenDialog();
     if (ImGui::IsKeyPressed(ImGuiKey_S, false)) projectSave(io.KeyShift, (int)g_screen, [](bool ok) { if (ok) clearRecovery(); });
