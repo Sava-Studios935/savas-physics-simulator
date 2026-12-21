@@ -51,6 +51,17 @@ file(READ ${LANG_TXT} LANG_HEX HEX)
 string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," LANG_INC "${LANG_HEX}")
 file(WRITE ${CMAKE_BINARY_DIR}/gen/lang_embedded.inc "${LANG_INC}\n")
 
+# ---- embedded window icon (raw RGBA) -> gen/icon_<n>.inc
+# Windows takes its icon from resources/app.rc; every other platform has to set
+# the window icon at runtime, so the pixels are compiled in.
+foreach(ICON_SZ 32 48 64 128)
+  set(ICON_FILE ${CMAKE_SOURCE_DIR}/assets/icon/icon_${ICON_SZ}.rgba)
+  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${ICON_FILE})
+  file(READ ${ICON_FILE} ICON_HEX HEX)
+  string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," ICON_INC "${ICON_HEX}")
+  file(WRITE ${CMAKE_BINARY_DIR}/gen/icon_${ICON_SZ}.inc "${ICON_INC}\n")
+endforeach()
+
 # ---- application
 file(GLOB GUI_SRC src/gui/*.cpp)
 set(APP_RES "")

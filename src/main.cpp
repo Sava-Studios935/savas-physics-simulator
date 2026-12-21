@@ -138,6 +138,33 @@ static void splashFrame(float t, float prog, bool withText) {
     glfwSwapBuffers(g_win);
 }
 
+#ifndef _WIN32
+// The icon pixels, embedded by CMake as raw RGBA (see gen/icon_<n>.inc).
+namespace {
+const unsigned char kIcon32[] = {
+#include "icon_32.inc"
+};
+const unsigned char kIcon48[] = {
+#include "icon_48.inc"
+};
+const unsigned char kIcon64[] = {
+#include "icon_64.inc"
+};
+const unsigned char kIcon128[] = {
+#include "icon_128.inc"
+};
+void setWindowIcon(GLFWwindow* win) {
+    GLFWimage imgs[4] = {
+        {32, 32, const_cast<unsigned char*>(kIcon32)},
+        {48, 48, const_cast<unsigned char*>(kIcon48)},
+        {64, 64, const_cast<unsigned char*>(kIcon64)},
+        {128, 128, const_cast<unsigned char*>(kIcon128)},
+    };
+    glfwSetWindowIcon(win, 4, imgs);
+}
+}  // namespace
+#endif
+
 int main() {
     auto T=[](const char*m){ if(std::getenv("FIZLAB_TRACE")){ fprintf(stderr,"T:%s\n",m); fflush(stderr);} };
     T("start");
@@ -155,6 +182,9 @@ int main() {
     int w = windowed ? 1480 : mw, h = windowed ? 880 : mh;
     g_win = glfwCreateWindow(w, h, "Sava's Physics Simulator", nullptr, nullptr);
     if (!g_win) { glfwTerminate(); return 2; }
+#ifndef _WIN32
+    setWindowIcon(g_win);
+#endif
     if (!windowed) glfwSetWindowPos(g_win, mx, my);
     T("window");
     glfwSetWindowCloseCallback(g_win, onClose);

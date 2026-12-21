@@ -29,6 +29,7 @@ cat > "$HOME/.local/share/mime/packages/savas-physics-simulator.xml" <<MIME
 </mime-info>
 MIME
 command -v update-mime-database >/dev/null 2>&1 && update-mime-database "$HOME/.local/share/mime" >/dev/null 2>&1 || true
+command -v gtk-update-icon-cache >/dev/null 2>&1 && gtk-update-icon-cache -q -t -f "$HOME/.local/share/icons/hicolor" >/dev/null 2>&1 || true
 command -v update-desktop-database >/dev/null 2>&1 && update-desktop-database "$HOME/.local/share/applications" >/dev/null 2>&1 || true
 echo "Installed. Start it from your applications menu, or run: savas-physics-simulator"
 echo "(If the command is not found, add ~/.local/bin to your PATH.)"
