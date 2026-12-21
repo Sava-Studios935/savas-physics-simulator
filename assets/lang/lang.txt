@@ -16718,12 +16718,12 @@ de = präzise
 zh = 精确
 
 [set.gfxnote]
-en = Multisampling (MSAA) applies after a restart; everything else here applies right away. If the picture is still blurry, check the Windows display scaling (125%, 150%) and adjust the interface size above.
-sr = Multisampling (MSAA) važi posle ponovnog pokretanja, sve ostalo odmah. Ako je slika i dalje mutna, proverite skaliranje Windows-a (125 %, 150 %) i podesite razmeru interfejsa iznad.
-es = El multimuestreo (MSAA) se aplica al reiniciar; lo demás, al instante. Si la imagen sigue borrosa, revise la escala de Windows (125 %, 150 %) y ajuste la escala de la interfaz arriba.
-fr = Le multi-échantillonnage (MSAA) s'applique au redémarrage ; le reste, tout de suite. Si l'image reste floue, vérifiez la mise à l'échelle de Windows (125 %, 150 %) et réglez l'échelle de l'interface ci-dessus.
-de = Multisampling (MSAA) gilt nach dem Neustart, alles andere sofort. Ist das Bild weiter unscharf, prüfen Sie die Windows-Skalierung (125 %, 150 %) und stellen Sie oben die Oberflächenskalierung ein.
-zh = 多重采样（MSAA）重启后生效，其余设置立即生效。如果画面仍然模糊,请检查 Windows 的显示缩放(125%、150%)并调整上面的界面大小。
+en = Multisampling (MSAA) applies after a restart; everything else here applies right away. If the picture is still blurry, check the display scaling of your system (125%, 150%) and adjust the interface size above.
+sr = Multisampling (MSAA) važi posle ponovnog pokretanja, sve ostalo odmah. Ako je slika i dalje mutna, proverite skaliranje sistema (125 %, 150 %) i podesite razmeru interfejsa iznad.
+es = El multimuestreo (MSAA) se aplica al reiniciar; lo demás, al instante. Si la imagen sigue borrosa, revise la escala del sistema (125 %, 150 %) y ajuste la escala de la interfaz arriba.
+fr = Le multi-échantillonnage (MSAA) s'applique au redémarrage ; le reste, tout de suite. Si l'image reste floue, vérifiez la mise à l'échelle du système (125 %, 150 %) et réglez l'échelle de l'interface ci-dessus.
+de = Multisampling (MSAA) gilt nach dem Neustart, alles andere sofort. Ist das Bild weiter unscharf, prüfen Sie die Skalierung des Systems (125 %, 150 %) und stellen Sie oben die Oberflächenskalierung ein.
+zh = 多重采样（MSAA）重启后生效，其余设置立即生效。如果画面仍然模糊,请检查系统的显示缩放(125%、150%)并调整上面的界面大小。
 
 [set.sim]
 en = Simulation
@@ -24593,12 +24593,12 @@ de = Bildschirmskalierung (Schärfe)
 zh = 显示缩放（清晰度）
 
 [set.dpi.auto]
-en = Automatic (follow Windows)
-sr = Automatski (prati Windows)
-es = Automática (según Windows)
-fr = Automatique (selon Windows)
-de = Automatisch (wie Windows)
-zh = 自动（跟随 Windows）
+en = Automatic (follow the system)
+sr = Automatski (prati sistem)
+es = Automática (según el sistema)
+fr = Automatique (selon le système)
+de = Automatisch (wie das System)
+zh = 自动（跟随系统）
 
 [set.sharp]
 en = Sharp text (pixel-aligned)
