@@ -283,9 +283,14 @@ bool playPcm(const short* data, size_t n, int rate) {
     g_thread = std::thread([buf = std::move(buf), rate]() mutable {
         snd_pcm_t* h = nullptr;
         if (snd_pcm_open(&h, "default", SND_PCM_STREAM_PLAYBACK, 0) == 0) {
-            if (snd_pcm_set_params(h, SND_PCM_FORMAT_S16_LE, SND_PCM_ACCESS_RW_INTERLEAVED, 1, rate, 1, 100000) == 0) {
+            // A tone is played after a button press, so latency does not matter but gaps do:
+            // a small buffer underruns whenever this thread is descheduled, and every underrun
+            // is an audible click. Ask for a half-second buffer, and fall back if it is refused.
+            int ok = snd_pcm_set_params(h, SND_PCM_FORMAT_S16_LE, SND_PCM_ACCESS_RW_INTERLEAVED, 1, rate, 1, 500000);
+            if (ok != 0) ok = snd_pcm_set_params(h, SND_PCM_FORMAT_S16_LE, SND_PCM_ACCESS_RW_INTERLEAVED, 1, rate, 1, 100000);
+            if (ok == 0) {
                 snd_pcm_uframes_t pos = 0;
-                const snd_pcm_uframes_t chunk = 1024;
+                const snd_pcm_uframes_t chunk = 4096;
                 while (pos < buf.size() && !g_cancel.load()) {
                     snd_pcm_uframes_t n2 = std::min(chunk, (snd_pcm_uframes_t)buf.size() - pos);
                     snd_pcm_sframes_t wrote = snd_pcm_writei(h, buf.data() + pos, n2);
