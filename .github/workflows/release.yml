@@ -80,7 +80,8 @@ jobs:
           mkdir -p "$d"
           cp build/SavasPhysicsSimulator "$d/savas-physics-simulator"
           cp packaging/linux/install.sh packaging/linux/uninstall.sh "$d/"
-          cp packaging/linux/icon.png "$d/icon.png"
+          cp -r packaging/linux/icons "$d/icons"
+          cp packaging/linux/icons/256.png "$d/icon.png"
           cp LICENSE "$d/"
           chmod +x "$d/savas-physics-simulator" "$d/install.sh" "$d/uninstall.sh"
           mkdir -p out
@@ -91,10 +92,12 @@ jobs:
           v='${{ steps.ver.outputs.v }}'
           r="deb/savas-physics-simulator_${v}_amd64"
           mkdir -p "$r/DEBIAN" "$r/usr/bin" "$r/usr/share/applications" \
-                   "$r/usr/share/icons/hicolor/256x256/apps" \
                    "$r/usr/share/mime/packages" "$r/usr/share/doc/savas-physics-simulator"
           cp build/SavasPhysicsSimulator "$r/usr/bin/savas-physics-simulator"
-          cp packaging/linux/icon.png "$r/usr/share/icons/hicolor/256x256/apps/savas-physics-simulator.png"
+          for sz in 16 24 32 48 64 128 256; do
+            mkdir -p "$r/usr/share/icons/hicolor/${sz}x${sz}/apps"
+            cp "packaging/linux/icons/$sz.png" "$r/usr/share/icons/hicolor/${sz}x${sz}/apps/savas-physics-simulator.png"
+          done
           cp LICENSE "$r/usr/share/doc/savas-physics-simulator/copyright"
           cat > "$r/DEBIAN/control" <<CTRL
           Package: savas-physics-simulator

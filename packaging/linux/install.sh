@@ -3,11 +3,16 @@
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
 BIN="$HOME/.local/opt/savas-physics-simulator"
-mkdir -p "$BIN" "$HOME/.local/bin" "$HOME/.local/share/applications" "$HOME/.local/share/icons/hicolor/256x256/apps" "$HOME/.local/share/mime/packages"
+mkdir -p "$BIN" "$HOME/.local/bin" "$HOME/.local/share/applications" "$HOME/.local/share/mime/packages"
 cp "$HERE/savas-physics-simulator" "$BIN/savas-physics-simulator"
 chmod +x "$BIN/savas-physics-simulator"
 ln -sf "$BIN/savas-physics-simulator" "$HOME/.local/bin/savas-physics-simulator"
-cp "$HERE/icon.png" "$HOME/.local/share/icons/hicolor/256x256/apps/savas-physics-simulator.png"
+for sz in 16 24 32 48 64 128 256; do
+  if [ -f "$HERE/icons/$sz.png" ]; then
+    mkdir -p "$HOME/.local/share/icons/hicolor/${sz}x${sz}/apps"
+    cp "$HERE/icons/$sz.png" "$HOME/.local/share/icons/hicolor/${sz}x${sz}/apps/savas-physics-simulator.png"
+  fi
+done
 cat > "$HOME/.local/share/applications/savas-physics-simulator.desktop" <<DESK
 [Desktop Entry]
 Type=Application
