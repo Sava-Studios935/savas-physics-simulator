@@ -70,7 +70,7 @@ Third-party code is vendored in `third_party/` (Dear ImGui 1.91.9, GLFW 3.4, Box
 The **Edit** menu next to File (Undo, Redo, Cut, Copy, Paste, Delete, Select all) and the keyboard shortcuts (Ctrl+Z / Y / X / C / V / A, Del) work in the Sandbox, Optics, Space, Acoustics and Electronics (including Shift+click and rubber-band multi-select). Vectors, Nuclear (reactor grid) and Quantum (2D sandbox) have undo/redo only.
 
 ## Code signing
-See [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md). The project is applying to the SignPath Foundation open-source code signing program; until that is in place the Windows installer and exe are unsigned and SmartScreen will warn.
+The Windows installer and exe are not code-signed, so SmartScreen warns about an unknown publisher. See [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md).
 
 ## License
 GNU General Public License v3.0 or later - see [LICENSE](LICENSE). Not for sale; copy, study, modify and redistribute it freely under the same license.

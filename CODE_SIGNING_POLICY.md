@@ -1,8 +1,12 @@
 # Code signing policy
 
-Sava's Physics Simulator is applying to the [SignPath Foundation](https://signpath.org/)
-open-source code signing program. Once the application is approved, the Windows release
-artifacts published from this repository will carry:
+The Windows release artifacts of Sava's Physics Simulator are currently **not** code-signed,
+so Windows SmartScreen warns about an unknown publisher. This document describes how signing
+is set up for when a certificate becomes available.
+
+An application to the [SignPath Foundation](https://signpath.org/) open-source program was
+declined because the project is too new to show the usage history they require; it can be
+made again later. If a certificate is granted under that program, the artifacts will carry:
 
 > Free code signing provided by [SignPath.io](https://signpath.io/), certificate by
 > [SignPath Foundation](https://signpath.org/).
